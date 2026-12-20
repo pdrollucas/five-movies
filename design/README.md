@@ -87,18 +87,7 @@ As letras já estão em curvas, então os SVG não dependem da fonte. Para o com
 
 ## Ordem dos pedidos
 
-1. Criar o projeto, os ícones do site, as fontes, as cores e os componentes, com uma página que mostre todos eles.
-2. Início.
-3. Escolha rápida, com os três painéis.
-4. Pelo humor, reaproveitando os painéis.
-5. História do cinema e detalhes do movimento.
-6. Resultado, detalhes do filme e as variações `6d` a `6j`.
-7. Sobre, carregamento e avisos (`7` a `11`).
-8. Banco, sincronização com o TMDB e API de sorteio, trocando os exemplos por dados reais.
-
-### Primeiro pedido
-
-> Leia `design/README.md` e `design/documentacao.md`. Crie o projeto em Next.js com TypeScript, instale os ícones de `design/logo/icones/` e faça só os componentes listados, com base em `design/html/componentes.html` e nas telas de celular e de computador. Monte uma página que mostre todos. Não faça as telas ainda.
+A ordem e o andamento ficam em [`docs/plano.md`](../docs/plano.md), a única fonte para isso.
 
 ### Pedido para cada tela
 

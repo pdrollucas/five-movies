@@ -60,7 +60,7 @@ docs/               mini-planos por etapa, só onde há decisão nova
 
 ## Fluxo de trabalho
 
-1. Plan mode no início de cada etapa. Ordem das etapas: `design/README.md`.
+1. Plan mode no início de cada etapa. Ordem e andamento: `docs/plano.md` (marque `[x]` ao concluir).
 2. Domínio com teste primeiro; depois a interface.
 3. Tela nova: `/nova-tela`. Componente novo: `/novo-componente`. Regra nova: `/regra-negocio`.
 4. Verificar: `lint`, `typecheck`, `test`, `build` e, em telas, captura em 390×844 e 1440×900 (`/conferir-design`).
