@@ -36,6 +36,7 @@ Site gratuito e sem login que indica 5 filmes por vez, a partir da história do 
 | Dispositivo | Celular primeiro (390 × 844), com versão para computador (1440 × 900) | É onde o site será mais usado |
 | Adaptação de tela | Um só frontend responsivo, sem fluxos separados | Cada regra ou correção é feita uma vez só |
 | Acesso ao banco | Drizzle, versão estável 0.45.x, com versão fixada | Leve, próximo do SQL e com suporte ao Neon. O Prisma está no meio da troca da versão 7 para a 8 |
+| Instalação | Instalável na tela inicial (manifest e ícones), sem service worker | O sorteio depende do banco, então o modo offline não teria uso |
 | Identidade visual | Bilheteria: cinema de rua, com letreiro e ingressos | O tema tem função: cada opção é um ingresso |
 
 .NET foi descartado porque só roda na Vercel via Docker, em beta. Go tem runtime próprio, também em beta, mas exigiria uma segunda linguagem. Python saiu junto com o classificador de ML.
