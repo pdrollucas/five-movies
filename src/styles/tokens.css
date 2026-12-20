@@ -1,0 +1,18 @@
+/* Cores e fontes do design (documentacao.md, "Cores" e "Tipografia"). Definidas só aqui. */
+:root {
+  --petroleo: #0f4650;
+  --petroleo-claro: #175a66;
+  --petroleo-escuro: #0b363e;
+  --vermelho: #b31e28;
+  --vermelho-escuro: #7e121a;
+  --amarelo: #ffd65c;
+  --rosa: #f3a9b5;
+  --menta: #bfe6d3;
+  --creme: #fff3c9;
+  --tinta: #10262b;
+  --azul: #8ccbe0;
+  --laranja: #f2a154;
+
+  --titulo: var(--fonte-titulo), Impact, sans-serif;
+  --texto: var(--fonte-texto), Arial, sans-serif;
+}

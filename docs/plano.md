@@ -5,7 +5,7 @@ Um passo por entrega verificável, em 1 a 3 commits. Marque `[x]` ao concluir. R
 ## Fundação
 
 - [x] 1. Projeto base: Next.js, TypeScript, lint, `.gitattributes`, `.env.example` e CI (lint, typecheck e build)
-- [ ] 2. Tokens (cores e fontes), ícones do site em `app/` e `public/`, `manifest` e `metadataBase`
+- [x] 2. Tokens (cores e fontes), ícones do site em `app/` e `public/`, `manifest` e `metadataBase`
 - [ ] 3. Validação do TMDB: script em `scripts/` que consulta `discover`, `movie/{id}` (créditos, palavras-chave e datas de lançamento), `now_playing` no Brasil e gêneros, em português. Registrar em `docs/tmdb.md` o formato real, o que falta e o ritmo de requisições
 - [ ] 4. Tipos (`Filme`, `Pedido`, resposta da API) a partir da resposta real do TMDB e filmes de exemplo tipados
 
