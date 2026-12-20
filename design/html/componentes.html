@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Componentes e desenhos</title>
+    <style>
+      @font-face {
+        font-family: "Big Shoulders Display";
+        src: url("fontes/big-shoulders-display-800.woff2") format("woff2");
+        font-weight: 800;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("fontes/barlow-500.woff2") format("woff2");
+        font-weight: 500;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("fontes/barlow-600.woff2") format("woff2");
+        font-weight: 600;
+      }
+      body {
+        margin: 0;
+        padding: 32px;
+        background: #0f4650;
+        color: #fff;
+        font-family: "Barlow", Arial, sans-serif;
+        font-weight: 500;
+      }
+      h1,
+      h2 {
+        font-family: "Big Shoulders Display", Impact, sans-serif;
+        font-weight: 800;
+        color: #fff3c9;
+      }
+      h1 {
+        font-size: 48px;
+        margin: 0;
+      }
+      h2 {
+        font-size: 32px;
+        margin: 36px 0 14px;
+      }
+      .g {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 22px 26px;
+        align-items: flex-end;
+      }
+      figure {
+        margin: 0;
+        text-align: center;
+        font-size: 15px;
+        line-height: 1.3;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+      }
+      .c {
+        width: 120px;
+        height: 64px;
+        border: 2px solid #fff;
+        box-sizing: border-box;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Componentes e desenhos</h1>
+    <p>Todos os desenhos são SVG. Copie o código daqui para os componentes.</p>
+    <h2>Cores</h2>
+    <div class="g">
+      <figure>
+        <span class="c" style="background: #0f4650"></span>
+        <figcaption>Verde-petróleo<br />#0F4650</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #175a66"></span>
+        <figcaption>Petróleo claro (raios)<br />#175A66</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #1b6471"></span>
+        <figcaption>Petróleo do ingresso apagado<br />#1B6471</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #0b363e"></span>
+        <figcaption>Petróleo escuro<br />#0B363E</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #b31e28"></span>
+        <figcaption>Vermelho<br />#B31E28</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #7e121a"></span>
+        <figcaption>Vermelho escuro<br />#7E121A</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #5e0b12"></span>
+        <figcaption>Borda do balcão<br />#5E0B12</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #a3141f"></span>
+        <figcaption>Vermelho de texto sobre claro<br />#A3141F</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #ffd65c"></span>
+        <figcaption>Amarelo<br />#FFD65C</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #f2a900"></span>
+        <figcaption>Dourado (lâmpadas)<br />#F2A900</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #f3a9b5"></span>
+        <figcaption>Rosa<br />#F3A9B5</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #bfe6d3"></span>
+        <figcaption>Menta<br />#BFE6D3</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #fff3c9"></span>
+        <figcaption>Creme<br />#FFF3C9</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #8ccbe0"></span>
+        <figcaption>Azul<br />#8CCBE0</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #f2a154"></span>
+        <figcaption>Laranja<br />#F2A154</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #10262b"></span>
+        <figcaption>Tinta<br />#10262B</figcaption>
+      </figure>
+      <figure>
+        <span class="c" style="background: #f6f9fb"></span>
+        <figcaption>Branco de placa<br />#F6F9FB</figcaption>
+      </figure>
+    </div>
+    <h2>Lanterninha: humores</h2>
+    <div class="g">
+      <figure>
+        <svg aria-hidden="true" width="120" height="144" viewBox="0 -20 100 120" style="flex: none; display: block">
+          <circle cx="50" cy="50" r="49" fill="#FFD65C" />
+          <path
+            d="M24 45Q33 33 42 45M58 45Q67 33 76 45"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M27 58H73Q70 82 50 82T27 58Z" fill="#10262B" />
+          <path d="M38 76Q50 66 62 76Q56 82 50 82T38 76Z" fill="#B31E28" />
+          <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+          <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+        </svg>
+        <figcaption>Feliz</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="120" height="144" viewBox="0 -20 100 120" style="flex: none; display: block">
+          <circle cx="50" cy="50" r="49" fill="#8CCBE0" />
+          <path
+            d="M24 38L40 32M76 38L60 32"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <circle cx="34" cy="50" r="5" fill="#10262B" />
+          <circle cx="66" cy="50" r="5" fill="#10262B" />
+          <path
+            d="M34 76Q50 60 66 76"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M72 57Q82 71 72 75Q62 71 72 57Z" fill="#ffffff" />
+          <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+          <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+        </svg>
+        <figcaption>Triste</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="120" height="144" viewBox="0 -20 100 120" style="flex: none; display: block">
+          <circle cx="50" cy="50" r="49" fill="#F3A9B5" />
+          <circle cx="33" cy="46" r="12" fill="#fff" stroke="#10262B" stroke-width="4" />
+          <circle cx="67" cy="46" r="12" fill="#fff" stroke="#10262B" stroke-width="4" />
+          <circle cx="35" cy="47" r="4" fill="#10262B" />
+          <circle cx="65" cy="47" r="4" fill="#10262B" />
+          <path
+            d="M27 74L36 68L45 75L54 68L63 75L72 69"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+          <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+        </svg>
+        <figcaption>Ansioso</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="120" height="144" viewBox="0 -20 100 120" style="flex: none; display: block">
+          <circle cx="50" cy="50" r="49" fill="#FFF3C9" />
+          <path d="M22 46H44A11 11 0 0 1 22 46Z M56 46H78A11 11 0 0 1 56 46Z" fill="#10262B" />
+          <path
+            d="M20 45H46M54 45H80"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M36 73H66"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+          <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+        </svg>
+        <figcaption>Entediado</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="120" height="144" viewBox="0 -20 100 120" style="flex: none; display: block">
+          <circle cx="50" cy="50" r="49" fill="#BFE6D3" />
+          <path
+            d="M23 47Q33 56 43 47M57 47Q67 56 77 47"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <ellipse cx="50" cy="73" rx="10" ry="12" fill="#10262B" />
+          <ellipse cx="50" cy="79" rx="6" ry="5" fill="#B31E28" />
+          <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+          <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+        </svg>
+        <figcaption>Cansado</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="120" height="144" viewBox="0 -20 100 120" style="flex: none; display: block">
+          <circle cx="50" cy="50" r="49" fill="#F2A154" />
+          <path
+            d="M24 36Q33 28 42 33M58 38H76"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <circle cx="38" cy="47" r="5" fill="#10262B" />
+          <circle cx="70" cy="48" r="5" fill="#10262B" />
+          <path
+            d="M42 74Q52 70 62 72"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+          <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+        </svg>
+        <figcaption>Reflexivo</figcaption>
+      </figure>
+      <figure>
+        <svg
+          aria-hidden="true"
+          width="92"
+          height="92"
+          viewBox="-8 -30 116 130"
+          style="flex: none; display: block; overflow: visible"
+        >
+          <circle cx="50" cy="50" r="49" fill="#BFE6D3" />
+          <path
+            d="M22 44Q31 33 40 44M60 44Q69 33 78 44"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M27 60H73Q70 84 50 84T27 60Z" fill="#10262B" />
+          <path d="M38 78Q50 68 62 78Q56 84 50 84T38 78Z" fill="#B31E28" />
+          <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+          <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+        </svg>
+        <figcaption>Resultado</figcaption>
+      </figure>
+      <figure>
+        <svg
+          aria-hidden="true"
+          width="120"
+          height="120"
+          viewBox="-8 -30 116 130"
+          style="flex: none; display: block; overflow: visible"
+        >
+          <circle cx="50" cy="50" r="49" fill="#BFE6D3" />
+          <circle cx="38" cy="50" r="6" fill="#10262B" />
+          <circle cx="72" cy="50" r="6" fill="#10262B" />
+          <path
+            d="M42 72Q54 78 66 71"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+          <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+        </svg>
+        <figcaption>Sorteando</figcaption>
+      </figure>
+      <figure>
+        <svg
+          aria-hidden="true"
+          width="120"
+          height="120"
+          viewBox="-8 -30 116 130"
+          style="flex: none; display: block; overflow: visible"
+        >
+          <circle cx="50" cy="50" r="49" fill="#BFE6D3" />
+          <path
+            d="M22 46Q31 36 40 46M60 46Q69 36 78 46"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M38 68Q50 75 62 68"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+          <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+        </svg>
+        <figcaption>Lista esgotada</figcaption>
+      </figure>
+      <figure>
+        <svg
+          aria-hidden="true"
+          width="120"
+          height="120"
+          viewBox="-8 -30 116 130"
+          style="flex: none; display: block; overflow: visible"
+        >
+          <circle cx="50" cy="50" r="49" fill="#BFE6D3" />
+          <path
+            d="M24 37L41 31M76 37L59 31"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <circle cx="34" cy="50" r="6" fill="#10262B" />
+          <circle cx="66" cy="50" r="6" fill="#10262B" />
+          <ellipse cx="50" cy="74" rx="8" ry="9" fill="#10262B" />
+          <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+          <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+        </svg>
+        <figcaption>Erro</figcaption>
+      </figure>
+      <figure>
+        <svg
+          aria-hidden="true"
+          width="120"
+          height="120"
+          viewBox="-8 -30 116 130"
+          style="flex: none; display: block; overflow: visible"
+        >
+          <circle cx="50" cy="50" r="49" fill="#BFE6D3" />
+          <circle cx="30" cy="48" r="6" fill="#10262B" />
+          <circle cx="64" cy="48" r="6" fill="#10262B" />
+          <path
+            d="M34 73Q42 66 50 73T66 73"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+          <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+        </svg>
+        <figcaption>Página não encontrada</figcaption>
+      </figure>
+    </div>
+    <h2>Seletor de humor (sem quepe)</h2>
+    <div class="g">
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 100 100" style="flex: none; display: block">
+          <circle cx="50" cy="50" r="49" fill="#FFD65C" />
+          <path
+            d="M24 45Q33 33 42 45M58 45Q67 33 76 45"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M27 58H73Q70 82 50 82T27 58Z" fill="#10262B" />
+          <path d="M38 76Q50 66 62 76Q56 82 50 82T38 76Z" fill="#B31E28" />
+        </svg>
+        <figcaption>Feliz</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 100 100" style="flex: none; display: block">
+          <circle cx="50" cy="50" r="49" fill="#8CCBE0" />
+          <path
+            d="M24 38L40 32M76 38L60 32"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <circle cx="34" cy="50" r="5" fill="#10262B" />
+          <circle cx="66" cy="50" r="5" fill="#10262B" />
+          <path
+            d="M34 76Q50 60 66 76"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M72 57Q82 71 72 75Q62 71 72 57Z" fill="#ffffff" />
+        </svg>
+        <figcaption>Triste</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 100 100" style="flex: none; display: block">
+          <circle cx="50" cy="50" r="49" fill="#F3A9B5" />
+          <circle cx="33" cy="46" r="12" fill="#fff" stroke="#10262B" stroke-width="4" />
+          <circle cx="67" cy="46" r="12" fill="#fff" stroke="#10262B" stroke-width="4" />
+          <circle cx="35" cy="47" r="4" fill="#10262B" />
+          <circle cx="65" cy="47" r="4" fill="#10262B" />
+          <path
+            d="M27 74L36 68L45 75L54 68L63 75L72 69"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <figcaption>Ansioso</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 100 100" style="flex: none; display: block">
+          <circle cx="50" cy="50" r="49" fill="#FFF3C9" />
+          <path d="M22 46H44A11 11 0 0 1 22 46Z M56 46H78A11 11 0 0 1 56 46Z" fill="#10262B" />
+          <path
+            d="M20 45H46M54 45H80"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M36 73H66"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <figcaption>Entediado</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 100 100" style="flex: none; display: block">
+          <circle cx="50" cy="50" r="49" fill="#BFE6D3" />
+          <path
+            d="M23 47Q33 56 43 47M57 47Q67 56 77 47"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <ellipse cx="50" cy="73" rx="10" ry="12" fill="#10262B" />
+          <ellipse cx="50" cy="79" rx="6" ry="5" fill="#B31E28" />
+        </svg>
+        <figcaption>Cansado</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 100 100" style="flex: none; display: block">
+          <circle cx="50" cy="50" r="49" fill="#F2A154" />
+          <path
+            d="M24 36Q33 28 42 33M58 38H76"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <circle cx="38" cy="47" r="5" fill="#10262B" />
+          <circle cx="70" cy="48" r="5" fill="#10262B" />
+          <path
+            d="M42 74Q52 70 62 72"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <figcaption>Reflexivo</figcaption>
+      </figure>
+    </div>
+    <h2>Ícones de gênero</h2>
+    <div class="g">
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 48 48" style="flex: none; display: block">
+          <rect x="6" y="6" width="36" height="36" rx="8" fill="#FFF3C9" />
+          <g fill="#10262B">
+            <circle cx="15" cy="15" r="4" />
+            <circle cx="33" cy="15" r="4" />
+            <circle cx="24" cy="24" r="4" />
+            <circle cx="15" cy="33" r="4" />
+            <circle cx="33" cy="33" r="4" />
+          </g>
+        </svg>
+        <figcaption>Qualquer</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 48 48" style="flex: none; display: block">
+          <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" fill="#F2A154" />
+          <g fill="#10262B">
+            <path
+              d="M12 20Q16 15 20 20Q16 23 12 20ZM28 20Q32 15 36 20Q32 23 28 20ZM13 28Q24 33 35 28Q33 39 24 39T13 28Z"
+            />
+          </g>
+        </svg>
+        <figcaption>Comédia</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 48 48" style="flex: none; display: block">
+          <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" fill="#8CCBE0" />
+          <g fill="#10262B">
+            <path
+              d="M12 22Q16 17 20 19Q17 24 12 22ZM28 19Q32 17 36 22Q31 24 28 19ZM14 38Q16 29 24 29T34 38Q24 32 14 38Z"
+            />
+          </g>
+        </svg>
+        <figcaption>Drama</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 48 48" style="flex: none; display: block">
+          <path
+            transform="translate(24 26) scale(2)"
+            d="M0 9C-14 -1 -9 -11 -4 -10Q-1 -9.500 0 -6Q1 -9.500 4 -10C9 -11 14 -1 0 9Z"
+            fill="#E8505B"
+          />
+        </svg>
+        <figcaption>Romance</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 48 48" style="flex: none; display: block">
+          <path
+            d="M24 2L29 14L41 7L36 19L47 24L36 29L41 41L29 35L24 46L19 35L7 41L12 29L1 24L12 19L7 7L19 14Z"
+            fill="#F2A154"
+          />
+          <path d="M24 14L27 21L34 24L27 27L24 34L21 27L14 24L21 21Z" fill="#FFF3C9" />
+        </svg>
+        <figcaption>Ação</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 48 48" style="flex: none; display: block">
+          <circle cx="24" cy="24" r="21" fill="#FFF3C9" stroke="#10262B" stroke-width="3" />
+          <path d="M33 13L28 28L20 20Z" fill="#B31E28" />
+          <path d="M15 35L20 20L28 28Z" fill="#10262B" />
+        </svg>
+        <figcaption>Aventura</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 48 48" style="flex: none; display: block">
+          <circle cx="24" cy="24" r="14" fill="#F3A9B5" />
+          <path
+            d="M11 31Q-2 41 4 43Q14 45 32 30T45 6Q41 2 33 12"
+            fill="none"
+            stroke="#FFF3C9"
+            stroke-width="4"
+            stroke-linecap="round"
+          />
+        </svg>
+        <figcaption>Ficção</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 48 48" style="flex: none; display: block">
+          <path d="M7 45V22Q7 4 24 4T41 22V45L35 39L29.500 45L24 39L18.500 45L13 39Z" fill="#FFF3C9" />
+          <g fill="#10262B">
+            <ellipse cx="18" cy="21" rx="3.500" ry="5" />
+            <ellipse cx="30" cy="21" rx="3.500" ry="5" />
+            <ellipse cx="24" cy="32" rx="3" ry="4" />
+          </g>
+        </svg>
+        <figcaption>Terror</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 48 48" style="flex: none; display: block">
+          <circle cx="20" cy="20" r="14" fill="#D6EEF5" stroke="#10262B" stroke-width="5" />
+          <path d="M31 31L43 43" stroke="#FFD65C" stroke-width="8" stroke-linecap="round" />
+          <path d="M12 19Q13 12 20 12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" />
+        </svg>
+        <figcaption>Suspense</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 48 48" style="flex: none; display: block">
+          <path d="M11 29L14 10Q19 6 24 11Q29 6 34 10L37 29Z" fill="#10262B" />
+          <path d="M1 32Q24 24 47 32Q42 39 24 36Q6 39 1 32Z" fill="#10262B" />
+          <path d="M11.500 27Q24 23 36.500 27L35.500 20Q24 16 12.500 20Z" fill="#E8505B" />
+        </svg>
+        <figcaption>Crime</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 48 48" style="flex: none; display: block">
+          <g fill="none" stroke="#7FCB9B" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M24 45V8" stroke-width="10" />
+            <path d="M24 33H12Q9 33 9 29V21M24 27H36Q39 27 39 23V15" stroke-width="7" />
+          </g>
+        </svg>
+        <figcaption>Faroeste</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="64" height="64" viewBox="0 0 48 48" style="flex: none; display: block">
+          <circle cx="24" cy="24" r="20" fill="none" stroke="#FFF3C9" stroke-width="3.500" />
+          <path d="M24 14V34M14 24H34" stroke="#FFF3C9" stroke-width="4" />
+        </svg>
+        <figcaption>Mais</figcaption>
+      </figure>
+    </div>
+    <h2>Símbolos</h2>
+    <div class="g">
+      <figure>
+        <svg aria-hidden="true" width="56" height="56" viewBox="0 0 30 30" style="flex: none">
+          <rect width="30" height="30" rx="7" fill="#FFD65C" />
+          <g fill="#10262B">
+            <circle cx="8.5" cy="8.5" r="3" />
+            <circle cx="21.5" cy="8.5" r="3" />
+            <circle cx="15" cy="15" r="3" />
+            <circle cx="8.5" cy="21.5" r="3" />
+            <circle cx="21.5" cy="21.5" r="3" />
+          </g>
+        </svg>
+        <figcaption>Dado (sorteio)</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="48" height="48" viewBox="0 0 26 26" style="flex: none">
+          <circle cx="13" cy="13" r="13" fill="#B31E28" />
+          <path d="M10.5 7.5L16 13l-5.5 5.5" fill="none" stroke="#ffffff" stroke-width="2.6" />
+        </svg>
+        <figcaption>Seta</figcaption>
+      </figure>
+      <figure>
+        <svg aria-hidden="true" width="42" height="52" viewBox="0 0 48 60" style="flex: none; display: block">
+          <path
+            d="M11 34L6 58L17 52L24 59V34Z"
+            fill="#B31E28"
+            stroke="#10262B"
+            stroke-width="2.500"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M37 34L42 58L31 52L24 59V34Z"
+            fill="#D8394A"
+            stroke="#10262B"
+            stroke-width="2.500"
+            stroke-linejoin="round"
+          />
+          <circle cx="24" cy="23" r="21" fill="#F2A900" stroke="#10262B" stroke-width="2.500" />
+          <circle cx="24" cy="23" r="15.500" fill="#FFD65C" />
+          <path
+            d="M24 11.500L27.500 19L35.500 20L29.600 25.600L31.100 33.600L24 29.700L16.900 33.600L18.400 25.600L12.500 20L20.500 19Z"
+            fill="#10262B"
+          />
+        </svg>
+        <figcaption>Medalha do Oscar</figcaption>
+      </figure>
+      <figure>
+        <span style="background: #cfe3e5; padding: 8px"
+          ><svg aria-hidden="true" width="58" height="58" viewBox="18 -32 64 64" style="flex: none; display: block">
+            <path d="M24 22L27 -13Q50 -20 73 -13L76 22Q50 12 24 22Z" fill="#10262B" />
+            <path d="M24 22Q50 12 76 22L75 12Q50 2 25 12Z" fill="#ffffff" /></svg
+        ></span>
+        <figcaption>Sem pôster</figcaption>
+      </figure>
+      <figure>
+        <span style="background: #f2a154; padding: 8px"
+          ><svg aria-hidden="true" width="50" height="50" viewBox="0 0 48 48" style="flex: none; display: block">
+            <path d="M4 19H44V42H4Z" fill="#10262B" />
+            <path d="M4 17L2.500 9L41 2L42.500 10Z" fill="#10262B" />
+            <path d="M9 8L15 14.800L21 13.700L15 6.900ZM22 5.600L28 12.500L34 11.400L28 4.500Z" fill="#ffffff" />
+            <path d="M20 25L31 30.500L20 36Z" fill="#ffffff" /></svg
+        ></span>
+        <figcaption>Espaço do pôster</figcaption>
+      </figure>
+    </div>
+  </body>
+</html>

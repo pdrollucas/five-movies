@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Escolha rápida</title>
+    <style>
+      @font-face {
+        font-family: "Big Shoulders Display";
+        src: url("fontes/big-shoulders-display-800.woff2") format("woff2");
+        font-weight: 800;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("fontes/barlow-500.woff2") format("woff2");
+        font-weight: 500;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("fontes/barlow-600.woff2") format("woff2");
+        font-weight: 600;
+      }
+      body {
+        margin: 0;
+      }
+      a {
+        color: #ffffff;
+      }
+      a:hover {
+        color: #ffd65c;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      select:focus-visible {
+        outline: 3px solid currentColor;
+        outline-offset: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      style="
+        width: 390px;
+        height: 844px;
+        box-sizing: border-box;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        font-family: Barlow, Arial, sans-serif;
+        background: #0f4650;
+        color: #ffffff;
+      "
+    >
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 390 150"
+        style="position: absolute; left: 0; top: 0; width: 390px; height: 150px"
+      >
+        <defs>
+          <clipPath id="ar"><path d="M87 150V122A108 80 0 0 1 303 122V150Z"></path></clipPath>
+        </defs>
+        <path d="M195 150L715 150L709 69Z" fill="#175A66"></path>
+        <path d="M195 150L690 -11L658 -86Z" fill="#175A66"></path>
+        <path d="M195 150L616 -156L563 -218Z" fill="#175A66"></path>
+        <path d="M195 150L501 -271L431 -313Z" fill="#175A66"></path>
+        <path d="M195 150L356 -345L276 -364Z" fill="#175A66"></path>
+        <path d="M195 150L195 -370L114 -364Z" fill="#175A66"></path>
+        <path d="M195 150L34 -345L-41 -313Z" fill="#175A66"></path>
+        <path d="M195 150L-111 -271L-173 -218Z" fill="#175A66"></path>
+        <path d="M195 150L-226 -156L-268 -86Z" fill="#175A66"></path>
+        <path d="M195 150L-300 -11L-319 69Z" fill="#175A66"></path>
+        <path d="M63 150V122A132 104 0 0 1 327 122V150Z" fill="#B31E28"></path>
+        <path d="M87 150V122A108 80 0 0 1 303 122V150Z" fill="#7E121A"></path>
+        <g clip-path="url(#ar)"></g>
+        <path d="M87 150V122A108 80 0 0 1 303 122V150" fill="none" stroke="#FFD65C" stroke-width="3"></path>
+        <circle cx="75.0" cy="122.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="78.5" cy="100.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="88.7" cy="79.2" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="105.2" cy="61.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="126.8" cy="46.3" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="152.4" cy="36.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="180.5" cy="30.7" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="209.5" cy="30.7" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="237.6" cy="36.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="263.2" cy="46.3" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="284.8" cy="61.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="301.3" cy="79.2" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="311.5" cy="100.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="315.0" cy="122.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle></svg
+      ><a
+        href="1-inicio.html"
+        aria-label="Voltar para o início"
+        style="
+          position: absolute;
+          z-index: 2;
+          left: 12px;
+          top: 12px;
+          width: 46px;
+          height: 46px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 23px;
+          background: #fff3c9;
+          color: #10262b;
+        "
+        ><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22">
+          <path d="M13.500 4L6.500 11l7 7" fill="none" stroke="currentColor" stroke-width="3"></path></svg
+      ></a>
+      <header style="position: relative; height: 138px; flex: none; text-align: center">
+        <h1
+          style="
+            margin: 0;
+            padding-top: 50px;
+            font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+            font-weight: 800;
+            line-height: 1;
+            letter-spacing: 0.02em;
+            color: #fff3c9;
+          "
+        >
+          <span style="display: block; font-size: 23px; line-height: 1">ESCOLHA</span
+          ><span style="display: block; margin-top: 7px; font-size: 49px; line-height: 1">RÁPIDA</span>
+        </h1>
+      </header>
+      <div
+        style="
+          position: relative;
+          z-index: 1;
+          flex: none;
+          padding: 9px 0 10px;
+          background: #b31e28;
+          border-bottom: 9px solid #5e0b12;
+          text-align: center;
+        "
+      >
+        <h2 style="margin: 0; font-size: 21px; line-height: 1.2; font-weight: 600">O que você quer ver?</h2>
+      </div>
+      <main style="flex: 1; min-height: 0; padding: 14px 16px 14px; display: flex">
+        <div
+          role="group"
+          aria-label="Gênero"
+          style="
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            grid-template-rows: repeat(3, minmax(0, 1fr));
+            gap: 6px;
+          "
+        >
+          <button
+            type="button"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 8px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" style="flex: none; display: block">
+              <rect x="6" y="6" width="36" height="36" rx="8" fill="#FFF3C9"></rect>
+              <g fill="#10262B">
+                <circle cx="15" cy="15" r="4"></circle>
+                <circle cx="33" cy="15" r="4"></circle>
+                <circle cx="24" cy="24" r="4"></circle>
+                <circle cx="15" cy="33" r="4"></circle>
+                <circle cx="33" cy="33" r="4"></circle>
+              </g></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 19px;
+                line-height: 1;
+              "
+              >QUALQUER</span
+            ></button
+          ><button
+            type="button"
+            aria-pressed="true"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 8px;
+              background: #f3a9b5;
+              color: #10262b;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" style="flex: none; display: block">
+              <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" fill="#F2A154"></path>
+              <g fill="#10262B">
+                <path
+                  d="M12 20Q16 15 20 20Q16 23 12 20ZM28 20Q32 15 36 20Q32 23 28 20ZM13 28Q24 33 35 28Q33 39 24 39T13 28Z"
+                ></path>
+              </g></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 19px;
+                line-height: 1;
+              "
+              >COMÉDIA</span
+            ></button
+          ><button
+            type="button"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 8px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" style="flex: none; display: block">
+              <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" fill="#8CCBE0"></path>
+              <g fill="#10262B">
+                <path
+                  d="M12 22Q16 17 20 19Q17 24 12 22ZM28 19Q32 17 36 22Q31 24 28 19ZM14 38Q16 29 24 29T34 38Q24 32 14 38Z"
+                ></path>
+              </g></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 19px;
+                line-height: 1;
+              "
+              >DRAMA</span
+            ></button
+          ><button
+            type="button"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 8px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" style="flex: none; display: block">
+              <path
+                transform="translate(24 26) scale(2)"
+                d="M0 9C-14 -1 -9 -11 -4 -10Q-1 -9.500 0 -6Q1 -9.500 4 -10C9 -11 14 -1 0 9Z"
+                fill="#E8505B"
+              ></path></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 19px;
+                line-height: 1;
+              "
+              >ROMANCE</span
+            ></button
+          ><button
+            type="button"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 8px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" style="flex: none; display: block">
+              <path
+                d="M24 2L29 14L41 7L36 19L47 24L36 29L41 41L29 35L24 46L19 35L7 41L12 29L1 24L12 19L7 7L19 14Z"
+                fill="#F2A154"
+              ></path>
+              <path d="M24 14L27 21L34 24L27 27L24 34L21 27L14 24L21 21Z" fill="#FFF3C9"></path></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 19px;
+                line-height: 1;
+              "
+              >AÇÃO</span
+            ></button
+          ><button
+            type="button"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 8px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" style="flex: none; display: block">
+              <circle cx="24" cy="24" r="21" fill="#FFF3C9" stroke="#10262B" stroke-width="3"></circle>
+              <path d="M33 13L28 28L20 20Z" fill="#B31E28"></path>
+              <path d="M15 35L20 20L28 28Z" fill="#10262B"></path></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 19px;
+                line-height: 1;
+              "
+              >AVENTURA</span
+            ></button
+          ><button
+            type="button"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 8px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" style="flex: none; display: block">
+              <circle cx="24" cy="24" r="14" fill="#F3A9B5"></circle>
+              <path
+                d="M11 31Q-2 41 4 43Q14 45 32 30T45 6Q41 2 33 12"
+                fill="none"
+                stroke="#FFF3C9"
+                stroke-width="4"
+                stroke-linecap="round"
+              ></path></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 19px;
+                line-height: 1;
+              "
+              >FICÇÃO</span
+            ></button
+          ><button
+            type="button"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 8px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" style="flex: none; display: block">
+              <path d="M7 45V22Q7 4 24 4T41 22V45L35 39L29.500 45L24 39L18.500 45L13 39Z" fill="#FFF3C9"></path>
+              <g fill="#10262B">
+                <ellipse cx="18" cy="21" rx="3.500" ry="5"></ellipse>
+                <ellipse cx="30" cy="21" rx="3.500" ry="5"></ellipse>
+                <ellipse cx="24" cy="32" rx="3" ry="4"></ellipse>
+              </g></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 19px;
+                line-height: 1;
+              "
+              >TERROR</span
+            ></button
+          ><button
+            type="button"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 8px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" style="flex: none; display: block">
+              <circle cx="20" cy="20" r="14" fill="#D6EEF5" stroke="#10262B" stroke-width="5"></circle>
+              <path d="M31 31L43 43" stroke="#FFD65C" stroke-width="8" stroke-linecap="round"></path>
+              <path
+                d="M12 19Q13 12 20 12"
+                stroke="#fff"
+                stroke-width="3"
+                fill="none"
+                stroke-linecap="round"
+              ></path></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 19px;
+                line-height: 1;
+              "
+              >SUSPENSE</span
+            ></button
+          ><button
+            type="button"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 8px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" style="flex: none; display: block">
+              <path d="M11 29L14 10Q19 6 24 11Q29 6 34 10L37 29Z" fill="#10262B"></path>
+              <path d="M1 32Q24 24 47 32Q42 39 24 36Q6 39 1 32Z" fill="#10262B"></path>
+              <path d="M11.500 27Q24 23 36.500 27L35.500 20Q24 16 12.500 20Z" fill="#E8505B"></path></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 19px;
+                line-height: 1;
+              "
+              >CRIME</span
+            ></button
+          ><button
+            type="button"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 8px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" style="flex: none; display: block">
+              <g fill="none" stroke="#7FCB9B" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M24 45V8" stroke-width="10"></path>
+                <path d="M24 33H12Q9 33 9 29V21M24 27H36Q39 27 39 23V15" stroke-width="7"></path>
+              </g></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 19px;
+                line-height: 1;
+              "
+              >FAROESTE</span
+            ></button
+          ><button
+            type="button"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 8px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" style="flex: none; display: block">
+              <circle cx="24" cy="24" r="20" fill="none" stroke="#FFF3C9" stroke-width="3.500"></circle>
+              <path d="M24 14V34M14 24H34" stroke="#FFF3C9" stroke-width="4"></path></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 19px;
+                line-height: 1;
+              "
+              >MAIS</span
+            >
+          </button>
+        </div>
+      </main>
+      <div style="flex: none; display: flex; gap: 8px; padding: 0 16px 14px">
+        <button
+          type="button"
+          style="
+            box-sizing: border-box;
+            height: 56px;
+            border: 2px solid #7fb0b5;
+            background: transparent;
+            color: #ffffff;
+            font: inherit;
+            text-align: left;
+            cursor: pointer;
+            flex: 1;
+            min-width: 0;
+            padding: 0 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+          "
+        >
+          <span style="display: flex; flex-direction: column; gap: 1px"
+            ><span style="font-size: 14px; line-height: 1.2; font-weight: 500; color: #cfe3e5">Época</span
+            ><strong style="font-size: 18px; line-height: 1.2; font-weight: 600; white-space: nowrap"
+              >2000 a 2009</strong
+            ></span
+          ><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" style="flex: none; pointer-events: none">
+            <path d="M2 5l6 6 6-6" fill="none" stroke="#FFF3C9" stroke-width="2.8"></path>
+          </svg></button
+        ><button
+          type="button"
+          style="
+            box-sizing: border-box;
+            height: 56px;
+            border: 2px solid #7fb0b5;
+            background: transparent;
+            color: #ffffff;
+            font: inherit;
+            text-align: left;
+            cursor: pointer;
+            flex: 1;
+            min-width: 0;
+            padding: 0 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+          "
+        >
+          <span style="display: flex; flex-direction: column; gap: 1px"
+            ><span style="font-size: 14px; line-height: 1.2; font-weight: 500; color: #cfe3e5">Duração</span
+            ><strong style="font-size: 18px; line-height: 1.2; font-weight: 600; white-space: nowrap"
+              >Até 2 horas</strong
+            ></span
+          ><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" style="flex: none; pointer-events: none">
+            <path d="M2 5l6 6 6-6" fill="none" stroke="#FFF3C9" stroke-width="2.8"></path>
+          </svg>
+        </button>
+      </div>
+      <div style="flex: none; padding: 12px 16px 20px; background: #0b363e">
+        <a
+          href="6-seus-cinco-filmes.html"
+          style="
+            box-sizing: border-box;
+            text-decoration: none;
+            border: 0;
+            font: inherit;
+            text-align: left;
+            cursor: pointer;
+            width: 100%;
+            height: 70px;
+            padding: 0;
+            display: flex;
+            align-items: stretch;
+            background: #ffd65c;
+            color: #10262b;
+            -webkit-mask:
+              radial-gradient(circle 11px at 0 50%, transparent 97%, #000) left / 51% 100% no-repeat,
+              radial-gradient(circle 11px at 100% 50%, transparent 97%, #000) right / 51% 100% no-repeat;
+            mask:
+              radial-gradient(circle 11px at 0 50%, transparent 97%, #000) left / 51% 100% no-repeat,
+              radial-gradient(circle 11px at 100% 50%, transparent 97%, #000) right / 51% 100% no-repeat;
+          "
+          ><span
+            style="
+              flex: 1;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding-left: 14px;
+              font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+              font-weight: 800;
+              font-size: 37px;
+              line-height: 1;
+            "
+            >SORTEAR 5 FILMES</span
+          ><span
+            style="
+              width: 70px;
+              margin: 9px 0;
+              border-left: 3px dashed #10262b;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            "
+            ><svg aria-hidden="true" width="32" height="32" viewBox="0 0 30 30" style="flex: none">
+              <rect width="30" height="30" rx="7" fill="#10262B"></rect>
+              <g fill="#FFD65C">
+                <circle cx="8.5" cy="8.5" r="3"></circle>
+                <circle cx="21.5" cy="8.5" r="3"></circle>
+                <circle cx="15" cy="15" r="3"></circle>
+                <circle cx="8.5" cy="21.5" r="3"></circle>
+                <circle cx="21.5" cy="21.5" r="3"></circle>
+              </g></svg></span
+        ></a>
+      </div>
+    </div>
+  </body>
+</html>

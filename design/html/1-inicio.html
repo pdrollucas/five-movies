@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bilheteria</title>
+    <style>
+      @font-face {
+        font-family: "Big Shoulders Display";
+        src: url("fontes/big-shoulders-display-800.woff2") format("woff2");
+        font-weight: 800;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("fontes/barlow-500.woff2") format("woff2");
+        font-weight: 500;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("fontes/barlow-600.woff2") format("woff2");
+        font-weight: 600;
+      }
+      body {
+        margin: 0;
+      }
+      a {
+        color: #ffffff;
+      }
+      a:hover {
+        color: #ffd65c;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      select:focus-visible {
+        outline: 3px solid currentColor;
+        outline-offset: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      style="
+        width: 390px;
+        height: 844px;
+        box-sizing: border-box;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        font-family: Barlow, Arial, sans-serif;
+        background: #0f4650;
+        color: #ffffff;
+      "
+    >
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 390 200"
+        style="position: absolute; left: 0; top: 0; width: 390px; height: 200px"
+      >
+        <path d="M195 200L615 200L610 134Z" fill="#175A66"></path>
+        <path d="M195 200L594 70L569 9Z" fill="#175A66"></path>
+        <path d="M195 200L535 -47L492 -97Z" fill="#175A66"></path>
+        <path d="M195 200L442 -140L386 -174Z" fill="#175A66"></path>
+        <path d="M195 200L325 -199L261 -215Z" fill="#175A66"></path>
+        <path d="M195 200L195 -220L129 -215Z" fill="#175A66"></path>
+        <path d="M195 200L65 -199L4 -174Z" fill="#175A66"></path>
+        <path d="M195 200L-52 -140L-102 -97Z" fill="#175A66"></path>
+        <path d="M195 200L-145 -47L-179 9Z" fill="#175A66"></path>
+        <path d="M195 200L-204 70L-220 134Z" fill="#175A66"></path>
+        <path d="M21 200V160A174 148 0 0 1 369 160V200Z" fill="#B31E28"></path>
+        <path d="M49 200V160A146 120 0 0 1 341 160V200Z" fill="#7E121A"></path>
+        <path d="M49 200V160A146 120 0 0 1 341 160V200" fill="none" stroke="#FFD65C" stroke-width="3"></path>
+        <circle cx="35.0" cy="160.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="37.7" cy="135.4" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="45.8" cy="111.6" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="59.0" cy="89.5" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="76.8" cy="69.7" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="98.6" cy="53.1" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="123.7" cy="40.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="151.2" cy="31.1" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="180.2" cy="26.6" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="209.8" cy="26.6" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="238.8" cy="31.1" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="266.3" cy="40.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="291.4" cy="53.1" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="313.2" cy="69.7" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="331.0" cy="89.5" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="344.2" cy="111.6" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="352.3" cy="135.4" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+        <circle cx="355.0" cy="160.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2"></circle>
+      </svg>
+      <header style="position: relative; height: 178px; flex: none">
+        <a
+          href="7-sobre.html"
+          style="position: absolute; right: 14px; top: 4px; padding: 12px 0; font-size: 16px; font-weight: 600"
+          >Sobre</a
+        ><strong
+          style="
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 64px;
+            text-align: center;
+            font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+            font-weight: 800;
+            font-size: 61px;
+            line-height: 0.9;
+            letter-spacing: 0.02em;
+            color: #fff3c9;
+          "
+          >CINCO<br />FILMES</strong
+        >
+      </header>
+      <main style="position: relative; flex: 1; display: flex; flex-direction: column">
+        <div
+          style="
+            position: relative;
+            z-index: 1;
+            padding: 12px 0 13px;
+            background: #b31e28;
+            border-bottom: 10px solid #5e0b12;
+            text-align: center;
+          "
+        >
+          <h1 style="margin: 0; font-size: 23px; line-height: 1.2; font-weight: 600">Retire seu ingresso para hoje</h1>
+        </div>
+        <div style="flex: 1; display: flex; flex-direction: column; margin: 0 16px">
+          <a
+            href="2-historia-do-cinema.html"
+            style="
+              flex: 1;
+              display: flex;
+              background: #ffd65c;
+              color: #10262b;
+              text-decoration: none;
+              -webkit-mask:
+                linear-gradient(#000 0 0) top / 100% 51% no-repeat,
+                radial-gradient(circle 14px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                linear-gradient(#000 0 0) top / 100% 51% no-repeat,
+                radial-gradient(circle 14px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+            ><span
+              style="
+                flex: 1;
+                min-width: 0;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                gap: 6px;
+                padding-left: 20px;
+              "
+              ><h2
+                style="
+                  margin: 0;
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  display: flex;
+                  align-items: center;
+                  gap: 9px;
+                  letter-spacing: 0.01em;
+                "
+              >
+                <span style="font-size: 63px; line-height: 1; color: #10262b">HISTÓRIA</span>
+                <span style="font-size: 24px; line-height: 0.98; color: #a3141f">DO<br />CINEMA</span>
+              </h2>
+              <span style="font-size: 16px; line-height: 1.2; font-weight: 500"
+                >Do expressionismo ao Dogma 95</span
+              ></span
+            ><span
+              style="
+                width: 50px;
+                margin: 14px 0;
+                border-left: 3px dashed #10262b;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+              ><svg aria-hidden="true" width="28" height="28" viewBox="0 0 26 26" style="flex: none">
+                <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                <path
+                  d="M10.5 7.5L16 13l-5.5 5.5"
+                  fill="none"
+                  stroke="#ffffff"
+                  stroke-width="2.6"
+                ></path></svg></span></a
+          ><span
+            aria-hidden="true"
+            style="height: 0; margin: 0 18px; border-top: 4px dotted #0f4650; position: relative; z-index: 1"
+          ></span
+          ><a
+            href="5-escolha-rapida.html"
+            style="
+              flex: 1;
+              display: flex;
+              background: #f3a9b5;
+              color: #10262b;
+              text-decoration: none;
+              -webkit-mask:
+                radial-gradient(circle 14px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 14px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+            ><span
+              style="
+                flex: 1;
+                min-width: 0;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                gap: 6px;
+                padding-left: 20px;
+              "
+              ><h2
+                style="
+                  margin: 0;
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  display: flex;
+                  align-items: center;
+                  gap: 9px;
+                  letter-spacing: 0.01em;
+                "
+              >
+                <span style="font-size: 24px; line-height: 0.98; color: #a3141f">ESCOLHA</span>
+                <span style="font-size: 63px; line-height: 1; color: #10262b">RÁPIDA</span>
+              </h2>
+              <span style="font-size: 16px; line-height: 1.2; font-weight: 500">Gênero, época e duração</span></span
+            ><span
+              style="
+                width: 50px;
+                margin: 14px 0;
+                border-left: 3px dashed #10262b;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+              ><svg aria-hidden="true" width="28" height="28" viewBox="0 0 26 26" style="flex: none">
+                <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                <path
+                  d="M10.5 7.5L16 13l-5.5 5.5"
+                  fill="none"
+                  stroke="#ffffff"
+                  stroke-width="2.6"
+                ></path></svg></span></a
+          ><span
+            aria-hidden="true"
+            style="height: 0; margin: 0 18px; border-top: 4px dotted #0f4650; position: relative; z-index: 1"
+          ></span
+          ><a
+            href="4-pelo-humor.html"
+            style="
+              flex: 1;
+              display: flex;
+              background: #bfe6d3;
+              color: #10262b;
+              text-decoration: none;
+              -webkit-mask:
+                radial-gradient(circle 14px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 14px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 14px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+            ><span
+              style="
+                flex: 1;
+                min-width: 0;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                gap: 6px;
+                padding-left: 20px;
+              "
+              ><h2
+                style="
+                  margin: 0;
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  display: flex;
+                  align-items: center;
+                  gap: 9px;
+                  letter-spacing: 0.01em;
+                "
+              >
+                <span style="font-size: 24px; line-height: 0.98; color: #a3141f">PELO</span>
+                <span style="font-size: 63px; line-height: 1; color: #10262b">HUMOR</span>
+              </h2>
+              <span style="font-size: 16px; line-height: 1.2; font-weight: 500">Conte como você está</span></span
+            ><span
+              style="
+                width: 50px;
+                margin: 14px 0;
+                border-left: 3px dashed #10262b;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+              ><svg aria-hidden="true" width="28" height="28" viewBox="0 0 26 26" style="flex: none">
+                <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                <path d="M10.5 7.5L16 13l-5.5 5.5" fill="none" stroke="#ffffff" stroke-width="2.6"></path></svg></span
+          ></a>
+        </div>
+        <div style="margin-top: 18px; padding: 15px 16px 22px; background: #0b363e">
+          <p style="margin: 0 0 10px; font-size: 17px; line-height: 1.2; font-weight: 500">
+            Com pressa? Sorteie direto de uma lista.
+          </p>
+          <div style="display: flex; gap: 12px">
+            <a
+              href="6i-resultado-novidades.html"
+              style="
+                flex: 1;
+                height: 88px;
+                box-sizing: border-box;
+                padding: 0 12px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                gap: 4px;
+                background: #f6f9fb;
+                border: 4px solid #b31e28;
+                color: #10262b;
+                text-decoration: none;
+              "
+              ><strong
+                style="
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: 25px;
+                  line-height: 0.98;
+                "
+                >Novidades</strong
+              ><span style="font-size: 14px; line-height: 1.2; font-weight: 500">Últimos 12 meses</span></a
+            ><a
+              href="6j-resultado-oscar.html"
+              style="
+                flex: 1;
+                height: 88px;
+                box-sizing: border-box;
+                padding: 0 12px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                gap: 4px;
+                background: #f6f9fb;
+                border: 4px solid #b31e28;
+                color: #10262b;
+                text-decoration: none;
+              "
+              ><strong
+                style="
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: 25px;
+                  line-height: 0.98;
+                "
+                >Vencedores<br />do Oscar</strong
+              ><span style="font-size: 14px; line-height: 1.2; font-weight: 500">Melhor Filme</span></a
+            >
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

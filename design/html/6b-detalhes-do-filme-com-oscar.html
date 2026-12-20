@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Seus cinco filmes</title>
+    <style>
+      @font-face {
+        font-family: "Big Shoulders Display";
+        src: url("fontes/big-shoulders-display-800.woff2") format("woff2");
+        font-weight: 800;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("fontes/barlow-500.woff2") format("woff2");
+        font-weight: 500;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("fontes/barlow-600.woff2") format("woff2");
+        font-weight: 600;
+      }
+      body {
+        margin: 0;
+      }
+      a {
+        color: #ffffff;
+      }
+      a:hover {
+        color: #ffd65c;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      select:focus-visible {
+        outline: 3px solid currentColor;
+        outline-offset: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      style="
+        width: 390px;
+        height: 844px;
+        box-sizing: border-box;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        font-family: Barlow, Arial, sans-serif;
+        background: #0f4650;
+        color: #ffffff;
+      "
+    >
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 390 150"
+        style="position: absolute; left: 0; top: 0; width: 390px; height: 150px"
+      >
+        <defs>
+          <clipPath id="ar"><path d="M87 150V122A108 80 0 0 1 303 122V150Z" /></clipPath>
+        </defs>
+        <path d="M195 150L715 150L709 69Z" fill="#175A66" />
+        <path d="M195 150L690 -11L658 -86Z" fill="#175A66" />
+        <path d="M195 150L616 -156L563 -218Z" fill="#175A66" />
+        <path d="M195 150L501 -271L431 -313Z" fill="#175A66" />
+        <path d="M195 150L356 -345L276 -364Z" fill="#175A66" />
+        <path d="M195 150L195 -370L114 -364Z" fill="#175A66" />
+        <path d="M195 150L34 -345L-41 -313Z" fill="#175A66" />
+        <path d="M195 150L-111 -271L-173 -218Z" fill="#175A66" />
+        <path d="M195 150L-226 -156L-268 -86Z" fill="#175A66" />
+        <path d="M195 150L-300 -11L-319 69Z" fill="#175A66" />
+        <path d="M63 150V122A132 104 0 0 1 327 122V150Z" fill="#B31E28" />
+        <path d="M87 150V122A108 80 0 0 1 303 122V150Z" fill="#7E121A" />
+        <g clip-path="url(#ar)"></g>
+        <path d="M87 150V122A108 80 0 0 1 303 122V150" fill="none" stroke="#FFD65C" stroke-width="3" />
+        <circle cx="75.0" cy="122.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="78.5" cy="100.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="88.7" cy="79.2" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="105.2" cy="61.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="126.8" cy="46.3" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="152.4" cy="36.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="180.5" cy="30.7" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="209.5" cy="30.7" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="237.6" cy="36.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="263.2" cy="46.3" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="284.8" cy="61.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="301.3" cy="79.2" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="311.5" cy="100.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="315.0" cy="122.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" /></svg
+      ><a
+        href="5-escolha-rapida.html"
+        aria-label="Voltar"
+        style="
+          position: absolute;
+          z-index: 2;
+          left: 12px;
+          top: 12px;
+          width: 46px;
+          height: 46px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 23px;
+          background: #fff3c9;
+          color: #10262b;
+        "
+        ><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22">
+          <path d="M13.500 4L6.500 11l7 7" fill="none" stroke="currentColor" stroke-width="3" /></svg
+      ></a>
+      <header
+        style="
+          position: relative;
+          height: 138px;
+          flex: none;
+          display: flex;
+          align-items: flex-end;
+          justify-content: center;
+        "
+      >
+        <svg
+          aria-hidden="true"
+          width="92"
+          height="92"
+          viewBox="-8 -30 116 130"
+          style="flex: none; display: block; overflow: visible"
+        >
+          <circle cx="50" cy="50" r="49" fill="#BFE6D3" />
+          <path
+            d="M22 44Q31 33 40 44M60 44Q69 33 78 44"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M27 60H73Q70 84 50 84T27 60Z" fill="#10262B" />
+          <path d="M38 78Q50 68 62 78Q56 84 50 84T38 78Z" fill="#B31E28" />
+          <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+          <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+        </svg>
+      </header>
+      <div
+        style="
+          position: relative;
+          z-index: 1;
+          flex: none;
+          padding: 7px 0 8px;
+          background: #b31e28;
+          border-bottom: 9px solid #5e0b12;
+          text-align: center;
+        "
+      >
+        <h1
+          style="
+            margin: 0;
+            font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+            font-weight: 800;
+            font-size: 32px;
+            line-height: 1.1;
+            letter-spacing: 0.01em;
+            color: #fff3c9;
+          "
+        >
+          ACHEI CINCO PARA VOCÊ
+        </h1>
+      </div>
+      <main
+        aria-live="polite"
+        style="
+          flex: 1;
+          min-height: 0;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          padding: 18px 18px 8px;
+        "
+      >
+        <div
+          style="
+            flex: 1;
+            min-height: 0;
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            grid-template-rows: repeat(2, minmax(0, 1fr));
+            gap: 12px 11px;
+          "
+        >
+          <button
+            type="button"
+            aria-label="O Auto da Compadecida, 2000, 1h44"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              min-width: 0;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              justify-content: flex-start;
+              gap: 9px;
+              background: transparent;
+              color: #ffffff;
+            "
+          >
+            <span
+              style="
+                position: relative;
+                display: block;
+                box-sizing: border-box;
+                width: 100%;
+                padding: 5px;
+                background: #fff3c9;
+                outline: 3px solid #f2a900;
+              "
+              ><span
+                style="
+                  width: 100%;
+                  height: 158px;
+                  flex: none;
+                  box-sizing: border-box;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                  gap: 8px;
+                  background: #f2a154;
+                  color: #10262b;
+                  border: 0px solid #10262b;
+                "
+                ><svg
+                  aria-hidden="true"
+                  width="50"
+                  height="50"
+                  viewBox="18 -32 64 64"
+                  style="flex: none; display: none"
+                >
+                  <path d="M24 22L27 -13Q50 -20 73 -13L76 22Q50 12 24 22Z" fill="#10262B" />
+                  <path d="M24 22Q50 12 76 22L75 12Q50 2 25 12Z" fill="#ffffff" /></svg
+                ><svg aria-hidden="true" width="50" height="50" viewBox="0 0 48 48" style="flex: none; display: block">
+                  <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" fill="#10262B" />
+                  <g fill="#ffffff">
+                    <path
+                      d="M12 20Q16 15 20 20Q16 23 12 20ZM28 20Q32 15 36 20Q32 23 28 20ZM13 28Q24 33 35 28Q33 39 24 39T13 28Z"
+                    />
+                  </g></svg
+                ><span style="font-size: 14px; line-height: 1; font-weight: 600">Pôster</span></span
+              ><span style="position: absolute; right: -5px; top: -9px; display: none"
+                ><svg aria-hidden="true" width="42" height="52" viewBox="0 0 48 60" style="flex: none; display: block">
+                  <path
+                    d="M11 34L6 58L17 52L24 59V34Z"
+                    fill="#B31E28"
+                    stroke="#10262B"
+                    stroke-width="2.500"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M37 34L42 58L31 52L24 59V34Z"
+                    fill="#D8394A"
+                    stroke="#10262B"
+                    stroke-width="2.500"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="24" cy="23" r="21" fill="#F2A900" stroke="#10262B" stroke-width="2.500" />
+                  <circle cx="24" cy="23" r="15.500" fill="#FFD65C" />
+                  <path
+                    d="M24 11.500L27.500 19L35.500 20L29.600 25.600L31.100 33.600L24 29.700L16.900 33.600L18.400 25.600L12.500 20L20.500 19Z"
+                    fill="#10262B"
+                  /></svg></span></span
+            ><span style="display: flex; flex-direction: column; gap: 4px"
+              ><strong
+                style="
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: 19px;
+                  line-height: 1.06;
+                  text-wrap: balance;
+                "
+                >O AUTO DA COMPADECIDA</strong
+              ><span style="font-size: 14px; line-height: 1.2; font-weight: 500; color: #cfe3e5">2000, 1h44</span></span
+            ></button
+          ><button
+            type="button"
+            aria-label="Chicago, 2002, 1h53, vencedor do Oscar de Melhor Filme"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              min-width: 0;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              justify-content: flex-start;
+              gap: 9px;
+              background: transparent;
+              color: #ffffff;
+            "
+          >
+            <span
+              style="
+                position: relative;
+                display: block;
+                box-sizing: border-box;
+                width: 100%;
+                padding: 5px;
+                background: #fff3c9;
+                outline: 3px solid #f2a900;
+              "
+              ><span
+                style="
+                  width: 100%;
+                  height: 158px;
+                  flex: none;
+                  box-sizing: border-box;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                  gap: 8px;
+                  background: #8ccbe0;
+                  color: #10262b;
+                  border: 0px solid #10262b;
+                "
+                ><svg
+                  aria-hidden="true"
+                  width="50"
+                  height="50"
+                  viewBox="18 -32 64 64"
+                  style="flex: none; display: none"
+                >
+                  <path d="M24 22L27 -13Q50 -20 73 -13L76 22Q50 12 24 22Z" fill="#10262B" />
+                  <path d="M24 22Q50 12 76 22L75 12Q50 2 25 12Z" fill="#ffffff" /></svg
+                ><svg aria-hidden="true" width="50" height="50" viewBox="0 0 48 48" style="flex: none; display: block">
+                  <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" fill="#10262B" />
+                  <g fill="#ffffff">
+                    <path
+                      d="M12 20Q16 15 20 20Q16 23 12 20ZM28 20Q32 15 36 20Q32 23 28 20ZM13 28Q24 33 35 28Q33 39 24 39T13 28Z"
+                    />
+                  </g></svg
+                ><span style="font-size: 14px; line-height: 1; font-weight: 600">Pôster</span></span
+              ><span style="position: absolute; right: -5px; top: -9px; display: block"
+                ><svg aria-hidden="true" width="42" height="52" viewBox="0 0 48 60" style="flex: none; display: block">
+                  <path
+                    d="M11 34L6 58L17 52L24 59V34Z"
+                    fill="#B31E28"
+                    stroke="#10262B"
+                    stroke-width="2.500"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M37 34L42 58L31 52L24 59V34Z"
+                    fill="#D8394A"
+                    stroke="#10262B"
+                    stroke-width="2.500"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="24" cy="23" r="21" fill="#F2A900" stroke="#10262B" stroke-width="2.500" />
+                  <circle cx="24" cy="23" r="15.500" fill="#FFD65C" />
+                  <path
+                    d="M24 11.500L27.500 19L35.500 20L29.600 25.600L31.100 33.600L24 29.700L16.900 33.600L18.400 25.600L12.500 20L20.500 19Z"
+                    fill="#10262B"
+                  /></svg></span></span
+            ><span style="display: flex; flex-direction: column; gap: 4px"
+              ><strong
+                style="
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: 19px;
+                  line-height: 1.06;
+                  text-wrap: balance;
+                "
+                >CHICAGO</strong
+              ><span style="font-size: 14px; line-height: 1.2; font-weight: 500; color: #cfe3e5">2002, 1h53</span></span
+            ></button
+          ><button
+            type="button"
+            aria-label="Escola de Rock, 2003, 1h49"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              min-width: 0;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              justify-content: flex-start;
+              gap: 9px;
+              background: transparent;
+              color: #ffffff;
+            "
+          >
+            <span
+              style="
+                position: relative;
+                display: block;
+                box-sizing: border-box;
+                width: 100%;
+                padding: 5px;
+                background: #fff3c9;
+                outline: 3px solid #f2a900;
+              "
+              ><span
+                style="
+                  width: 100%;
+                  height: 158px;
+                  flex: none;
+                  box-sizing: border-box;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                  gap: 8px;
+                  background: #ffd65c;
+                  color: #10262b;
+                  border: 0px solid #10262b;
+                "
+                ><svg
+                  aria-hidden="true"
+                  width="50"
+                  height="50"
+                  viewBox="18 -32 64 64"
+                  style="flex: none; display: none"
+                >
+                  <path d="M24 22L27 -13Q50 -20 73 -13L76 22Q50 12 24 22Z" fill="#10262B" />
+                  <path d="M24 22Q50 12 76 22L75 12Q50 2 25 12Z" fill="#ffffff" /></svg
+                ><svg aria-hidden="true" width="50" height="50" viewBox="0 0 48 48" style="flex: none; display: block">
+                  <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" fill="#10262B" />
+                  <g fill="#ffffff">
+                    <path
+                      d="M12 20Q16 15 20 20Q16 23 12 20ZM28 20Q32 15 36 20Q32 23 28 20ZM13 28Q24 33 35 28Q33 39 24 39T13 28Z"
+                    />
+                  </g></svg
+                ><span style="font-size: 14px; line-height: 1; font-weight: 600">Pôster</span></span
+              ><span style="position: absolute; right: -5px; top: -9px; display: none"
+                ><svg aria-hidden="true" width="42" height="52" viewBox="0 0 48 60" style="flex: none; display: block">
+                  <path
+                    d="M11 34L6 58L17 52L24 59V34Z"
+                    fill="#B31E28"
+                    stroke="#10262B"
+                    stroke-width="2.500"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M37 34L42 58L31 52L24 59V34Z"
+                    fill="#D8394A"
+                    stroke="#10262B"
+                    stroke-width="2.500"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="24" cy="23" r="21" fill="#F2A900" stroke="#10262B" stroke-width="2.500" />
+                  <circle cx="24" cy="23" r="15.500" fill="#FFD65C" />
+                  <path
+                    d="M24 11.500L27.500 19L35.500 20L29.600 25.600L31.100 33.600L24 29.700L16.900 33.600L18.400 25.600L12.500 20L20.500 19Z"
+                    fill="#10262B"
+                  /></svg></span></span
+            ><span style="display: flex; flex-direction: column; gap: 4px"
+              ><strong
+                style="
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: 19px;
+                  line-height: 1.06;
+                  text-wrap: balance;
+                "
+                >ESCOLA DE ROCK</strong
+              ><span style="font-size: 14px; line-height: 1.2; font-weight: 500; color: #cfe3e5">2003, 1h49</span></span
+            ></button
+          ><button
+            type="button"
+            aria-label="Todo Mundo Quase Morto, 2004, 1h39"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              min-width: 0;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              justify-content: flex-start;
+              gap: 9px;
+              background: transparent;
+              color: #ffffff;
+            "
+          >
+            <span
+              style="
+                position: relative;
+                display: block;
+                box-sizing: border-box;
+                width: 100%;
+                padding: 5px;
+                background: #fff3c9;
+                outline: 3px solid #f2a900;
+              "
+              ><span
+                style="
+                  width: 100%;
+                  height: 158px;
+                  flex: none;
+                  box-sizing: border-box;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                  gap: 8px;
+                  background: #bfe6d3;
+                  color: #10262b;
+                  border: 0px solid #10262b;
+                "
+                ><svg
+                  aria-hidden="true"
+                  width="50"
+                  height="50"
+                  viewBox="18 -32 64 64"
+                  style="flex: none; display: none"
+                >
+                  <path d="M24 22L27 -13Q50 -20 73 -13L76 22Q50 12 24 22Z" fill="#10262B" />
+                  <path d="M24 22Q50 12 76 22L75 12Q50 2 25 12Z" fill="#ffffff" /></svg
+                ><svg aria-hidden="true" width="50" height="50" viewBox="0 0 48 48" style="flex: none; display: block">
+                  <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" fill="#10262B" />
+                  <g fill="#ffffff">
+                    <path
+                      d="M12 20Q16 15 20 20Q16 23 12 20ZM28 20Q32 15 36 20Q32 23 28 20ZM13 28Q24 33 35 28Q33 39 24 39T13 28Z"
+                    />
+                  </g></svg
+                ><span style="font-size: 14px; line-height: 1; font-weight: 600">Pôster</span></span
+              ><span style="position: absolute; right: -5px; top: -9px; display: none"
+                ><svg aria-hidden="true" width="42" height="52" viewBox="0 0 48 60" style="flex: none; display: block">
+                  <path
+                    d="M11 34L6 58L17 52L24 59V34Z"
+                    fill="#B31E28"
+                    stroke="#10262B"
+                    stroke-width="2.500"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M37 34L42 58L31 52L24 59V34Z"
+                    fill="#D8394A"
+                    stroke="#10262B"
+                    stroke-width="2.500"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="24" cy="23" r="21" fill="#F2A900" stroke="#10262B" stroke-width="2.500" />
+                  <circle cx="24" cy="23" r="15.500" fill="#FFD65C" />
+                  <path
+                    d="M24 11.500L27.500 19L35.500 20L29.600 25.600L31.100 33.600L24 29.700L16.900 33.600L18.400 25.600L12.500 20L20.500 19Z"
+                    fill="#10262B"
+                  /></svg></span></span
+            ><span style="display: flex; flex-direction: column; gap: 4px"
+              ><strong
+                style="
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: 19px;
+                  line-height: 1.06;
+                  text-wrap: balance;
+                "
+                >TODO MUNDO QUASE MORTO</strong
+              ><span style="font-size: 14px; line-height: 1.2; font-weight: 500; color: #cfe3e5">2004, 1h39</span></span
+            ></button
+          ><button
+            type="button"
+            aria-label="Saneamento Básico, o Filme, 2007, 1h52"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              min-width: 0;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              justify-content: flex-start;
+              gap: 9px;
+              background: transparent;
+              color: #ffffff;
+            "
+          >
+            <span
+              style="
+                position: relative;
+                display: block;
+                box-sizing: border-box;
+                width: 100%;
+                padding: 5px;
+                background: #fff3c9;
+                outline: 3px solid #f2a900;
+              "
+              ><span
+                style="
+                  width: 100%;
+                  height: 158px;
+                  flex: none;
+                  box-sizing: border-box;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                  gap: 8px;
+                  background: #f3a9b5;
+                  color: #10262b;
+                  border: 0px solid #10262b;
+                "
+                ><svg
+                  aria-hidden="true"
+                  width="50"
+                  height="50"
+                  viewBox="18 -32 64 64"
+                  style="flex: none; display: none"
+                >
+                  <path d="M24 22L27 -13Q50 -20 73 -13L76 22Q50 12 24 22Z" fill="#10262B" />
+                  <path d="M24 22Q50 12 76 22L75 12Q50 2 25 12Z" fill="#ffffff" /></svg
+                ><svg aria-hidden="true" width="50" height="50" viewBox="0 0 48 48" style="flex: none; display: block">
+                  <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" fill="#10262B" />
+                  <g fill="#ffffff">
+                    <path
+                      d="M12 20Q16 15 20 20Q16 23 12 20ZM28 20Q32 15 36 20Q32 23 28 20ZM13 28Q24 33 35 28Q33 39 24 39T13 28Z"
+                    />
+                  </g></svg
+                ><span style="font-size: 14px; line-height: 1; font-weight: 600">Pôster</span></span
+              ><span style="position: absolute; right: -5px; top: -9px; display: none"
+                ><svg aria-hidden="true" width="42" height="52" viewBox="0 0 48 60" style="flex: none; display: block">
+                  <path
+                    d="M11 34L6 58L17 52L24 59V34Z"
+                    fill="#B31E28"
+                    stroke="#10262B"
+                    stroke-width="2.500"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M37 34L42 58L31 52L24 59V34Z"
+                    fill="#D8394A"
+                    stroke="#10262B"
+                    stroke-width="2.500"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="24" cy="23" r="21" fill="#F2A900" stroke="#10262B" stroke-width="2.500" />
+                  <circle cx="24" cy="23" r="15.500" fill="#FFD65C" />
+                  <path
+                    d="M24 11.500L27.500 19L35.500 20L29.600 25.600L31.100 33.600L24 29.700L16.900 33.600L18.400 25.600L12.500 20L20.500 19Z"
+                    fill="#10262B"
+                  /></svg></span></span
+            ><span style="display: flex; flex-direction: column; gap: 4px"
+              ><strong
+                style="
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: 19px;
+                  line-height: 1.06;
+                  text-wrap: balance;
+                "
+                >SANEAMENTO BÁSICO, O FILME</strong
+              ><span style="font-size: 14px; line-height: 1.2; font-weight: 500; color: #cfe3e5">2007, 1h52</span></span
+            ></button
+          ><a
+            href="5-escolha-rapida.html"
+            style="
+              height: 168px;
+              box-sizing: border-box;
+              padding: 0 8px 0 12px;
+              display: flex;
+              flex-direction: column;
+              justify-content: center;
+              gap: 7px;
+              background: #f3a9b5;
+              color: #10262b;
+              text-decoration: none;
+              font-size: 15px;
+              line-height: 1.2;
+              font-weight: 600;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+            ><span style="font-size: 14px; color: #8e1220">Seu pedido</span><span>Comédia</span><span>2000 a 2009</span
+            ><span>Até 2 horas</span
+            ><span
+              style="
+                margin-top: 5px;
+                display: flex;
+                align-items: center;
+                gap: 7px;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 22px;
+                line-height: 1;
+              "
+              >MUDAR
+              <svg aria-hidden="true" width="24" height="24" viewBox="0 0 26 26" style="flex: none">
+                <circle cx="13" cy="13" r="13" fill="#B31E28" />
+                <path d="M10.5 7.5L16 13l-5.5 5.5" fill="none" stroke="#ffffff" stroke-width="2.6" /></svg></span
+          ></a>
+        </div>
+      </main>
+      <div style="flex: none; padding: 12px 16px 20px; background: #0b363e">
+        <button
+          type="button"
+          style="
+            border: 0;
+            font: inherit;
+            text-align: left;
+            cursor: pointer;
+            width: 100%;
+            height: 70px;
+            padding: 0;
+            display: flex;
+            align-items: stretch;
+            background: #ffd65c;
+            color: #10262b;
+            -webkit-mask:
+              radial-gradient(circle 11px at 0 50%, transparent 97%, #000) left / 51% 100% no-repeat,
+              radial-gradient(circle 11px at 100% 50%, transparent 97%, #000) right / 51% 100% no-repeat;
+            mask:
+              radial-gradient(circle 11px at 0 50%, transparent 97%, #000) left / 51% 100% no-repeat,
+              radial-gradient(circle 11px at 100% 50%, transparent 97%, #000) right / 51% 100% no-repeat;
+          "
+        >
+          <span
+            style="
+              flex: 1;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding-left: 14px;
+              font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+              font-weight: 800;
+              font-size: 33px;
+              line-height: 1;
+            "
+            >SORTEAR NOVAMENTE</span
+          ><span
+            style="
+              width: 70px;
+              margin: 9px 0;
+              border-left: 3px dashed #10262b;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            "
+            ><svg aria-hidden="true" width="32" height="32" viewBox="0 0 30 30" style="flex: none">
+              <rect width="30" height="30" rx="7" fill="#10262B" />
+              <g fill="#FFD65C">
+                <circle cx="8.5" cy="8.5" r="3" />
+                <circle cx="21.5" cy="8.5" r="3" />
+                <circle cx="15" cy="15" r="3" />
+                <circle cx="8.5" cy="21.5" r="3" />
+                <circle cx="21.5" cy="21.5" r="3" />
+              </g></svg
+          ></span>
+        </button>
+      </div>
+      <div
+        style="
+          position: absolute;
+          inset: 0;
+          z-index: 5;
+          display: flex;
+          flex-direction: column;
+          justify-content: flex-end;
+          background: rgba(6, 22, 26, 0.72);
+        "
+      >
+        <section
+          role="dialog"
+          aria-modal="true"
+          aria-label="Detalhes do filme"
+          style="position: relative; background: #0f4650; border-top: 12px solid #b31e28; padding: 18px 16px 28px"
+        >
+          <div style="display: flex; gap: 16px">
+            <span
+              style="
+                width: 128px;
+                height: 184px;
+                flex: none;
+                box-sizing: border-box;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 8px;
+                background: #8ccbe0;
+                color: #10262b;
+                border: 3px solid #10262b;
+              "
+              ><svg aria-hidden="true" width="58" height="58" viewBox="18 -32 64 64" style="flex: none; display: none">
+                <path d="M24 22L27 -13Q50 -20 73 -13L76 22Q50 12 24 22Z" fill="#10262B" />
+                <path d="M24 22Q50 12 76 22L75 12Q50 2 25 12Z" fill="#ffffff" /></svg
+              ><svg aria-hidden="true" width="58" height="58" viewBox="0 0 48 48" style="flex: none; display: block">
+                <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" fill="#10262B" />
+                <g fill="#ffffff">
+                  <path
+                    d="M12 20Q16 15 20 20Q16 23 12 20ZM28 20Q32 15 36 20Q32 23 28 20ZM13 28Q24 33 35 28Q33 39 24 39T13 28Z"
+                  />
+                </g></svg
+              ><span style="font-size: 14px; line-height: 1; font-weight: 600">Pôster</span></span
+            >
+            <div style="flex: 1; min-width: 0; padding-top: 50px">
+              <h2
+                style="
+                  margin: 0;
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: 36px;
+                  line-height: 1.04;
+                  color: #fff3c9;
+                "
+              >
+                CHICAGO
+              </h2>
+              <p style="margin: 8px 0 0; font-size: 17px; line-height: 1.3; font-weight: 600">2002, 1h53</p>
+            </div>
+          </div>
+          <button
+            type="button"
+            aria-label="Fechar"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              position: absolute;
+              right: 14px;
+              top: 14px;
+              width: 46px;
+              height: 46px;
+              padding: 0;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              border-radius: 23px;
+              background: #fff3c9;
+              color: #10262b;
+            "
+          >
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20">
+              <path d="M3 3l14 14M17 3L3 17" stroke="currentColor" stroke-width="3" />
+            </svg>
+          </button>
+          <div
+            style="
+              margin-top: 16px;
+              padding: 9px 14px;
+              display: flex;
+              align-items: center;
+              gap: 13px;
+              background: #ffd65c;
+              color: #10262b;
+            "
+          >
+            <svg aria-hidden="true" width="40" height="50" viewBox="0 0 48 60" style="flex: none; display: block">
+              <path
+                d="M11 34L6 58L17 52L24 59V34Z"
+                fill="#B31E28"
+                stroke="#10262B"
+                stroke-width="2.500"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M37 34L42 58L31 52L24 59V34Z"
+                fill="#D8394A"
+                stroke="#10262B"
+                stroke-width="2.500"
+                stroke-linejoin="round"
+              />
+              <circle cx="24" cy="23" r="21" fill="#F2A900" stroke="#10262B" stroke-width="2.500" />
+              <circle cx="24" cy="23" r="15.500" fill="#FFD65C" />
+              <path
+                d="M24 11.500L27.500 19L35.500 20L29.600 25.600L31.100 33.600L24 29.700L16.900 33.600L18.400 25.600L12.500 20L20.500 19Z"
+                fill="#10262B"
+              /></svg
+            ><span style="display: flex; flex-direction: column; gap: 2px"
+              ><strong
+                style="
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: 27px;
+                  line-height: 1;
+                "
+                >VENCEDOR DO OSCAR</strong
+              ><span style="font-size: 16px; line-height: 1.2; font-weight: 600">Melhor Filme, 2003</span></span
+            >
+          </div>
+          <p style="margin: 18px 0 0; font-size: 17px; line-height: 1.42; font-weight: 500">
+            Na Chicago dos anos 1920, duas artistas presas por assassinato disputam a fama e o mesmo advogado.
+          </p>
+          <dl
+            style="
+              margin: 14px 0 0;
+              display: flex;
+              flex-direction: column;
+              gap: 7px;
+              font-size: 16px;
+              line-height: 1.35;
+            "
+          >
+            <div style="display: flex; gap: 10px">
+              <dt style="width: 64px; flex: none; color: #cfe3e5; font-weight: 500">Direção</dt>
+              <dd style="margin: 0; font-weight: 600">Rob Marshall</dd>
+            </div>
+            <div style="display: flex; gap: 10px">
+              <dt style="width: 64px; flex: none; color: #cfe3e5; font-weight: 500">Elenco</dt>
+              <dd style="margin: 0; font-weight: 600">Renée Zellweger, Catherine Zeta-Jones e Richard Gere</dd>
+            </div>
+          </dl>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>

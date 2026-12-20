@@ -1,0 +1,1428 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>História do cinema</title>
+    <style>
+      @font-face {
+        font-family: "Big Shoulders Display";
+        src: url("../fontes/big-shoulders-display-800.woff2") format("woff2");
+        font-weight: 800;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("../fontes/barlow-500.woff2") format("woff2");
+        font-weight: 500;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("../fontes/barlow-600.woff2") format("woff2");
+        font-weight: 600;
+      }
+      body {
+        margin: 0;
+        background: #0f4650;
+      }
+      a {
+        color: #ffffff;
+      }
+      a:hover {
+        color: #ffd65c;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      select:focus-visible {
+        outline: 4px solid currentColor;
+        outline-offset: 4px;
+      }
+      .tk {
+        transition: transform 0.16s ease;
+      }
+      .tk:hover {
+        transform: translateY(-5px);
+        color: #10262b;
+      }
+      .tk:focus-visible {
+        outline-offset: -10px;
+      }
+      .off:hover {
+        color: inherit;
+      }
+      .tela {
+        position: relative;
+        box-sizing: border-box;
+        width: 100%;
+        height: 100vh;
+        min-height: 680px;
+        min-width: 1000px;
+        overflow: hidden;
+        display: flex;
+        font-family: Barlow, Arial, sans-serif;
+        background: #0f4650;
+        color: #ffffff;
+      }
+      .raios {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .cabine {
+        position: relative;
+        width: clamp(390px, 35vw, 640px);
+        flex: none;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+      .vao {
+        position: relative;
+        flex: 1;
+        min-height: 0;
+        padding-top: clamp(40px, 9vh, 96px);
+        display: flex;
+        justify-content: center;
+      }
+      .arco {
+        position: relative;
+        display: block;
+        height: 100%;
+        width: 92%;
+      }
+      .base {
+        position: relative;
+        height: clamp(74px, 15vh, 170px);
+        flex: none;
+        display: block;
+        width: 100%;
+      }
+      .coluna {
+        width: 30px;
+        flex: none;
+        background-color: #b31e28;
+        background-image: radial-gradient(circle at center, #fff3c9 0 5px, #f2a900 5.5px 7px, transparent 7.5px);
+        background-size: 30px 30px;
+        background-repeat: round;
+        border-right: 9px solid #5e0b12;
+      }
+      .lado {
+        flex: 1;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: clamp(24px, 5vh, 56px) clamp(32px, 4.4vw, 88px);
+        display: flex;
+        flex-direction: column;
+      }
+      .fachada {
+        flex-direction: column;
+      }
+      .palco {
+        height: var(--a);
+        position: relative;
+        flex: none;
+        display: flex;
+        justify-content: center;
+        overflow: hidden;
+      }
+      .balcao {
+        position: relative;
+        z-index: 1;
+        flex: none;
+        background: #b31e28;
+        border-bottom: 12px solid #5e0b12;
+        text-align: center;
+      }
+      @media (max-height: 800px) {
+        .palco {
+          height: calc(var(--a) * 0.82);
+        }
+        .cta {
+          height: 74px !important;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .tk {
+          transition: none;
+        }
+        .tk:hover {
+          transform: none;
+        }
+      }
+      .cabine {
+        width: clamp(370px, 31vw, 560px);
+      }
+      .era {
+        display: grid;
+        grid-template-columns: 84px minmax(0, 1fr);
+        gap: 14px;
+      }
+      .bilhetes h3 span {
+        white-space: nowrap;
+      }
+      .era h2 {
+        padding-top: 34px;
+      }
+      .bilhetes {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px 10px;
+        grid-auto-rows: clamp(92px, 11.2vh, 116px);
+      }
+      @media (max-width: 1360px) {
+        .era {
+          grid-template-columns: 1fr;
+          gap: 8px;
+        }
+        .era h2 {
+          padding-top: 0;
+        }
+        main.lado {
+          justify-content: flex-start !important;
+        }
+      }
+      @media (max-width: 1200px) {
+        .bilhetes {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (min-width: 1700px) {
+        .era {
+          grid-template-columns: 130px minmax(0, 1fr);
+        }
+        .bilhetes {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="tela">
+      <aside class="cabine">
+        <svg class="raios" aria-hidden="true" viewBox="-720 -500 1440 500" preserveAspectRatio="xMidYMax slice">
+          <path d="M0 0L2400 -0L2370 -375Z" fill="#175A66" />
+          <path d="M0 0L2283 -742L2138 -1090Z" fill="#175A66" />
+          <path d="M0 0L1942 -1411L1697 -1697Z" fill="#175A66" />
+          <path d="M0 0L1411 -1942L1090 -2138Z" fill="#175A66" />
+          <path d="M0 0L742 -2283L375 -2370Z" fill="#175A66" />
+          <path d="M0 0L0 -2400L-375 -2370Z" fill="#175A66" />
+          <path d="M0 0L-742 -2283L-1090 -2138Z" fill="#175A66" />
+          <path d="M0 0L-1411 -1942L-1697 -1697Z" fill="#175A66" />
+          <path d="M0 0L-1942 -1411L-2138 -1090Z" fill="#175A66" />
+          <path d="M0 0L-2283 -742L-2370 -375Z" fill="#175A66" /></svg
+        ><a
+          href="1-inicio.html"
+          aria-label="Voltar para o início"
+          style="
+            position: absolute;
+            z-index: 3;
+            left: 24px;
+            top: 24px;
+            width: 56px;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 28px;
+            background: #fff3c9;
+            color: #10262b;
+          "
+          ><svg aria-hidden="true" width="26" height="26" viewBox="0 0 22 22">
+            <path d="M13.500 4L6.500 11l7 7" fill="none" stroke="currentColor" stroke-width="3" /></svg
+        ></a>
+        <div class="vao">
+          <svg
+            class="arco"
+            aria-hidden="true"
+            viewBox="0 0 560 620"
+            preserveAspectRatio="xMidYMax meet"
+            style="overflow: visible"
+          >
+            <defs>
+              <clipPath id="ar"><path d="M62.0 620V266A218 218 0 0 1 498.0 266V620Z" /></clipPath>
+            </defs>
+            <path d="M18.0 620V266A262 262 0 0 1 542.0 266V620Z" fill="#B31E28" />
+            <path d="M62.0 620V266A218 218 0 0 1 498.0 266V620Z" fill="#7E121A" />
+            <g clip-path="url(#ar)"><circle cx="280" cy="700" r="250" fill="#B31E28" opacity=".55" /></g>
+            <path d="M62.0 620V266A218 218 0 0 1 498.0 266V620" fill="none" stroke="#FFD65C" stroke-width="4" />
+            <circle cx="40.0" cy="266.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="43.0" cy="228.5" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="51.7" cy="191.8" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="66.2" cy="157.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="85.8" cy="124.9" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="110.3" cy="96.3" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="138.9" cy="71.8" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="171.0" cy="52.2" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="205.8" cy="37.7" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="242.5" cy="29.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="280.0" cy="26.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="317.5" cy="29.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="354.2" cy="37.7" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="389.0" cy="52.2" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="421.1" cy="71.8" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="449.7" cy="96.3" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="474.2" cy="124.9" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="493.8" cy="157.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="508.3" cy="191.8" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="517.0" cy="228.5" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="520.0" cy="266.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="40.0" cy="303.7" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="520.0" cy="303.7" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="40.0" cy="341.4" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="520.0" cy="341.4" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="40.0" cy="379.1" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="520.0" cy="379.1" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="40.0" cy="416.8" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="520.0" cy="416.8" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="40.0" cy="454.5" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="520.0" cy="454.5" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="40.0" cy="492.2" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="520.0" cy="492.2" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="40.0" cy="529.9" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="520.0" cy="529.9" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="40.0" cy="567.6" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="520.0" cy="567.6" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="40.0" cy="605.3" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <circle cx="520.0" cy="605.3" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+            <text
+              x="280"
+              y="226"
+              text-anchor="middle"
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 106px;
+                letter-spacing: 0.02em;
+              "
+              fill="#FFF3C9"
+            >
+              HISTÓRIA
+            </text>
+            <text
+              x="280"
+              y="290"
+              text-anchor="middle"
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 56px;
+                letter-spacing: 0.02em;
+              "
+              fill="#FFF3C9"
+            >
+              DO CINEMA
+            </text>
+            <svg x="172" y="378" width="216" height="242" viewBox="-8 -30 116 130" style="overflow: visible">
+              <circle cx="50" cy="50" r="49" fill="#BFE6D3" />
+              <path
+                d="M22 44Q31 33 40 44M60 44Q69 33 78 44"
+                fill="none"
+                stroke="#10262B"
+                stroke-width="6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path d="M27 60H73Q70 84 50 84T27 60Z" fill="#10262B" />
+              <path d="M38 78Q50 68 62 78Q56 84 50 84T38 78Z" fill="#B31E28" />
+              <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+              <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+            </svg>
+          </svg>
+        </div>
+        <div class="balcao" style="padding: 14px 20px 20px">
+          <p style="margin: 0; font-size: 25px; line-height: 1.25; font-weight: 600">
+            Escolha um movimento<br />para conhecer
+          </p>
+        </div>
+        <svg class="base" aria-hidden="true" viewBox="0 0 500 140" preserveAspectRatio="none">
+          <rect width="500" height="140" fill="#8F1721" />
+          <rect x="22" y="22" width="102" height="96" fill="#7E121A" />
+          <rect x="140" y="22" width="102" height="96" fill="#7E121A" />
+          <rect x="258" y="22" width="102" height="96" fill="#7E121A" />
+          <rect x="376" y="22" width="102" height="96" fill="#7E121A" />
+        </svg>
+      </aside>
+      <div class="coluna" aria-hidden="true"></div>
+      <main
+        class="lado"
+        tabindex="0"
+        aria-label="Movimentos"
+        style="
+          overflow-y: auto;
+          padding-left: clamp(28px, 2.6vw, 64px);
+          padding-right: clamp(28px, 2.6vw, 64px);
+          gap: clamp(12px, 2vh, 22px);
+          justify-content: safe center;
+        "
+      >
+        <section class="era">
+          <h2 style="margin: 0; font-size: 21px; line-height: 1.2; font-weight: 600">Cinema mudo</h2>
+          <div class="bilhetes">
+            <a
+              class="tk"
+              href="#"
+              style="
+                height: 100%;
+                min-height: 92px;
+                box-sizing: border-box;
+                min-width: 0;
+                display: flex;
+                background: #ffd65c;
+                color: #10262b;
+                text-decoration: none;
+                -webkit-mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+              ><span
+                style="
+                  width: 74px;
+                  margin: 12px 0;
+                  border-right: 3px dashed #10262b;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><strong
+                  style="
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 30px;
+                    line-height: 1;
+                  "
+                  >1919</strong
+                ><span style="font-size: 15px; line-height: 1.2; font-weight: 500">a 1927</span></span
+              ><span
+                style="
+                  flex: 1;
+                  min-width: 0;
+                  padding: 0 12px 0 14px;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  gap: 5px;
+                "
+                ><h3
+                  style="
+                    margin: 0;
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    display: flex;
+                    align-items: center;
+                    gap: 9px;
+                    letter-spacing: 0.01em;
+                  "
+                >
+                  <span style="font-size: 32px; line-height: 1; color: #10262b">EXPRESSIONISMO</span>
+                  <span style="font-size: 16px; line-height: 0.98; color: #a3141f">ALEMÃO</span>
+                </h3>
+                <span
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 8px;
+                    font-size: 15px;
+                    line-height: 1.2;
+                    font-weight: 500;
+                  "
+                  >Nosferatu e Dr. Caligari<svg
+                    aria-hidden="true"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 26 26"
+                    style="flex: none"
+                  >
+                    <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                    <path
+                      d="M10.5 7.5L16 13l-5.5 5.5"
+                      fill="none"
+                      stroke="#ffffff"
+                      stroke-width="2.6"
+                    ></path></svg></span></span></a
+            ><a
+              class="tk"
+              href="#"
+              style="
+                height: 100%;
+                min-height: 92px;
+                box-sizing: border-box;
+                min-width: 0;
+                display: flex;
+                background: #ffd65c;
+                color: #10262b;
+                text-decoration: none;
+                -webkit-mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+              ><span
+                style="
+                  width: 74px;
+                  margin: 12px 0;
+                  border-right: 3px dashed #10262b;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><strong
+                  style="
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 30px;
+                    line-height: 1;
+                  "
+                  >1924</strong
+                ><span style="font-size: 15px; line-height: 1.2; font-weight: 500">a 1930</span></span
+              ><span
+                style="
+                  flex: 1;
+                  min-width: 0;
+                  padding: 0 12px 0 14px;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  gap: 5px;
+                "
+                ><h3
+                  style="
+                    margin: 0;
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    display: flex;
+                    align-items: center;
+                    gap: 9px;
+                    letter-spacing: 0.01em;
+                  "
+                >
+                  <span style="font-size: 40px; line-height: 1; color: #10262b">MONTAGEM</span>
+                  <span style="font-size: 19px; line-height: 0.98; color: #a3141f">SOVIÉTICA</span>
+                </h3>
+                <span
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 8px;
+                    font-size: 15px;
+                    line-height: 1.2;
+                    font-weight: 500;
+                  "
+                  >O Encouraçado Potemkin<svg
+                    aria-hidden="true"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 26 26"
+                    style="flex: none"
+                  >
+                    <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                    <path
+                      d="M10.5 7.5L16 13l-5.5 5.5"
+                      fill="none"
+                      stroke="#ffffff"
+                      stroke-width="2.6"
+                    ></path></svg></span></span
+            ></a>
+          </div>
+        </section>
+        <section class="era">
+          <h2 style="margin: 0; font-size: 21px; line-height: 1.2; font-weight: 600">Era clássica</h2>
+          <div class="bilhetes">
+            <a
+              class="tk"
+              href="#"
+              style="
+                height: 100%;
+                min-height: 92px;
+                box-sizing: border-box;
+                min-width: 0;
+                display: flex;
+                background: #f3a9b5;
+                color: #10262b;
+                text-decoration: none;
+                -webkit-mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+              ><span
+                style="
+                  width: 74px;
+                  margin: 12px 0;
+                  border-right: 3px dashed #10262b;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><strong
+                  style="
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 30px;
+                    line-height: 1;
+                  "
+                  >1934</strong
+                ><span style="font-size: 15px; line-height: 1.2; font-weight: 500">a 1940</span></span
+              ><span
+                style="
+                  flex: 1;
+                  min-width: 0;
+                  padding: 0 12px 0 14px;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  gap: 5px;
+                "
+                ><h3
+                  style="
+                    margin: 0;
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    display: flex;
+                    align-items: center;
+                    gap: 9px;
+                    letter-spacing: 0.01em;
+                  "
+                >
+                  <span style="font-size: 40px; line-height: 1; color: #10262b">REALISMO</span>
+                  <span style="font-size: 19px; line-height: 0.98; color: #a3141f">POÉTICO<br />FRANCÊS</span>
+                </h3>
+                <span
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 8px;
+                    font-size: 15px;
+                    line-height: 1.2;
+                    font-weight: 500;
+                  "
+                  >O Atalante, A Regra do Jogo<svg
+                    aria-hidden="true"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 26 26"
+                    style="flex: none"
+                  >
+                    <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                    <path
+                      d="M10.5 7.5L16 13l-5.5 5.5"
+                      fill="none"
+                      stroke="#ffffff"
+                      stroke-width="2.6"
+                    ></path></svg></span></span></a
+            ><a
+              class="tk"
+              href="#"
+              style="
+                height: 100%;
+                min-height: 92px;
+                box-sizing: border-box;
+                min-width: 0;
+                display: flex;
+                background: #f3a9b5;
+                color: #10262b;
+                text-decoration: none;
+                -webkit-mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+              ><span
+                style="
+                  width: 74px;
+                  margin: 12px 0;
+                  border-right: 3px dashed #10262b;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><strong
+                  style="
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 30px;
+                    line-height: 1;
+                  "
+                  >1939</strong
+                ><span style="font-size: 15px; line-height: 1.2; font-weight: 500">a 1962</span></span
+              ><span
+                style="
+                  flex: 1;
+                  min-width: 0;
+                  padding: 0 12px 0 14px;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  gap: 5px;
+                "
+                ><h3
+                  style="
+                    margin: 0;
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    display: flex;
+                    align-items: center;
+                    gap: 9px;
+                    letter-spacing: 0.01em;
+                  "
+                >
+                  <span style="font-size: 40px; line-height: 1; color: #10262b">FAROESTE</span>
+                  <span style="font-size: 19px; line-height: 0.98; color: #a3141f">CLÁSSICO</span>
+                </h3>
+                <span
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 8px;
+                    font-size: 15px;
+                    line-height: 1.2;
+                    font-weight: 500;
+                  "
+                  >Rastros de Ódio<svg aria-hidden="true" width="22" height="22" viewBox="0 0 26 26" style="flex: none">
+                    <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                    <path
+                      d="M10.5 7.5L16 13l-5.5 5.5"
+                      fill="none"
+                      stroke="#ffffff"
+                      stroke-width="2.6"
+                    ></path></svg></span></span></a
+            ><a
+              class="tk"
+              href="#"
+              style="
+                height: 100%;
+                min-height: 92px;
+                box-sizing: border-box;
+                min-width: 0;
+                display: flex;
+                background: #f3a9b5;
+                color: #10262b;
+                text-decoration: none;
+                -webkit-mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+              ><span
+                style="
+                  width: 74px;
+                  margin: 12px 0;
+                  border-right: 3px dashed #10262b;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><strong
+                  style="
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 30px;
+                    line-height: 1;
+                  "
+                  >1941</strong
+                ><span style="font-size: 15px; line-height: 1.2; font-weight: 500">a 1958</span></span
+              ><span
+                style="
+                  flex: 1;
+                  min-width: 0;
+                  padding: 0 12px 0 14px;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  gap: 5px;
+                "
+                ><h3
+                  style="
+                    margin: 0;
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    display: flex;
+                    align-items: center;
+                    gap: 9px;
+                    letter-spacing: 0.01em;
+                  "
+                >
+                  <span style="font-size: 19px; line-height: 0.98; color: #a3141f">FILM</span>
+                  <span style="font-size: 40px; line-height: 1; color: #10262b">NOIR</span>
+                </h3>
+                <span
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 8px;
+                    font-size: 15px;
+                    line-height: 1.2;
+                    font-weight: 500;
+                  "
+                  >Pacto de Sangue<svg aria-hidden="true" width="22" height="22" viewBox="0 0 26 26" style="flex: none">
+                    <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                    <path
+                      d="M10.5 7.5L16 13l-5.5 5.5"
+                      fill="none"
+                      stroke="#ffffff"
+                      stroke-width="2.6"
+                    ></path></svg></span></span></a
+            ><a
+              class="tk"
+              href="#"
+              style="
+                height: 100%;
+                min-height: 92px;
+                box-sizing: border-box;
+                min-width: 0;
+                display: flex;
+                background: #f3a9b5;
+                color: #10262b;
+                text-decoration: none;
+                -webkit-mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+              ><span
+                style="
+                  width: 74px;
+                  margin: 12px 0;
+                  border-right: 3px dashed #10262b;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><strong
+                  style="
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 30px;
+                    line-height: 1;
+                  "
+                  >1943</strong
+                ><span style="font-size: 15px; line-height: 1.2; font-weight: 500">a 1952</span></span
+              ><span
+                style="
+                  flex: 1;
+                  min-width: 0;
+                  padding: 0 12px 0 14px;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  gap: 5px;
+                "
+                ><h3
+                  style="
+                    margin: 0;
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    display: flex;
+                    align-items: center;
+                    gap: 9px;
+                    letter-spacing: 0.01em;
+                  "
+                >
+                  <span style="font-size: 35px; line-height: 1; color: #10262b">NEORREALISMO</span>
+                  <span style="font-size: 19px; line-height: 0.98; color: #a3141f">ITALIANO</span>
+                </h3>
+                <span
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 8px;
+                    font-size: 15px;
+                    line-height: 1.2;
+                    font-weight: 500;
+                  "
+                  >Ladrões de Bicicleta<svg
+                    aria-hidden="true"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 26 26"
+                    style="flex: none"
+                  >
+                    <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                    <path
+                      d="M10.5 7.5L16 13l-5.5 5.5"
+                      fill="none"
+                      stroke="#ffffff"
+                      stroke-width="2.6"
+                    ></path></svg></span></span
+            ></a>
+          </div>
+        </section>
+        <section class="era">
+          <h2 style="margin: 0; font-size: 21px; line-height: 1.2; font-weight: 600">Cinemas novos</h2>
+          <div class="bilhetes">
+            <a
+              class="tk"
+              href="#"
+              style="
+                height: 100%;
+                min-height: 92px;
+                box-sizing: border-box;
+                min-width: 0;
+                display: flex;
+                background: #bfe6d3;
+                color: #10262b;
+                text-decoration: none;
+                -webkit-mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+              ><span
+                style="
+                  width: 74px;
+                  margin: 12px 0;
+                  border-right: 3px dashed #10262b;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><strong
+                  style="
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 30px;
+                    line-height: 1;
+                  "
+                  >1958</strong
+                ><span style="font-size: 15px; line-height: 1.2; font-weight: 500">a 1968</span></span
+              ><span
+                style="
+                  flex: 1;
+                  min-width: 0;
+                  padding: 0 12px 0 14px;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  gap: 5px;
+                "
+                ><h3
+                  style="
+                    margin: 0;
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 36px;
+                    line-height: 1;
+                    letter-spacing: 0.01em;
+                  "
+                >
+                  NOUVELLE VAGUE
+                </h3>
+                <span
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 8px;
+                    font-size: 15px;
+                    line-height: 1.2;
+                    font-weight: 500;
+                  "
+                  >Acossado<svg aria-hidden="true" width="22" height="22" viewBox="0 0 26 26" style="flex: none">
+                    <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                    <path
+                      d="M10.5 7.5L16 13l-5.5 5.5"
+                      fill="none"
+                      stroke="#ffffff"
+                      stroke-width="2.6"
+                    ></path></svg></span></span></a
+            ><a
+              class="tk"
+              href="3-detalhes-do-movimento.html"
+              style="
+                height: 100%;
+                min-height: 92px;
+                box-sizing: border-box;
+                min-width: 0;
+                display: flex;
+                background: #bfe6d3;
+                color: #10262b;
+                text-decoration: none;
+                -webkit-mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+              ><span
+                style="
+                  width: 74px;
+                  margin: 12px 0;
+                  border-right: 3px dashed #10262b;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><strong
+                  style="
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 30px;
+                    line-height: 1;
+                  "
+                  >1960</strong
+                ><span style="font-size: 15px; line-height: 1.2; font-weight: 500">a 1972</span></span
+              ><span
+                style="
+                  flex: 1;
+                  min-width: 0;
+                  padding: 0 12px 0 14px;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  gap: 5px;
+                "
+                ><h3
+                  style="
+                    margin: 0;
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 40px;
+                    line-height: 1;
+                    letter-spacing: 0.01em;
+                  "
+                >
+                  CINEMA NOVO
+                </h3>
+                <span
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 8px;
+                    font-size: 15px;
+                    line-height: 1.2;
+                    font-weight: 500;
+                  "
+                  >Vidas Secas<svg aria-hidden="true" width="22" height="22" viewBox="0 0 26 26" style="flex: none">
+                    <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                    <path
+                      d="M10.5 7.5L16 13l-5.5 5.5"
+                      fill="none"
+                      stroke="#ffffff"
+                      stroke-width="2.6"
+                    ></path></svg></span></span></a
+            ><a
+              class="tk"
+              href="#"
+              style="
+                height: 100%;
+                min-height: 92px;
+                box-sizing: border-box;
+                min-width: 0;
+                display: flex;
+                background: #bfe6d3;
+                color: #10262b;
+                text-decoration: none;
+                -webkit-mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+              ><span
+                style="
+                  width: 74px;
+                  margin: 12px 0;
+                  border-right: 3px dashed #10262b;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><strong
+                  style="
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 30px;
+                    line-height: 1;
+                  "
+                  >1963</strong
+                ><span style="font-size: 15px; line-height: 1.2; font-weight: 500">a 1970</span></span
+              ><span
+                style="
+                  flex: 1;
+                  min-width: 0;
+                  padding: 0 12px 0 14px;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  gap: 5px;
+                "
+                ><h3
+                  style="
+                    margin: 0;
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    display: flex;
+                    align-items: center;
+                    gap: 9px;
+                    letter-spacing: 0.01em;
+                  "
+                >
+                  <span style="font-size: 40px; line-height: 1; color: #10262b">NOVA ONDA</span>
+                  <span style="font-size: 19px; line-height: 0.98; color: #a3141f">TCHECA</span>
+                </h3>
+                <span
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 8px;
+                    font-size: 15px;
+                    line-height: 1.2;
+                    font-weight: 500;
+                  "
+                  >As Pequenas Margaridas<svg
+                    aria-hidden="true"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 26 26"
+                    style="flex: none"
+                  >
+                    <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                    <path
+                      d="M10.5 7.5L16 13l-5.5 5.5"
+                      fill="none"
+                      stroke="#ffffff"
+                      stroke-width="2.6"
+                    ></path></svg></span></span></a
+            ><a
+              class="tk"
+              href="#"
+              style="
+                height: 100%;
+                min-height: 92px;
+                box-sizing: border-box;
+                min-width: 0;
+                display: flex;
+                background: #bfe6d3;
+                color: #10262b;
+                text-decoration: none;
+                -webkit-mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+              ><span
+                style="
+                  width: 74px;
+                  margin: 12px 0;
+                  border-right: 3px dashed #10262b;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><strong
+                  style="
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 30px;
+                    line-height: 1;
+                  "
+                  >1966</strong
+                ><span style="font-size: 15px; line-height: 1.2; font-weight: 500">a 1982</span></span
+              ><span
+                style="
+                  flex: 1;
+                  min-width: 0;
+                  padding: 0 12px 0 14px;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  gap: 5px;
+                "
+                ><h3
+                  style="
+                    margin: 0;
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    display: flex;
+                    align-items: center;
+                    gap: 9px;
+                    letter-spacing: 0.01em;
+                  "
+                >
+                  <span style="font-size: 40px; line-height: 1; color: #10262b">NOVO CINEMA</span>
+                  <span style="font-size: 19px; line-height: 0.98; color: #a3141f">ALEMÃO</span>
+                </h3>
+                <span
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 8px;
+                    font-size: 15px;
+                    line-height: 1.2;
+                    font-weight: 500;
+                  "
+                  >O Medo Devora a Alma<svg
+                    aria-hidden="true"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 26 26"
+                    style="flex: none"
+                  >
+                    <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                    <path
+                      d="M10.5 7.5L16 13l-5.5 5.5"
+                      fill="none"
+                      stroke="#ffffff"
+                      stroke-width="2.6"
+                    ></path></svg></span></span></a
+            ><a
+              class="tk"
+              href="#"
+              style="
+                height: 100%;
+                min-height: 92px;
+                box-sizing: border-box;
+                min-width: 0;
+                display: flex;
+                background: #bfe6d3;
+                color: #10262b;
+                text-decoration: none;
+                -webkit-mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+              ><span
+                style="
+                  width: 74px;
+                  margin: 12px 0;
+                  border-right: 3px dashed #10262b;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><strong
+                  style="
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 30px;
+                    line-height: 1;
+                  "
+                  >1967</strong
+                ><span style="font-size: 15px; line-height: 1.2; font-weight: 500">a 1980</span></span
+              ><span
+                style="
+                  flex: 1;
+                  min-width: 0;
+                  padding: 0 12px 0 14px;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  gap: 5px;
+                "
+                ><h3
+                  style="
+                    margin: 0;
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 36px;
+                    line-height: 1;
+                    letter-spacing: 0.01em;
+                  "
+                >
+                  NOVA HOLLYWOOD
+                </h3>
+                <span
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 8px;
+                    font-size: 15px;
+                    line-height: 1.2;
+                    font-weight: 500;
+                  "
+                  >Taxi Driver<svg aria-hidden="true" width="22" height="22" viewBox="0 0 26 26" style="flex: none">
+                    <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                    <path
+                      d="M10.5 7.5L16 13l-5.5 5.5"
+                      fill="none"
+                      stroke="#ffffff"
+                      stroke-width="2.6"
+                    ></path></svg></span></span
+            ></a>
+          </div>
+        </section>
+        <section class="era">
+          <h2 style="margin: 0; font-size: 21px; line-height: 1.2; font-weight: 600">Fim do século</h2>
+          <div class="bilhetes">
+            <a
+              class="tk"
+              href="#"
+              style="
+                height: 100%;
+                min-height: 92px;
+                box-sizing: border-box;
+                min-width: 0;
+                display: flex;
+                background: #ffd65c;
+                color: #10262b;
+                text-decoration: none;
+                -webkit-mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 12px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 12px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+              ><span
+                style="
+                  width: 74px;
+                  margin: 12px 0;
+                  border-right: 3px dashed #10262b;
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                  justify-content: center;
+                "
+                ><strong
+                  style="
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 30px;
+                    line-height: 1;
+                  "
+                  >1995</strong
+                ><span style="font-size: 15px; line-height: 1.2; font-weight: 500">a 2005</span></span
+              ><span
+                style="
+                  flex: 1;
+                  min-width: 0;
+                  padding: 0 12px 0 14px;
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  gap: 5px;
+                "
+                ><h3
+                  style="
+                    margin: 0;
+                    font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                    font-weight: 800;
+                    font-size: 40px;
+                    line-height: 1;
+                    letter-spacing: 0.01em;
+                  "
+                >
+                  DOGMA 95
+                </h3>
+                <span
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 8px;
+                    font-size: 15px;
+                    line-height: 1.2;
+                    font-weight: 500;
+                  "
+                  >Festa de Família<svg
+                    aria-hidden="true"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 26 26"
+                    style="flex: none"
+                  >
+                    <circle cx="13" cy="13" r="13" fill="#B31E28"></circle>
+                    <path
+                      d="M10.5 7.5L16 13l-5.5 5.5"
+                      fill="none"
+                      stroke="#ffffff"
+                      stroke-width="2.6"
+                    ></path></svg></span></span
+            ></a>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

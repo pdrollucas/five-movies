@@ -1,0 +1,1615 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Todos os gêneros</title>
+    <style>
+      @font-face {
+        font-family: "Big Shoulders Display";
+        src: url("../fontes/big-shoulders-display-800.woff2") format("woff2");
+        font-weight: 800;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("../fontes/barlow-500.woff2") format("woff2");
+        font-weight: 500;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("../fontes/barlow-600.woff2") format("woff2");
+        font-weight: 600;
+      }
+      body {
+        margin: 0;
+        background: #0f4650;
+      }
+      a {
+        color: #ffffff;
+      }
+      a:hover {
+        color: #ffd65c;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      select:focus-visible {
+        outline: 4px solid currentColor;
+        outline-offset: 4px;
+      }
+      .tk {
+        transition: transform 0.16s ease;
+      }
+      .tk:hover {
+        transform: translateY(-5px);
+        color: #10262b;
+      }
+      .tk:focus-visible {
+        outline-offset: -10px;
+      }
+      .off:hover {
+        color: inherit;
+      }
+      .tela {
+        position: relative;
+        box-sizing: border-box;
+        width: 100%;
+        height: 100vh;
+        min-height: 680px;
+        min-width: 1000px;
+        overflow: hidden;
+        display: flex;
+        font-family: Barlow, Arial, sans-serif;
+        background: #0f4650;
+        color: #ffffff;
+      }
+      .raios {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .cabine {
+        position: relative;
+        width: clamp(390px, 35vw, 640px);
+        flex: none;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+      .vao {
+        position: relative;
+        flex: 1;
+        min-height: 0;
+        padding-top: clamp(40px, 9vh, 96px);
+        display: flex;
+        justify-content: center;
+      }
+      .arco {
+        position: relative;
+        display: block;
+        height: 100%;
+        width: 92%;
+      }
+      .base {
+        position: relative;
+        height: clamp(74px, 15vh, 170px);
+        flex: none;
+        display: block;
+        width: 100%;
+      }
+      .coluna {
+        width: 30px;
+        flex: none;
+        background-color: #b31e28;
+        background-image: radial-gradient(circle at center, #fff3c9 0 5px, #f2a900 5.5px 7px, transparent 7.5px);
+        background-size: 30px 30px;
+        background-repeat: round;
+        border-right: 9px solid #5e0b12;
+      }
+      .lado {
+        flex: 1;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: clamp(24px, 5vh, 56px) clamp(32px, 4.4vw, 88px);
+        display: flex;
+        flex-direction: column;
+      }
+      .fachada {
+        flex-direction: column;
+      }
+      .palco {
+        height: var(--a);
+        position: relative;
+        flex: none;
+        display: flex;
+        justify-content: center;
+        overflow: hidden;
+      }
+      .balcao {
+        position: relative;
+        z-index: 1;
+        flex: none;
+        background: #b31e28;
+        border-bottom: 12px solid #5e0b12;
+        text-align: center;
+      }
+      @media (max-height: 800px) {
+        .palco {
+          height: calc(var(--a) * 0.82);
+        }
+        .cta {
+          height: 74px !important;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .tk {
+          transition: none;
+        }
+        .tk:hover {
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="tela">
+      <aside class="cabine">
+        <svg class="raios" aria-hidden="true" viewBox="-720 -500 1440 500" preserveAspectRatio="xMidYMax slice">
+          <path d="M0 0L2400 -0L2370 -375Z" fill="#175A66" />
+          <path d="M0 0L2283 -742L2138 -1090Z" fill="#175A66" />
+          <path d="M0 0L1942 -1411L1697 -1697Z" fill="#175A66" />
+          <path d="M0 0L1411 -1942L1090 -2138Z" fill="#175A66" />
+          <path d="M0 0L742 -2283L375 -2370Z" fill="#175A66" />
+          <path d="M0 0L0 -2400L-375 -2370Z" fill="#175A66" />
+          <path d="M0 0L-742 -2283L-1090 -2138Z" fill="#175A66" />
+          <path d="M0 0L-1411 -1942L-1697 -1697Z" fill="#175A66" />
+          <path d="M0 0L-1942 -1411L-2138 -1090Z" fill="#175A66" />
+          <path d="M0 0L-2283 -742L-2370 -375Z" fill="#175A66" /></svg
+        ><a
+          href="1-inicio.html"
+          aria-label="Voltar para o início"
+          style="
+            position: absolute;
+            z-index: 3;
+            left: 24px;
+            top: 24px;
+            width: 56px;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 28px;
+            background: #fff3c9;
+            color: #10262b;
+          "
+          ><svg aria-hidden="true" width="26" height="26" viewBox="0 0 22 22">
+            <path d="M13.500 4L6.500 11l7 7" fill="none" stroke="currentColor" stroke-width="3" /></svg
+        ></a>
+        <div class="vao">
+          <div
+            style="
+              position: relative;
+              height: 100%;
+              aspect-ratio: 560 / 480;
+              max-width: 92%;
+              display: flex;
+              align-items: flex-end;
+            "
+          >
+            <svg
+              class="arco"
+              aria-hidden="true"
+              viewBox="0 0 560 480"
+              preserveAspectRatio="xMidYMax meet"
+              style="overflow: visible; width: 100%"
+            >
+              <defs>
+                <clipPath id="ar"><path d="M62.0 480V266A218 218 0 0 1 498.0 266V480Z" /></clipPath>
+              </defs>
+              <path d="M18.0 480V266A262 262 0 0 1 542.0 266V480Z" fill="#B31E28" />
+              <path d="M62.0 480V266A218 218 0 0 1 498.0 266V480Z" fill="#7E121A" />
+              <g clip-path="url(#ar)"><path d="M280 480L60 40H500Z" fill="#9A1620" /></g>
+              <path d="M62.0 480V266A218 218 0 0 1 498.0 266V480" fill="none" stroke="#FFD65C" stroke-width="4" />
+              <circle cx="40.0" cy="266.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="43.0" cy="228.5" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="51.7" cy="191.8" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="66.2" cy="157.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="85.8" cy="124.9" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="110.3" cy="96.3" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="138.9" cy="71.8" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="171.0" cy="52.2" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="205.8" cy="37.7" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="242.5" cy="29.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="280.0" cy="26.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="317.5" cy="29.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="354.2" cy="37.7" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="389.0" cy="52.2" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="421.1" cy="71.8" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="449.7" cy="96.3" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="474.2" cy="124.9" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="493.8" cy="157.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="508.3" cy="191.8" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="517.0" cy="228.5" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="520.0" cy="266.0" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="40.0" cy="303.7" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="520.0" cy="303.7" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="40.0" cy="341.4" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="520.0" cy="341.4" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="40.0" cy="379.1" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="520.0" cy="379.1" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="40.0" cy="416.8" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="520.0" cy="416.8" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="40.0" cy="454.5" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <circle cx="520.0" cy="454.5" r="7" fill="#FFF3C9" stroke="#F2A900" stroke-width="2.9" />
+              <text
+                x="280"
+                y="122"
+                text-anchor="middle"
+                style="
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: 46px;
+                  letter-spacing: 0.02em;
+                "
+                fill="#FFF3C9"
+              >
+                ESCOLHA
+              </text>
+              <text
+                x="280"
+                y="216"
+                text-anchor="middle"
+                style="
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: 96px;
+                  letter-spacing: 0.02em;
+                "
+                fill="#FFF3C9"
+              >
+                RÁPIDA
+              </text>
+            </svg>
+            <div style="position: absolute; left: 33%; width: 34%; bottom: 7%">
+              <span style="display: block; width: 100%"
+                ><svg aria-hidden="true" viewBox="0 0 48 48" style="display: block; width: 100%; height: auto">
+                  <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" fill="#F2A154" />
+                  <g fill="#10262B">
+                    <path
+                      d="M12 20Q16 15 20 20Q16 23 12 20ZM28 20Q32 15 36 20Q32 23 28 20ZM13 28Q24 33 35 28Q33 39 24 39T13 28Z"
+                    />
+                  </g></svg
+              ></span>
+            </div>
+          </div>
+        </div>
+        <div class="balcao" style="padding: 14px 20px 20px">
+          <h2 style="margin: 0; font-size: 23px; line-height: 1.2; font-weight: 600">O que você quer ver?</h2>
+          <p
+            aria-live="polite"
+            style="
+              margin: 2px 0 0;
+              font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+              font-weight: 800;
+              font-size: clamp(48px, 4.8vw, 80px);
+              line-height: 1;
+              letter-spacing: 0.02em;
+              color: #fff3c9;
+              white-space: nowrap;
+            "
+          >
+            COMÉDIA
+          </p>
+        </div>
+        <svg class="base" aria-hidden="true" viewBox="0 0 500 140" preserveAspectRatio="none">
+          <rect width="500" height="140" fill="#8F1721" />
+          <rect x="22" y="22" width="102" height="96" fill="#7E121A" />
+          <rect x="140" y="22" width="102" height="96" fill="#7E121A" />
+          <rect x="258" y="22" width="102" height="96" fill="#7E121A" />
+          <rect x="376" y="22" width="102" height="96" fill="#7E121A" />
+        </svg>
+      </aside>
+      <div class="coluna" aria-hidden="true"></div>
+      <main class="lado" style="justify-content: center; gap: 18px">
+        <div
+          role="group"
+          aria-label="Gênero"
+          style="
+            flex: 1;
+            min-height: 0;
+            max-height: 620px;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            grid-template-rows: repeat(3, minmax(0, 1fr));
+            gap: 9px;
+          "
+        >
+          <button
+            type="button"
+            class="tk off"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 12px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="66" height="66" viewBox="0 0 48 48" style="flex: none; display: block">
+              <rect x="6" y="6" width="36" height="36" rx="8" fill="#FFF3C9" />
+              <g fill="#10262B">
+                <circle cx="15" cy="15" r="4" />
+                <circle cx="33" cy="15" r="4" />
+                <circle cx="24" cy="24" r="4" />
+                <circle cx="15" cy="33" r="4" />
+                <circle cx="33" cy="33" r="4" />
+              </g></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 27px;
+                line-height: 1;
+              "
+              >QUALQUER</span
+            ></button
+          ><button
+            type="button"
+            class="tk off"
+            aria-pressed="true"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 12px;
+              background: #f3a9b5;
+              color: #10262b;
+              -webkit-mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="66" height="66" viewBox="0 0 48 48" style="flex: none; display: block">
+              <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" fill="#F2A154" />
+              <g fill="#10262B">
+                <path
+                  d="M12 20Q16 15 20 20Q16 23 12 20ZM28 20Q32 15 36 20Q32 23 28 20ZM13 28Q24 33 35 28Q33 39 24 39T13 28Z"
+                />
+              </g></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 27px;
+                line-height: 1;
+              "
+              >COMÉDIA</span
+            ></button
+          ><button
+            type="button"
+            class="tk off"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 12px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="66" height="66" viewBox="0 0 48 48" style="flex: none; display: block">
+              <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" fill="#8CCBE0" />
+              <g fill="#10262B">
+                <path
+                  d="M12 22Q16 17 20 19Q17 24 12 22ZM28 19Q32 17 36 22Q31 24 28 19ZM14 38Q16 29 24 29T34 38Q24 32 14 38Z"
+                />
+              </g></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 27px;
+                line-height: 1;
+              "
+              >DRAMA</span
+            ></button
+          ><button
+            type="button"
+            class="tk off"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 12px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="66" height="66" viewBox="0 0 48 48" style="flex: none; display: block">
+              <path
+                transform="translate(24 26) scale(2)"
+                d="M0 9C-14 -1 -9 -11 -4 -10Q-1 -9.500 0 -6Q1 -9.500 4 -10C9 -11 14 -1 0 9Z"
+                fill="#E8505B"
+              /></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 27px;
+                line-height: 1;
+              "
+              >ROMANCE</span
+            ></button
+          ><button
+            type="button"
+            class="tk off"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 12px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="66" height="66" viewBox="0 0 48 48" style="flex: none; display: block">
+              <path
+                d="M24 2L29 14L41 7L36 19L47 24L36 29L41 41L29 35L24 46L19 35L7 41L12 29L1 24L12 19L7 7L19 14Z"
+                fill="#F2A154"
+              />
+              <path d="M24 14L27 21L34 24L27 27L24 34L21 27L14 24L21 21Z" fill="#FFF3C9" /></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 27px;
+                line-height: 1;
+              "
+              >AÇÃO</span
+            ></button
+          ><button
+            type="button"
+            class="tk off"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 12px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="66" height="66" viewBox="0 0 48 48" style="flex: none; display: block">
+              <circle cx="24" cy="24" r="21" fill="#FFF3C9" stroke="#10262B" stroke-width="3" />
+              <path d="M33 13L28 28L20 20Z" fill="#B31E28" />
+              <path d="M15 35L20 20L28 28Z" fill="#10262B" /></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 27px;
+                line-height: 1;
+              "
+              >AVENTURA</span
+            ></button
+          ><button
+            type="button"
+            class="tk off"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 12px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="66" height="66" viewBox="0 0 48 48" style="flex: none; display: block">
+              <circle cx="24" cy="24" r="14" fill="#F3A9B5" />
+              <path
+                d="M11 31Q-2 41 4 43Q14 45 32 30T45 6Q41 2 33 12"
+                fill="none"
+                stroke="#FFF3C9"
+                stroke-width="4"
+                stroke-linecap="round"
+              /></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 27px;
+                line-height: 1;
+              "
+              >FICÇÃO</span
+            ></button
+          ><button
+            type="button"
+            class="tk off"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 12px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="66" height="66" viewBox="0 0 48 48" style="flex: none; display: block">
+              <path d="M7 45V22Q7 4 24 4T41 22V45L35 39L29.500 45L24 39L18.500 45L13 39Z" fill="#FFF3C9" />
+              <g fill="#10262B">
+                <ellipse cx="18" cy="21" rx="3.500" ry="5" />
+                <ellipse cx="30" cy="21" rx="3.500" ry="5" />
+                <ellipse cx="24" cy="32" rx="3" ry="4" />
+              </g></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 27px;
+                line-height: 1;
+              "
+              >TERROR</span
+            ></button
+          ><button
+            type="button"
+            class="tk off"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 12px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="66" height="66" viewBox="0 0 48 48" style="flex: none; display: block">
+              <circle cx="20" cy="20" r="14" fill="#D6EEF5" stroke="#10262B" stroke-width="5" />
+              <path d="M31 31L43 43" stroke="#FFD65C" stroke-width="8" stroke-linecap="round" />
+              <path d="M12 19Q13 12 20 12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" /></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 27px;
+                line-height: 1;
+              "
+              >SUSPENSE</span
+            ></button
+          ><button
+            type="button"
+            class="tk off"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 12px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="66" height="66" viewBox="0 0 48 48" style="flex: none; display: block">
+              <path d="M11 29L14 10Q19 6 24 11Q29 6 34 10L37 29Z" fill="#10262B" />
+              <path d="M1 32Q24 24 47 32Q42 39 24 36Q6 39 1 32Z" fill="#10262B" />
+              <path d="M11.500 27Q24 23 36.500 27L35.500 20Q24 16 12.500 20Z" fill="#E8505B" /></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 27px;
+                line-height: 1;
+              "
+              >CRIME</span
+            ></button
+          ><button
+            type="button"
+            class="tk off"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 12px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="66" height="66" viewBox="0 0 48 48" style="flex: none; display: block">
+              <g fill="none" stroke="#7FCB9B" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M24 45V8" stroke-width="10" />
+                <path d="M24 33H12Q9 33 9 29V21M24 27H36Q39 27 39 23V15" stroke-width="7" />
+              </g></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 27px;
+                line-height: 1;
+              "
+              >FAROESTE</span
+            ></button
+          ><button
+            type="button"
+            class="tk off"
+            aria-pressed="false"
+            style="
+              border: 0;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              padding: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 12px;
+              background: #1b6471;
+              color: #ffffff;
+              -webkit-mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 15px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 15px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <svg aria-hidden="true" width="66" height="66" viewBox="0 0 48 48" style="flex: none; display: block">
+              <circle cx="24" cy="24" r="20" fill="none" stroke="#FFF3C9" stroke-width="3.500" />
+              <path d="M24 14V34M14 24H34" stroke="#FFF3C9" stroke-width="4" /></svg
+            ><span
+              style="
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 27px;
+                line-height: 1;
+              "
+              >MAIS</span
+            >
+          </button>
+        </div>
+        <div style="display: flex; gap: 14px">
+          <button
+            type="button"
+            style="
+              box-sizing: border-box;
+              height: 72px;
+              border: 2px solid #7fb0b5;
+              background: transparent;
+              color: #ffffff;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              flex: 1;
+              min-width: 0;
+              padding: 0 20px;
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              gap: 8px;
+            "
+          >
+            <span style="display: flex; flex-direction: column; gap: 2px"
+              ><span style="font-size: 16px; line-height: 1.2; font-weight: 500; color: #cfe3e5">Época</span
+              ><strong style="font-size: 22px; line-height: 1.2; font-weight: 600; white-space: nowrap"
+                >2000 a 2009</strong
+              ></span
+            ><svg aria-hidden="true" width="18" height="18" viewBox="0 0 16 16" style="flex: none">
+              <path d="M2 5l6 6 6-6" fill="none" stroke="#FFD65C" stroke-width="2.600" />
+            </svg></button
+          ><button
+            type="button"
+            style="
+              box-sizing: border-box;
+              height: 72px;
+              border: 2px solid #7fb0b5;
+              background: transparent;
+              color: #ffffff;
+              font: inherit;
+              text-align: left;
+              cursor: pointer;
+              flex: 1;
+              min-width: 0;
+              padding: 0 20px;
+              display: flex;
+              align-items: center;
+              justify-content: space-between;
+              gap: 8px;
+            "
+          >
+            <span style="display: flex; flex-direction: column; gap: 2px"
+              ><span style="font-size: 16px; line-height: 1.2; font-weight: 500; color: #cfe3e5">Duração</span
+              ><strong style="font-size: 22px; line-height: 1.2; font-weight: 600; white-space: nowrap"
+                >Até 2 horas</strong
+              ></span
+            ><svg aria-hidden="true" width="18" height="18" viewBox="0 0 16 16" style="flex: none">
+              <path d="M2 5l6 6 6-6" fill="none" stroke="#FFD65C" stroke-width="2.600" />
+            </svg>
+          </button>
+        </div>
+        <a
+          href="6-seus-cinco-filmes.html"
+          class="tk cta"
+          style="
+            border: 0;
+            font: inherit;
+            text-align: left;
+            cursor: pointer;
+            text-decoration: none;
+            box-sizing: border-box;
+            width: 100%;
+            max-width: 100%;
+            height: 84px;
+            padding: 0;
+            display: flex;
+            align-items: stretch;
+            background: #ffd65c;
+            color: #10262b;
+            -webkit-mask:
+              radial-gradient(circle 13px at 0 50%, transparent 97%, #000) left / 51% 100% no-repeat,
+              radial-gradient(circle 13px at 100% 50%, transparent 97%, #000) right / 51% 100% no-repeat;
+            mask:
+              radial-gradient(circle 13px at 0 50%, transparent 97%, #000) left / 51% 100% no-repeat,
+              radial-gradient(circle 13px at 100% 50%, transparent 97%, #000) right / 51% 100% no-repeat;
+          "
+          ><span
+            style="
+              flex: 1;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 0 12px 0 26px;
+              white-space: nowrap;
+              font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+              font-weight: 800;
+              font-size: 44px;
+              line-height: 1;
+            "
+            >SORTEAR 5 FILMES</span
+          ><span
+            style="
+              width: 92px;
+              flex: none;
+              margin: 11px 0;
+              border-left: 3px dashed #10262b;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            "
+            ><svg aria-hidden="true" width="40" height="40" viewBox="0 0 30 30" style="flex: none">
+              <rect width="30" height="30" rx="7" fill="#10262B" />
+              <g fill="#FFD65C">
+                <circle cx="8.5" cy="8.5" r="3" />
+                <circle cx="21.5" cy="8.5" r="3" />
+                <circle cx="15" cy="15" r="3" />
+                <circle cx="8.5" cy="21.5" r="3" />
+                <circle cx="21.5" cy="21.5" r="3" />
+              </g></svg></span
+        ></a>
+      </main>
+      <div
+        style="
+          position: absolute;
+          inset: 0;
+          z-index: 5;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: rgba(6, 22, 26, 0.78);
+        "
+      >
+        <section
+          role="dialog"
+          aria-modal="true"
+          aria-label="QUE GÊNERO?"
+          style="
+            background: #0f4650;
+            border-top: 12px solid #b31e28;
+            box-sizing: border-box;
+            width: 900px;
+            max-width: 92vw;
+            padding: 24px 32px 32px;
+          "
+        >
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px">
+            <h2
+              style="
+                margin: 0;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 46px;
+                line-height: 1;
+                letter-spacing: 0.01em;
+                color: #fff3c9;
+              "
+            >
+              QUE GÊNERO?
+            </h2>
+            <button
+              type="button"
+              aria-label="Fechar"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                width: 46px;
+                height: 46px;
+                padding: 0;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 23px;
+                background: #fff3c9;
+                color: #10262b;
+              "
+            >
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20">
+                <path d="M3 3l14 14M17 3L3 17" stroke="currentColor" stroke-width="3"></path>
+              </svg>
+            </button>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px">
+            <button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              QUALQUER</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              AÇÃO</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              ANIMAÇÃO</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              AVENTURA</button
+            ><button
+              type="button"
+              aria-pressed="true"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #f3a9b5;
+                color: #10262b;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              COMÉDIA</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              CRIME</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              DOCUMENTÁRIO</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              DRAMA</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              FAMÍLIA</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              FANTASIA</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              FAROESTE</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              FICÇÃO</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              GUERRA</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              HISTÓRIA</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              MISTÉRIO</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              MUSICAL</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              ROMANCE</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              SUSPENSE</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                height: 70px;
+                padding: 0 4px;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: 23px;
+                line-height: 1;
+                -webkit-mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+                mask:
+                  radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                  radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              "
+            >
+              TERROR
+            </button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>

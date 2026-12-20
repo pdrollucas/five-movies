@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Procurando seus filmes</title>
+    <style>
+      @font-face {
+        font-family: "Big Shoulders Display";
+        src: url("fontes/big-shoulders-display-800.woff2") format("woff2");
+        font-weight: 800;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("fontes/barlow-500.woff2") format("woff2");
+        font-weight: 500;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("fontes/barlow-600.woff2") format("woff2");
+        font-weight: 600;
+      }
+      body {
+        margin: 0;
+      }
+      @keyframes dado {
+        0%,
+        60%,
+        100% {
+          transform: translateY(0) rotate(0);
+        }
+        20% {
+          transform: translateY(-20px) rotate(90deg);
+        }
+        40% {
+          transform: translateY(0) rotate(180deg);
+        }
+      }
+      .dado {
+        animation: dado 1.6s ease-in-out infinite;
+        transform-origin: center;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .dado {
+          animation: none;
+        }
+      }
+      a {
+        color: #ffffff;
+      }
+      a:hover {
+        color: #ffd65c;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      select:focus-visible {
+        outline: 3px solid currentColor;
+        outline-offset: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      style="
+        width: 390px;
+        height: 844px;
+        box-sizing: border-box;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        font-family: Barlow, Arial, sans-serif;
+        background: #0f4650;
+        color: #ffffff;
+      "
+    >
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 390 150"
+        style="position: absolute; left: 0; top: 0; width: 390px; height: 150px"
+      >
+        <defs>
+          <clipPath id="ar"><path d="M87 150V122A108 80 0 0 1 303 122V150Z" /></clipPath>
+        </defs>
+        <path d="M195 150L715 150L709 69Z" fill="#175A66" />
+        <path d="M195 150L690 -11L658 -86Z" fill="#175A66" />
+        <path d="M195 150L616 -156L563 -218Z" fill="#175A66" />
+        <path d="M195 150L501 -271L431 -313Z" fill="#175A66" />
+        <path d="M195 150L356 -345L276 -364Z" fill="#175A66" />
+        <path d="M195 150L195 -370L114 -364Z" fill="#175A66" />
+        <path d="M195 150L34 -345L-41 -313Z" fill="#175A66" />
+        <path d="M195 150L-111 -271L-173 -218Z" fill="#175A66" />
+        <path d="M195 150L-226 -156L-268 -86Z" fill="#175A66" />
+        <path d="M195 150L-300 -11L-319 69Z" fill="#175A66" />
+        <path d="M63 150V122A132 104 0 0 1 327 122V150Z" fill="#B31E28" />
+        <path d="M87 150V122A108 80 0 0 1 303 122V150Z" fill="#7E121A" />
+        <g clip-path="url(#ar)"></g>
+        <path d="M87 150V122A108 80 0 0 1 303 122V150" fill="none" stroke="#FFD65C" stroke-width="3" />
+        <circle cx="75.0" cy="122.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="78.5" cy="100.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="88.7" cy="79.2" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="105.2" cy="61.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="126.8" cy="46.3" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="152.4" cy="36.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="180.5" cy="30.7" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="209.5" cy="30.7" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="237.6" cy="36.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="263.2" cy="46.3" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="284.8" cy="61.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="301.3" cy="79.2" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="311.5" cy="100.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" />
+        <circle cx="315.0" cy="122.0" r="5" fill="#FFF3C9" stroke="#F2A900" stroke-width="2" /></svg
+      ><a
+        href="5-escolha-rapida.html"
+        aria-label="Voltar"
+        style="
+          position: absolute;
+          z-index: 2;
+          left: 12px;
+          top: 12px;
+          width: 46px;
+          height: 46px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 23px;
+          background: #fff3c9;
+          color: #10262b;
+        "
+        ><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22">
+          <path d="M13.500 4L6.500 11l7 7" fill="none" stroke="currentColor" stroke-width="3" /></svg
+      ></a>
+      <header
+        style="
+          position: relative;
+          height: 138px;
+          flex: none;
+          display: flex;
+          align-items: flex-end;
+          justify-content: center;
+        "
+      >
+        <svg
+          aria-hidden="true"
+          width="92"
+          height="92"
+          viewBox="-8 -30 116 130"
+          style="flex: none; display: block; overflow: visible"
+        >
+          <circle cx="50" cy="50" r="49" fill="#BFE6D3" />
+          <circle cx="38" cy="50" r="6" fill="#10262B" />
+          <circle cx="72" cy="50" r="6" fill="#10262B" />
+          <path
+            d="M42 72Q54 78 66 71"
+            fill="none"
+            stroke="#10262B"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M24 12L27 -13Q50 -20 73 -13L76 12Q50 3 24 12Z" fill="#B31E28" />
+          <path d="M24 12Q50 3 76 12L75.200 4Q50 -5 24.800 4Z" fill="#FFD65C" />
+        </svg>
+      </header>
+      <div
+        role="status"
+        style="
+          position: relative;
+          z-index: 1;
+          flex: none;
+          padding: 7px 0 8px;
+          background: #b31e28;
+          border-bottom: 9px solid #5e0b12;
+          text-align: center;
+        "
+      >
+        <h1
+          style="
+            margin: 0;
+            font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+            font-weight: 800;
+            font-size: 32px;
+            line-height: 1.1;
+            letter-spacing: 0.01em;
+            color: #fff3c9;
+          "
+        >
+          PROCURANDO SEUS FILMES
+        </h1>
+      </div>
+      <main aria-busy="true" style="flex: 1; min-height: 0; padding: 18px 18px 8px">
+        <div
+          style="
+            height: 100%;
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            grid-template-rows: repeat(2, minmax(0, 1fr));
+            gap: 12px 11px;
+          "
+        >
+          <div style="display: flex; flex-direction: column; gap: 11px">
+            <span
+              style="
+                display: block;
+                box-sizing: border-box;
+                padding: 5px;
+                background: #fff3c9;
+                outline: 3px solid #f2a900;
+              "
+              ><span
+                style="height: 158px; display: flex; align-items: center; justify-content: center; background: #0b363e"
+                ><svg
+                  aria-hidden="true"
+                  width="56"
+                  height="56"
+                  viewBox="0 0 30 30"
+                  class="dado"
+                  style="animation-delay: 0s"
+                >
+                  <rect width="30" height="30" rx="7" fill="#F2A154" />
+                  <g fill="#10262B"><circle cx="15" cy="15" r="3" /></g></svg></span></span
+            ><span style="width: 92%; height: 15px; background: #1b6471"></span
+            ><span style="width: 58%; height: 11px; background: #1b6471"></span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 11px">
+            <span
+              style="
+                display: block;
+                box-sizing: border-box;
+                padding: 5px;
+                background: #fff3c9;
+                outline: 3px solid #f2a900;
+              "
+              ><span
+                style="height: 158px; display: flex; align-items: center; justify-content: center; background: #0b363e"
+                ><svg
+                  aria-hidden="true"
+                  width="56"
+                  height="56"
+                  viewBox="0 0 30 30"
+                  class="dado"
+                  style="animation-delay: 0.16s"
+                >
+                  <rect width="30" height="30" rx="7" fill="#8CCBE0" />
+                  <g fill="#10262B">
+                    <circle cx="8.5" cy="8.5" r="3" />
+                    <circle cx="21.5" cy="21.5" r="3" />
+                  </g></svg></span></span
+            ><span style="width: 92%; height: 15px; background: #1b6471"></span
+            ><span style="width: 58%; height: 11px; background: #1b6471"></span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 11px">
+            <span
+              style="
+                display: block;
+                box-sizing: border-box;
+                padding: 5px;
+                background: #fff3c9;
+                outline: 3px solid #f2a900;
+              "
+              ><span
+                style="height: 158px; display: flex; align-items: center; justify-content: center; background: #0b363e"
+                ><svg
+                  aria-hidden="true"
+                  width="56"
+                  height="56"
+                  viewBox="0 0 30 30"
+                  class="dado"
+                  style="animation-delay: 0.32s"
+                >
+                  <rect width="30" height="30" rx="7" fill="#FFD65C" />
+                  <g fill="#10262B">
+                    <circle cx="8.5" cy="8.5" r="3" />
+                    <circle cx="15" cy="15" r="3" />
+                    <circle cx="21.5" cy="21.5" r="3" />
+                  </g></svg></span></span
+            ><span style="width: 92%; height: 15px; background: #1b6471"></span
+            ><span style="width: 58%; height: 11px; background: #1b6471"></span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 11px">
+            <span
+              style="
+                display: block;
+                box-sizing: border-box;
+                padding: 5px;
+                background: #fff3c9;
+                outline: 3px solid #f2a900;
+              "
+              ><span
+                style="height: 158px; display: flex; align-items: center; justify-content: center; background: #0b363e"
+                ><svg
+                  aria-hidden="true"
+                  width="56"
+                  height="56"
+                  viewBox="0 0 30 30"
+                  class="dado"
+                  style="animation-delay: 0.48s"
+                >
+                  <rect width="30" height="30" rx="7" fill="#BFE6D3" />
+                  <g fill="#10262B">
+                    <circle cx="8.5" cy="8.5" r="3" />
+                    <circle cx="21.5" cy="8.5" r="3" />
+                    <circle cx="8.5" cy="21.5" r="3" />
+                    <circle cx="21.5" cy="21.5" r="3" />
+                  </g></svg></span></span
+            ><span style="width: 92%; height: 15px; background: #1b6471"></span
+            ><span style="width: 58%; height: 11px; background: #1b6471"></span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 11px">
+            <span
+              style="
+                display: block;
+                box-sizing: border-box;
+                padding: 5px;
+                background: #fff3c9;
+                outline: 3px solid #f2a900;
+              "
+              ><span
+                style="height: 158px; display: flex; align-items: center; justify-content: center; background: #0b363e"
+                ><svg
+                  aria-hidden="true"
+                  width="56"
+                  height="56"
+                  viewBox="0 0 30 30"
+                  class="dado"
+                  style="animation-delay: 0.64s"
+                >
+                  <rect width="30" height="30" rx="7" fill="#F3A9B5" />
+                  <g fill="#10262B">
+                    <circle cx="8.5" cy="8.5" r="3" />
+                    <circle cx="21.5" cy="8.5" r="3" />
+                    <circle cx="15" cy="15" r="3" />
+                    <circle cx="8.5" cy="21.5" r="3" />
+                    <circle cx="21.5" cy="21.5" r="3" />
+                  </g></svg></span></span
+            ><span style="width: 92%; height: 15px; background: #1b6471"></span
+            ><span style="width: 58%; height: 11px; background: #1b6471"></span>
+          </div>
+          <div
+            style="
+              height: 168px;
+              box-sizing: border-box;
+              padding: 0 8px 0 12px;
+              display: flex;
+              flex-direction: column;
+              justify-content: center;
+              gap: 7px;
+              background: #f3a9b5;
+              color: #10262b;
+              text-decoration: none;
+              font-size: 15px;
+              line-height: 1.2;
+              font-weight: 600;
+              -webkit-mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+              mask:
+                radial-gradient(circle 10px at 0 0, transparent 97%, #000) left top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 0, transparent 97%, #000) right top / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 0 100%, transparent 97%, #000) left bottom / 51% 51% no-repeat,
+                radial-gradient(circle 10px at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
+            "
+          >
+            <span style="font-size: 14px; color: #8e1220">Seu pedido</span><span>Comédia</span><span>2000 a 2009</span
+            ><span>Até 2 horas</span>
+          </div>
+        </div>
+      </main>
+      <div style="flex: none; padding: 12px 16px 20px; background: #0b363e">
+        <div style="height: 70px; display: flex; align-items: center; gap: 14px">
+          <p style="flex: 1; margin: 0; font-size: 16px; line-height: 1.3; font-weight: 500">
+            O primeiro sorteio pode levar alguns segundos.
+          </p>
+          <a
+            href="5-escolha-rapida.html"
+            style="
+              flex: none;
+              height: 48px;
+              padding: 0 18px;
+              display: flex;
+              align-items: center;
+              background: #1b6471;
+              color: #ffffff;
+              font-size: 16px;
+              font-weight: 600;
+              text-decoration: none;
+            "
+            >Cancelar</a
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

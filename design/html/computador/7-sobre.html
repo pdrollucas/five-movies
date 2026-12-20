@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sobre</title>
+    <style>
+      @font-face {
+        font-family: "Big Shoulders Display";
+        src: url("../fontes/big-shoulders-display-800.woff2") format("woff2");
+        font-weight: 800;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("../fontes/barlow-500.woff2") format("woff2");
+        font-weight: 500;
+      }
+      @font-face {
+        font-family: "Barlow";
+        src: url("../fontes/barlow-600.woff2") format("woff2");
+        font-weight: 600;
+      }
+      body {
+        margin: 0;
+        background: #0f4650;
+      }
+      a {
+        color: #ffffff;
+      }
+      a:hover {
+        color: #ffd65c;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      select:focus-visible {
+        outline: 4px solid currentColor;
+        outline-offset: 4px;
+      }
+      .tk {
+        transition: transform 0.16s ease;
+      }
+      .tk:hover {
+        transform: translateY(-5px);
+        color: #10262b;
+      }
+      .tk:focus-visible {
+        outline-offset: -10px;
+      }
+      .off:hover {
+        color: inherit;
+      }
+      .tela {
+        position: relative;
+        box-sizing: border-box;
+        width: 100%;
+        height: 100vh;
+        min-height: 680px;
+        min-width: 1000px;
+        overflow: hidden;
+        display: flex;
+        font-family: Barlow, Arial, sans-serif;
+        background: #0f4650;
+        color: #ffffff;
+      }
+      .raios {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .cabine {
+        position: relative;
+        width: clamp(390px, 35vw, 640px);
+        flex: none;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+      .vao {
+        position: relative;
+        flex: 1;
+        min-height: 0;
+        padding-top: clamp(40px, 9vh, 96px);
+        display: flex;
+        justify-content: center;
+      }
+      .arco {
+        position: relative;
+        display: block;
+        height: 100%;
+        width: 92%;
+      }
+      .base {
+        position: relative;
+        height: clamp(74px, 15vh, 170px);
+        flex: none;
+        display: block;
+        width: 100%;
+      }
+      .coluna {
+        width: 30px;
+        flex: none;
+        background-color: #b31e28;
+        background-image: radial-gradient(circle at center, #fff3c9 0 5px, #f2a900 5.5px 7px, transparent 7.5px);
+        background-size: 30px 30px;
+        background-repeat: round;
+        border-right: 9px solid #5e0b12;
+      }
+      .lado {
+        flex: 1;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: clamp(24px, 5vh, 56px) clamp(32px, 4.4vw, 88px);
+        display: flex;
+        flex-direction: column;
+      }
+      .fachada {
+        flex-direction: column;
+      }
+      .palco {
+        height: var(--a);
+        position: relative;
+        flex: none;
+        display: flex;
+        justify-content: center;
+        overflow: hidden;
+      }
+      .balcao {
+        position: relative;
+        z-index: 1;
+        flex: none;
+        background: #b31e28;
+        border-bottom: 12px solid #5e0b12;
+        text-align: center;
+      }
+      @media (max-height: 800px) {
+        .palco {
+          height: calc(var(--a) * 0.82);
+        }
+        .cta {
+          height: 74px !important;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .tk {
+          transition: none;
+        }
+        .tk:hover {
+          transform: none;
+        }
+      }
+      @media (max-height: 800px) {
+        .creditos {
+          bottom: 19vh !important;
+          gap: 11px !important;
+        }
+        .creditos h1 {
+          font-size: 68px !important;
+        }
+        .creditos h1 + p {
+          font-size: 19px !important;
+          margin-top: 4px !important;
+        }
+        .creditos dl {
+          gap: 5px !important;
+        }
+        .creditos a,
+        .creditos button {
+          height: 50px !important;
+        }
+        .creditos span {
+          height: 50px !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="tela">
+      <main style="position: relative; flex: 1; background: #0b363e">
+        <div style="position: absolute; inset: 0 clamp(120px, 14vw, 290px) 9vh; background: #10262b"></div>
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 220 980"
+          preserveAspectRatio="none"
+          style="position: absolute; left: 0; top: 0; height: 92%; width: clamp(150px, 17vw, 330px)"
+        >
+          <path d="M0 0H44V896Q22.0 914 0 896Z" fill="#B31E28" />
+          <path d="M44 0H88V912Q66.0 930 44 912Z" fill="#8F1721" />
+          <path d="M88 0H132V928Q110.0 946 88 928Z" fill="#B31E28" />
+          <path d="M132 0H176V944Q154.0 962 132 944Z" fill="#8F1721" />
+          <path d="M176 0H220V960Q198.0 978 176 960Z" fill="#B31E28" /></svg
+        ><svg
+          aria-hidden="true"
+          viewBox="0 0 220 980"
+          preserveAspectRatio="none"
+          style="position: absolute; right: 0; top: 0; height: 92%; width: clamp(150px, 17vw, 330px)"
+        >
+          <path d="M0 0H44V960Q22.0 978 0 960Z" fill="#B31E28" />
+          <path d="M44 0H88V944Q66.0 962 44 944Z" fill="#8F1721" />
+          <path d="M88 0H132V928Q110.0 946 88 928Z" fill="#B31E28" />
+          <path d="M132 0H176V912Q154.0 930 132 912Z" fill="#8F1721" />
+          <path d="M176 0H220V896Q198.0 914 176 896Z" fill="#B31E28" />
+        </svg>
+        <div
+          aria-hidden="true"
+          style="
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 0;
+            height: 78px;
+            background: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='78'%3E%3Cpath d='M0 0H80V46Q40 88 0 46Z' fill='%23B31E28'/%3E%3Cpath d='M80 0H160V46Q120 88 80 46Z' fill='%238F1721'/%3E%3C/svg%3E&quot;)
+              center top / 160px 78px repeat-x;
+            border-top: 14px solid #f2a900;
+            box-sizing: border-box;
+          "
+        ></div>
+        <a
+          href="1-inicio.html"
+          aria-label="Voltar para o início"
+          style="
+            position: absolute;
+            z-index: 3;
+            left: 24px;
+            top: 24px;
+            width: 56px;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 28px;
+            background: #fff3c9;
+            color: #10262b;
+          "
+          ><svg aria-hidden="true" width="26" height="26" viewBox="0 0 22 22">
+            <path d="M13.500 4L6.500 11l7 7" fill="none" stroke="currentColor" stroke-width="3" /></svg
+        ></a>
+        <div
+          class="creditos"
+          style="
+            position: absolute;
+            inset: 78px 0 15vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: safe center;
+            gap: clamp(14px, 2.7vh, 30px);
+            text-align: center;
+          "
+        >
+          <div>
+            <h1
+              style="
+                margin: 0;
+                font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                font-weight: 800;
+                font-size: clamp(70px, 12vh, 132px);
+                line-height: 0.96;
+                letter-spacing: 0.02em;
+                color: #ffd65c;
+              "
+            >
+              CINCO FILMES
+            </h1>
+            <p style="margin: 10px 0 0; font-size: 22px; line-height: 1.35; font-weight: 500">
+              Um site gratuito que sorteia 5 filmes para quem não sabe o que assistir.
+            </p>
+          </div>
+          <dl style="margin: 0; width: 800px; display: flex; flex-direction: column; gap: clamp(8px, 1.5vh, 16px)">
+            <div style="display: flex; align-items: baseline; gap: 28px">
+              <dt
+                style="
+                  flex: 1 1 0;
+                  text-align: right;
+                  font-size: 21px;
+                  line-height: 1.25;
+                  font-weight: 500;
+                  color: #cfe3e5;
+                "
+              >
+                Criação
+              </dt>
+              <dd
+                style="
+                  flex: 1.35 1 0;
+                  margin: 0;
+                  text-align: left;
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: clamp(27px, 3.8vh, 40px);
+                  line-height: 1.06;
+                  letter-spacing: 0.01em;
+                  color: #fff3c9;
+                "
+              >
+                PEDRO LUCAS
+              </dd>
+            </div>
+            <div style="display: flex; align-items: baseline; gap: 28px">
+              <dt
+                style="
+                  flex: 1 1 0;
+                  text-align: right;
+                  font-size: 21px;
+                  line-height: 1.25;
+                  font-weight: 500;
+                  color: #cfe3e5;
+                "
+              >
+                Escolha dos filmes
+              </dt>
+              <dd
+                style="
+                  flex: 1.35 1 0;
+                  margin: 0;
+                  text-align: left;
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: clamp(27px, 3.8vh, 40px);
+                  line-height: 1.06;
+                  letter-spacing: 0.01em;
+                  color: #fff3c9;
+                "
+              >
+                SEU PEDIDO E A SORTE
+              </dd>
+            </div>
+            <div style="display: flex; align-items: baseline; gap: 28px">
+              <dt
+                style="
+                  flex: 1 1 0;
+                  text-align: right;
+                  font-size: 21px;
+                  line-height: 1.25;
+                  font-weight: 500;
+                  color: #cfe3e5;
+                "
+              >
+                Cadastro
+              </dt>
+              <dd
+                style="
+                  flex: 1.35 1 0;
+                  margin: 0;
+                  text-align: left;
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: clamp(27px, 3.8vh, 40px);
+                  line-height: 1.06;
+                  letter-spacing: 0.01em;
+                  color: #fff3c9;
+                "
+              >
+                NÃO PRECISA
+              </dd>
+            </div>
+            <div style="display: flex; align-items: baseline; gap: 28px">
+              <dt
+                style="
+                  flex: 1 1 0;
+                  text-align: right;
+                  font-size: 21px;
+                  line-height: 1.25;
+                  font-weight: 500;
+                  color: #cfe3e5;
+                "
+              >
+                Filmes já sorteados
+              </dt>
+              <dd
+                style="
+                  flex: 1.35 1 0;
+                  margin: 0;
+                  text-align: left;
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: clamp(27px, 3.8vh, 40px);
+                  line-height: 1.06;
+                  letter-spacing: 0.01em;
+                  color: #fff3c9;
+                "
+              >
+                SALVOS SÓ NESTE NAVEGADOR
+              </dd>
+            </div>
+            <div style="display: flex; align-items: baseline; gap: 28px">
+              <dt
+                style="
+                  flex: 1 1 0;
+                  text-align: right;
+                  font-size: 21px;
+                  line-height: 1.25;
+                  font-weight: 500;
+                  color: #cfe3e5;
+                "
+              >
+                Dados e pôsteres
+              </dt>
+              <dd
+                style="
+                  flex: 1.35 1 0;
+                  margin: 0;
+                  text-align: left;
+                  font-family: &quot;Big Shoulders Display&quot;, Impact, sans-serif;
+                  font-weight: 800;
+                  font-size: clamp(27px, 3.8vh, 40px);
+                  line-height: 1.06;
+                  letter-spacing: 0.01em;
+                  color: #fff3c9;
+                "
+              >
+                TMDB
+              </dd>
+            </div>
+          </dl>
+          <div style="width: 660px; display: flex; align-items: center; gap: 22px; text-align: left">
+            <span
+              data-picture-slot="contain"
+              style="
+                width: 132px;
+                height: 60px;
+                flex: none;
+                box-sizing: border-box;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border: 2px dashed #ffffff;
+                font-size: 17px;
+                font-weight: 600;
+              "
+              >Logo TMDB</span
+            >
+            <p style="margin: 0; font-size: 18px; line-height: 1.35; font-weight: 500">
+              Este site usa a API do TMDB, mas não é endossado nem certificado pelo TMDB.
+            </p>
+          </div>
+          <div style="width: 560px; display: flex; gap: 14px">
+            <a
+              href="#"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                flex: 1;
+                box-sizing: border-box;
+                height: 60px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                background: #ffd65c;
+                color: #10262b;
+                font-size: 20px;
+                font-weight: 600;
+                text-decoration: none;
+              "
+              >Ver o código</a
+            ><button
+              type="button"
+              style="
+                border: 0;
+                font: inherit;
+                text-align: left;
+                cursor: pointer;
+                flex: 1;
+                box-sizing: border-box;
+                height: 60px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                background: #1b6471;
+                color: #ffffff;
+                font-size: 20px;
+                font-weight: 600;
+                text-decoration: none;
+              "
+            >
+              Apagar sorteados
+            </button>
+          </div>
+        </div>
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 1440 170"
+          preserveAspectRatio="xMidYMax slice"
+          style="
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 17vh;
+            min-height: 120px;
+            overflow: visible;
+          "
+        >
+          <circle cx="720" cy="58" r="38" fill="#BFE6D3" />
+          <path d="M699 30L702 7Q720 0 738 7L741 30Q720 23 699 30Z" fill="#B31E28" />
+          <path d="M699 30Q720 23 741 30L740.300 24Q720 16 699.700 24Z" fill="#FFD65C" />
+          <g transform="translate(0 50)">
+            <path d="M-566 120V50Q-566 18 -534 18H-504Q-472 18 -472 50V120Z" fill="#5E0B12" />
+            <path d="M-555 120V55Q-555 30 -530 30H-508Q-483 30 -483 55V120Z" fill="#B31E28" />
+            <path d="M-462 120V50Q-462 18 -430 18H-400Q-368 18 -368 50V120Z" fill="#5E0B12" />
+            <path d="M-451 120V55Q-451 30 -426 30H-404Q-379 30 -379 55V120Z" fill="#B31E28" />
+            <path d="M-358 120V50Q-358 18 -326 18H-296Q-264 18 -264 50V120Z" fill="#5E0B12" />
+            <path d="M-347 120V55Q-347 30 -322 30H-300Q-275 30 -275 55V120Z" fill="#B31E28" />
+            <path d="M-254 120V50Q-254 18 -222 18H-192Q-160 18 -160 50V120Z" fill="#5E0B12" />
+            <path d="M-243 120V55Q-243 30 -218 30H-196Q-171 30 -171 55V120Z" fill="#B31E28" />
+            <path d="M-150 120V50Q-150 18 -118 18H-88Q-56 18 -56 50V120Z" fill="#5E0B12" />
+            <path d="M-139 120V55Q-139 30 -114 30H-92Q-67 30 -67 55V120Z" fill="#B31E28" />
+            <path d="M-46 120V50Q-46 18 -14 18H16Q48 18 48 50V120Z" fill="#5E0B12" />
+            <path d="M-35 120V55Q-35 30 -10 30H12Q37 30 37 55V120Z" fill="#B31E28" />
+            <path d="M58 120V50Q58 18 90 18H120Q152 18 152 50V120Z" fill="#5E0B12" />
+            <path d="M69 120V55Q69 30 94 30H116Q141 30 141 55V120Z" fill="#B31E28" />
+            <path d="M162 120V50Q162 18 194 18H224Q256 18 256 50V120Z" fill="#5E0B12" />
+            <path d="M173 120V55Q173 30 198 30H220Q245 30 245 55V120Z" fill="#B31E28" />
+            <path d="M266 120V50Q266 18 298 18H328Q360 18 360 50V120Z" fill="#5E0B12" />
+            <path d="M277 120V55Q277 30 302 30H324Q349 30 349 55V120Z" fill="#B31E28" />
+            <path d="M370 120V50Q370 18 402 18H432Q464 18 464 50V120Z" fill="#5E0B12" />
+            <path d="M381 120V55Q381 30 406 30H428Q453 30 453 55V120Z" fill="#B31E28" />
+            <path d="M474 120V50Q474 18 506 18H536Q568 18 568 50V120Z" fill="#5E0B12" />
+            <path d="M485 120V55Q485 30 510 30H532Q557 30 557 55V120Z" fill="#B31E28" />
+            <path d="M578 120V50Q578 18 610 18H640Q672 18 672 50V120Z" fill="#5E0B12" />
+            <path d="M589 120V55Q589 30 614 30H636Q661 30 661 55V120Z" fill="#B31E28" />
+            <path d="M682 120V50Q682 18 714 18H744Q776 18 776 50V120Z" fill="#5E0B12" />
+            <path d="M693 120V55Q693 30 718 30H740Q765 30 765 55V120Z" fill="#B31E28" />
+            <path d="M786 120V50Q786 18 818 18H848Q880 18 880 50V120Z" fill="#5E0B12" />
+            <path d="M797 120V55Q797 30 822 30H844Q869 30 869 55V120Z" fill="#B31E28" />
+            <path d="M890 120V50Q890 18 922 18H952Q984 18 984 50V120Z" fill="#5E0B12" />
+            <path d="M901 120V55Q901 30 926 30H948Q973 30 973 55V120Z" fill="#B31E28" />
+            <path d="M994 120V50Q994 18 1026 18H1056Q1088 18 1088 50V120Z" fill="#5E0B12" />
+            <path d="M1005 120V55Q1005 30 1030 30H1052Q1077 30 1077 55V120Z" fill="#B31E28" />
+            <path d="M1098 120V50Q1098 18 1130 18H1160Q1192 18 1192 50V120Z" fill="#5E0B12" />
+            <path d="M1109 120V55Q1109 30 1134 30H1156Q1181 30 1181 55V120Z" fill="#B31E28" />
+            <path d="M1202 120V50Q1202 18 1234 18H1264Q1296 18 1296 50V120Z" fill="#5E0B12" />
+            <path d="M1213 120V55Q1213 30 1238 30H1260Q1285 30 1285 55V120Z" fill="#B31E28" />
+            <path d="M1306 120V50Q1306 18 1338 18H1368Q1400 18 1400 50V120Z" fill="#5E0B12" />
+            <path d="M1317 120V55Q1317 30 1342 30H1364Q1389 30 1389 55V120Z" fill="#B31E28" />
+            <path d="M1410 120V50Q1410 18 1442 18H1472Q1504 18 1504 50V120Z" fill="#5E0B12" />
+            <path d="M1421 120V55Q1421 30 1446 30H1468Q1493 30 1493 55V120Z" fill="#B31E28" />
+            <path d="M1514 120V50Q1514 18 1546 18H1576Q1608 18 1608 50V120Z" fill="#5E0B12" />
+            <path d="M1525 120V55Q1525 30 1550 30H1572Q1597 30 1597 55V120Z" fill="#B31E28" />
+            <path d="M1618 120V50Q1618 18 1650 18H1680Q1712 18 1712 50V120Z" fill="#5E0B12" />
+            <path d="M1629 120V55Q1629 30 1654 30H1676Q1701 30 1701 55V120Z" fill="#B31E28" />
+            <path d="M1722 120V50Q1722 18 1754 18H1784Q1816 18 1816 50V120Z" fill="#5E0B12" />
+            <path d="M1733 120V55Q1733 30 1758 30H1780Q1805 30 1805 55V120Z" fill="#B31E28" />
+            <path d="M1826 120V50Q1826 18 1858 18H1888Q1920 18 1920 50V120Z" fill="#5E0B12" />
+            <path d="M1837 120V55Q1837 30 1862 30H1884Q1909 30 1909 55V120Z" fill="#B31E28" />
+            <path d="M1930 120V50Q1930 18 1962 18H1992Q2024 18 2024 50V120Z" fill="#5E0B12" />
+            <path d="M1941 120V55Q1941 30 1966 30H1988Q2013 30 2013 55V120Z" fill="#B31E28" />
+          </g>
+        </svg>
+      </main>
+    </div>
+  </body>
+</html>
