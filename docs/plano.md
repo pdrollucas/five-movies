@@ -47,4 +47,4 @@ Um passo por entrega verificável, em 1 a 3 commits. Marque `[x]` ao concluir. R
 - [ ] 29. Carga inicial e sincronização diária (script local e rota do cron)
 - [ ] 30. API de sorteio, trocando os exemplos por dados reais
 - [ ] 31. Histórico no `localStorage` (RN06) e filtros na URL
-- [ ] 32. Deploy na Vercel e proteção da `main`
+- [ ] 32. Deploy na Vercel, proteção da `main` e regra de rate limiting em `/api/sorteio`

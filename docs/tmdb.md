@@ -46,7 +46,7 @@ Medido em 20/12/2026 com `npm run tmdb:validar` (`scripts/validar-tmdb.ts`). Pre
 ## Ritmo e custo
 
 - Rajada de 40 chamadas em paralelo: 436 ms (~90 por segundo), todas com 200, nenhum 429. O limite informado é ~40 por segundo, sem garantia.
-- Para a carga, usar **no máximo 20 chamadas por segundo** e tratar 429 com espera (cabeçalho `Retry-After`, quando houver) e nova tentativa.
+- Para a carga, o teto de 20 chamadas por segundo e o tratamento de 429 estão no bullet "Ritmo do TMDB" de `design/documentacao.md`.
 - Custo por filme: 1 chamada (`movie/{id}` com `append_to_response`). Catálogo de ~20 mil filmes, mais ~1.000 páginas de `discover` e ~12 de `now_playing`: cerca de 21 mil chamadas, ou uns 18 minutos a 20 por segundo. Cabe no script local e não cabe na Vercel (5 min), como a documentação já previa.
 - Pela RN13, só entram os filmes com 100 votos ou mais, o que reduz o volume. Filmes da curadoria e em cartaz são isentos e entram por `id`.
 

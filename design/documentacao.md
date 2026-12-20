@@ -387,10 +387,9 @@ Planos gratuitos e termos mudam. Os dados abaixo são de dezembro de 2026 e prec
 
 Conferido nas páginas oficiais em 20 de dezembro de 2026. Dos termos do TMDB, só foi possível ler trechos:
 
-- **Uso comercial no TMDB:** as perguntas frequentes só consideram comercial o projeto cujo objetivo principal é gerar receita. Já a seção 2 dos termos lista, como uso comercial, o uso em site de “destino”, sem deixar claro se isso inclui sites gratuitos. Confirmar com o TMDB antes de divulgar o site.
 - **Cache do TMDB:** nenhum dado pode ficar guardado por mais de 6 meses. O limite aparece nos próprios termos.
 - **Crédito ao TMDB:** exige o logo aprovado e a frase em inglês “This product uses the TMDB API but is not endorsed or certified by TMDB.”, em uma tela de créditos.
-- **Ritmo do TMDB:** cerca de 40 requisições por segundo, sem garantia. Ao receber o erro 429, esperar e tentar de novo.
+- **Ritmo do TMDB:** cerca de 40 requisições por segundo, sem garantia. Nosso limitador no módulo do TMDB impõe 20 por segundo (proposta). Ao receber o erro 429, esperar o `Retry-After` e tentar de novo.
 - **Cota mensal da Vercel Hobby:** 4 horas de CPU ativa, 1 milhão de chamadas de função e 100 GB de transferência.
 - **Imagens na Vercel:** só 5.000 transformações por mês. Os pôsteres devem vir direto do TMDB, sem a otimização de imagens do Next.js.
 - **Cron da Vercel:** roda em qualquer momento da hora marcada, no fuso UTC. O recurso será substituído por Schedules; conferir a documentação ao programar.
@@ -400,10 +399,10 @@ Conferido nas páginas oficiais em 20 de dezembro de 2026. Dos termos do TMDB, s
 
 | Risco | Resposta |
 | --- | --- |
-| O TMDB considerar o site um uso comercial | Perguntar ao TMDB antes de divulgar. Manter o acesso ao TMDB isolado em um módulo, para facilitar uma troca de fonte |
 | Curadoria toma muito tempo | Lançar com 4 movimentos e crescer aos poucos |
 | Filmes antigos sem sinopse em português | Escrever uma própria nos filmes da curadoria; nos demais, mostrar o aviso da RN29 |
 | Cota da Vercel estourada | O recurso pode parar por 30 dias, e uma conta pausada não volta sozinha; acompanhar o uso |
+| Abuso da API de sorteio | Regra de rate limiting por IP em `/api/sorteio` no firewall da Vercel, 20 por minuto (proposta), configurada no deploy. Sem contador no código; sem limite global. Reavaliar se houver abuso |
 | Humor com resultados ruins | Ajustar os pesos no banco, sem mexer no código |
 
 ## Fases e retomada
@@ -419,7 +418,6 @@ Conferido nas páginas oficiais em 20 de dezembro de 2026. Dos termos do TMDB, s
 - [ ] Aprovar a lista de 12 movimentos e conferir a dos vencedores do Oscar
 - [ ] Verificar se o domínio está livre e consultar o nome no INPI
 - [ ] Desenhar as ilustrações dos outros 11 movimentos
-- [ ] Ler a seção 2 dos termos do TMDB e confirmar com eles se este site gratuito é permitido
 
 ### Como retomar em outro chat
 
