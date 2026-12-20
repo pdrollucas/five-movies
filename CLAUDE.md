@@ -28,6 +28,7 @@ docs/               mini-planos por etapa, só onde há decisão nova
 - `ui/` não importa de `features/` nem de `server/`.
 - Só `server/tmdb/` fala com o TMDB, sempre pelo servidor. O navegador só carrega os pôsteres. O sorteio lê só do banco.
 - Next.js já é o backend. Não crie BFF nem camada extra.
+- O Next 16 pode diferir do que você conhece: antes de usar uma API que não domina, consulte `node_modules/next/dist/docs/`.
 
 ## Padrões de código
 
@@ -69,4 +70,4 @@ docs/               mini-planos por etapa, só onde há decisão nova
 
 ## Comandos
 
-Definir aqui quando o projeto existir: `lint`, `typecheck`, `test`, `build`.
+`npm run lint`, `npm run typecheck`, `npm run build`. O `test` entra no passo 10 do plano.

@@ -10,3 +10,6 @@ next-env.d.ts
 !.env.example
 
 .claude/settings.local.json
+
+# Gerado pelo Next (next dev/build); o guia do projeto é o CLAUDE.md
+AGENTS.md
