@@ -368,6 +368,12 @@ Valores iniciais: gênero indicado para o humor soma 3, palavra-chave indicada s
 - Afrouxamento na ordem certa e com aviso
 - Pontuação de cada combinação de humor e direção
 - Catálogo com menos de 5 filmes possíveis
+- Cliente do TMDB (`server/tmdb/`), com `fetch` simulado e respostas reais gravadas, sem rede nem token:
+  - requisição com `Authorization: Bearer` e `language=pt-BR`, nunca `api_key` na URL
+  - mapeamento para `Filme`: `poster_path` nulo, sem sinopse, mais de um diretor, elenco limitado a 3 e data BR do tipo 3 mais antiga (RN21)
+  - 429 com espera e nova tentativa
+- Rota do cron: recusa sem o segredo e escolhe os registros mais antigos para renovar
+- `npm run tmdb:validar` continua como verificação manual do formato real; não roda no CI
 
 ## Restrições e riscos
 

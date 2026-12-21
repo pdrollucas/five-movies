@@ -43,8 +43,8 @@ Um passo por entrega verificável, em 1 a 3 commits. Marque `[x]` ao concluir. R
 
 - [ ] 26. Schema do banco e migrações (Drizzle + Neon)
 - [ ] 27. Carga da curadoria: movimentos, Oscar e humores
-- [ ] 28. `server/tmdb/` com tratamento de 429
-- [ ] 29. Carga inicial e sincronização diária (script local e rota do cron)
+- [ ] 28. `server/tmdb/` com tratamento de 429, com testes: requisição (Bearer, `language=pt-BR`, sem `api_key` na URL), mapeamento para `Filme` e 429 com espera e nova tentativa, usando `fetch` simulado e respostas reais gravadas do `tmdb:validar` (offline, sem token)
+- [ ] 29. Carga inicial e sincronização diária (script local e rota do cron), com teste da rota (segredo no cabeçalho) e da seleção do lote mais antigo (meta de 5 meses)
 - [ ] 30. API de sorteio, trocando os exemplos por dados reais
 - [ ] 31. Histórico no `localStorage` (RN06) e filtros na URL
 - [ ] 32. Deploy na Vercel, proteção da `main` e regra de rate limiting em `/api/sorteio`
