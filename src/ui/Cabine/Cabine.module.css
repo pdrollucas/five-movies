@@ -1,0 +1,150 @@
+/* Celular: arco no topo e escolhas abaixo. Computador (1024 px): bilheteria à esquerda. */
+.tela {
+  --largura-arco: min(100vw, 560px);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: var(--petroleo);
+  color: var(--branco);
+}
+
+.cabine {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.fundo {
+  position: absolute;
+  inset: 0 0 auto;
+  /* 0.354 = 138 / 390, a proporção do arco "largo" em ArcoLetreiro/geometria.ts */
+  height: calc(var(--largura-arco) * 0.354);
+  overflow: hidden;
+}
+
+.voltar {
+  position: absolute;
+  z-index: 3;
+  left: 12px;
+  top: 12px;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--creme);
+  color: var(--tinta);
+}
+
+.voltar:focus-visible {
+  outline: 3px solid var(--creme);
+  outline-offset: 4px;
+}
+
+/* O texto do arco é desenho; este título é o que leitores de tela leem. */
+.titulo {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.vao {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.arcoLargo {
+  width: var(--largura-arco);
+}
+
+.arcoAlto {
+  display: none;
+}
+
+.balcao {
+  position: relative;
+  z-index: 1;
+  padding: 9px 0 10px;
+  background: var(--vermelho);
+  border-bottom: 9px solid var(--vermelho-balcao);
+  text-align: center;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.lado {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  max-width: 560px; /* entre 391 e 1023 px o arranjo do celular fica centralizado */
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 14px 16px;
+}
+
+@media (min-width: 1024px) {
+  .tela {
+    flex-direction: row;
+    height: 100vh;
+    min-height: 680px;
+    overflow: hidden;
+  }
+
+  .cabine {
+    width: clamp(390px, 35vw, 640px);
+    flex: none;
+    overflow: hidden;
+  }
+
+  .fundo {
+    inset: 0;
+    height: auto;
+  }
+
+  .voltar {
+    left: 24px;
+    top: 24px;
+    width: 56px;
+    height: 56px;
+  }
+
+  .vao {
+    flex: 1;
+    min-height: 0;
+    padding-top: clamp(40px, 9vh, 96px);
+  }
+
+  .arcoLargo {
+    display: none;
+  }
+
+  .arcoAlto {
+    display: contents;
+  }
+
+  .balcao {
+    padding: 14px 20px 20px;
+    border-bottom-width: 12px;
+    font-size: 23px;
+  }
+
+  .lado {
+    max-width: none;
+    margin-inline: 0;
+    padding: clamp(24px, 5vh, 56px) clamp(32px, 4.4vw, 88px);
+    justify-content: center;
+    gap: 18px;
+  }
+}
+
+.balcao h2 {
+  margin: 0;
+  font: inherit;
+}
