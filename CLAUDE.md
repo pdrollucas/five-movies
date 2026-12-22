@@ -17,7 +17,7 @@ Site gratuito, sem login, que sorteia 5 filmes (Next.js + TypeScript, Drizzle 0.
 ```
 src/
   app/              rotas finas: compõem e delegam
-  ui/               componentes visuais, sem regra de negócio
+  ui/               componentes visuais, sem regra de negócio (desenhos, controles, paineis, estrutura)
   features/         domínio por assunto (sorteio, humor, colecoes, historico)
   server/           db (Drizzle), tmdb (única porta ao TMDB), sync
   styles/tokens.css cores e fontes do design, definidas uma única vez

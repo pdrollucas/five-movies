@@ -1,6 +1,6 @@
 "use client";
 
-import { Ingresso } from "../Ingresso/Ingresso";
+import { Ingresso } from "../../controles/Ingresso/Ingresso";
 import { Painel } from "../Painel/Painel";
 import styles from "./PainelEpoca.module.css";
 import { DECADAS, rotuloUsar, textoEpoca, useDecadas, type Epoca } from "./useDecadas";

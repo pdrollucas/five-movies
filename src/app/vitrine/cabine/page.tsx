@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Cabine } from "../../../ui/Cabine/Cabine";
+import { Cabine } from "../../../ui/estrutura/Cabine/Cabine";
 import { Generos } from "./Generos";
 
 export const metadata: Metadata = { title: "Vitrine: Cabine", robots: { index: false, follow: false } };

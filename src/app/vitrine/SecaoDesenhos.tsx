@@ -1,6 +1,6 @@
-import { IconeGenero, type Genero } from "../../ui/IconeGenero/IconeGenero";
-import { Lanterninha, type Rosto } from "../../ui/Lanterninha/Lanterninha";
-import { MedalhaOscar } from "../../ui/MedalhaOscar/MedalhaOscar";
+import { IconeGenero, type Genero } from "../../ui/desenhos/IconeGenero/IconeGenero";
+import { Lanterninha, type Rosto } from "../../ui/desenhos/Lanterninha/Lanterninha";
+import { MedalhaOscar } from "../../ui/desenhos/MedalhaOscar/MedalhaOscar";
 import styles from "./vitrine.module.css";
 
 const HUMORES: Rosto[] = ["feliz", "triste", "ansioso", "entediado", "cansado", "reflexivo"];

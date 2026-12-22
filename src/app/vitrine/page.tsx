@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArcoLetreiro } from "../../ui/ArcoLetreiro/ArcoLetreiro";
-import { NomeDuplo } from "../../ui/NomeDuplo/NomeDuplo";
+import { ArcoLetreiro } from "../../ui/estrutura/ArcoLetreiro/ArcoLetreiro";
+import { NomeDuplo } from "../../ui/estrutura/NomeDuplo/NomeDuplo";
 import { SecaoBotoes } from "./SecaoBotoes";
 import { SecaoDesenhos } from "./SecaoDesenhos";
 import { SecaoIngresso } from "./SecaoIngresso";

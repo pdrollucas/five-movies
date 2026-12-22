@@ -1,6 +1,6 @@
 "use client";
 
-import { Ingresso } from "../Ingresso/Ingresso";
+import { Ingresso } from "../../controles/Ingresso/Ingresso";
 import { Painel } from "../Painel/Painel";
 import styles from "./PainelDuracao.module.css";
 

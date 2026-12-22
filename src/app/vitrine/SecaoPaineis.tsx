@@ -1,10 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { CampoFiltro } from "../../ui/CampoFiltro/CampoFiltro";
-import { PainelDuracao, textoDuracao, type Duracao } from "../../ui/PainelDuracao/PainelDuracao";
-import { PainelEpoca, textoEpoca, type Epoca } from "../../ui/PainelEpoca/PainelEpoca";
-import { PainelGenero, type OpcaoGenero } from "../../ui/PainelGenero/PainelGenero";
+import { CampoFiltro } from "../../ui/controles/CampoFiltro/CampoFiltro";
+import { PainelDuracao, textoDuracao, type Duracao } from "../../ui/paineis/PainelDuracao/PainelDuracao";
+import { PainelEpoca, textoEpoca, type Epoca } from "../../ui/paineis/PainelEpoca/PainelEpoca";
+import { PainelGenero, type OpcaoGenero } from "../../ui/paineis/PainelGenero/PainelGenero";
 import styles from "./vitrine.module.css";
 
 const GENEROS: OpcaoGenero[] = [

@@ -1,8 +1,8 @@
 "use client";
 
-import { BotaoSorteio } from "../../ui/BotaoSorteio/BotaoSorteio";
-import { BotaoVoltar } from "../../ui/BotaoVoltar/BotaoVoltar";
-import { CampoFiltro } from "../../ui/CampoFiltro/CampoFiltro";
+import { BotaoSorteio } from "../../ui/controles/BotaoSorteio/BotaoSorteio";
+import { BotaoVoltar } from "../../ui/controles/BotaoVoltar/BotaoVoltar";
+import { CampoFiltro } from "../../ui/controles/CampoFiltro/CampoFiltro";
 import styles from "./vitrine.module.css";
 
 export function SecaoBotoes() {

@@ -1,6 +1,6 @@
 "use client";
 
-import { Ingresso } from "../../../ui/Ingresso/Ingresso";
+import { Ingresso } from "../../../ui/controles/Ingresso/Ingresso";
 import styles from "../vitrine.module.css";
 
 const GENEROS = ["QUALQUER", "COMÉDIA", "DRAMA", "ROMANCE", "AÇÃO", "AVENTURA", "FICÇÃO", "TERROR", "SUSPENSE", "CRIME", "FAROESTE", "MAIS"];

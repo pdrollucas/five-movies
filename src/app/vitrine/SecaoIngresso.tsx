@@ -1,7 +1,7 @@
 "use client";
 
-import { CORES, Ingresso } from "../../ui/Ingresso/Ingresso";
-import { NomeDuplo } from "../../ui/NomeDuplo/NomeDuplo";
+import { CORES, Ingresso } from "../../ui/controles/Ingresso/Ingresso";
+import { NomeDuplo } from "../../ui/estrutura/NomeDuplo/NomeDuplo";
 import styles from "./vitrine.module.css";
 
 export function SecaoIngresso() {
