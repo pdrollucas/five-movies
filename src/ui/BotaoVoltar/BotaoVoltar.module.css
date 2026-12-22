@@ -1,0 +1,21 @@
+.voltar {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--creme);
+  color: var(--tinta);
+}
+
+.voltar path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+}
+
+.voltar:focus-visible {
+  outline: 3px solid var(--amarelo);
+  outline-offset: 3px;
+}

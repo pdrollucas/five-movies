@@ -1,0 +1,55 @@
+.campo {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  height: 56px;
+  padding: 0 clamp(8px, 3vw, 12px);
+  border: 2px solid var(--petroleo-borda);
+  background: transparent;
+  color: var(--branco);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.campo:focus-visible {
+  outline: 3px solid var(--amarelo);
+  outline-offset: 2px;
+}
+
+.textos {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.rotulo {
+  font-size: 14px;
+  line-height: 1.2;
+  font-weight: 500;
+  color: var(--petroleo-suave);
+}
+
+.valor {
+  font-size: clamp(15px, 4.6vw, 18px);
+  line-height: 1.2;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.seta {
+  flex: none;
+}
+
+.seta path {
+  fill: none;
+  stroke: var(--creme);
+  stroke-width: 2.8;
+}
