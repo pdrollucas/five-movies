@@ -1,0 +1,47 @@
+.arco {
+  position: relative;
+}
+
+.largo {
+  width: 100%;
+}
+
+.alto {
+  height: 100%;
+  aspect-ratio: 560 / 480;
+  max-width: 92%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.moldura { fill: var(--vermelho); }
+.interior { fill: var(--vermelho-escuro); }
+.holofote { fill: var(--vermelho-raio); }
+.filete { fill: none; stroke: var(--amarelo); }
+.lampada { fill: var(--creme); stroke: var(--ouro); }
+
+.desenho {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+
+.texto {
+  font-family: var(--titulo);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  fill: var(--creme);
+}
+
+.icone {
+  position: absolute;
+  left: 33%;
+  width: 34%;
+  bottom: 7%;
+}
+
+.icone > * {
+  display: block;
+  width: 100%;
+  height: auto;
+}

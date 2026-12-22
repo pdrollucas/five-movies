@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ArcoLetreiro } from "../../ui/ArcoLetreiro/ArcoLetreiro";
 import { NomeDuplo } from "../../ui/NomeDuplo/NomeDuplo";
 import styles from "./vitrine.module.css";
 
@@ -25,6 +26,19 @@ export default function Vitrine() {
           <span className={styles.nomeGrande}>
             <NomeDuplo principal="RÁPIDA" secundario="ESCOLHA" tom="claro" secundarioAntes />
           </span>
+        </div>
+      </section>
+      <section className={styles.secao}>
+        <h2>ArcoLetreiro</h2>
+        <div className={styles.arcoLargo}>
+          <ArcoLetreiro forma="largo" linhas={["ESCOLHA", "RÁPIDA"]} />
+        </div>
+        <div className={styles.arcoAlto}>
+          <ArcoLetreiro forma="alto" linhas={["ESCOLHA", "RÁPIDA"]}>
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="24" cy="24" r="20" fill="var(--laranja)" />
+            </svg>
+          </ArcoLetreiro>
         </div>
       </section>
     </main>
