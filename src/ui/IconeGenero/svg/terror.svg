@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <path d="M7 45V22Q7 4 24 4T41 22V45L35 39L29.500 45L24 39L18.500 45L13 39Z" style="fill: var(--creme)" />
+  <g style="fill: var(--tinta)">
+    <ellipse cx="18" cy="21" rx="3.500" ry="5" />
+    <ellipse cx="30" cy="21" rx="3.500" ry="5" />
+    <ellipse cx="24" cy="32" rx="3" ry="4" />
+  </g>
+</svg>

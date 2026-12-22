@@ -1,0 +1,15 @@
+.svg {
+  flex: none;
+  display: block;
+  overflow: visible;
+}
+
+/* Seletor de humor: o mesmo desenho sem o quepe, recortado em 100x100. */
+.semQuepe {
+  overflow: hidden;
+}
+
+/* Contrato: os SVGs marcam o quepe com data-quepe. */
+.semQuepe [data-quepe] {
+  display: none;
+}

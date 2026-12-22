@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect x="6" y="6" width="36" height="36" rx="8" style="fill: var(--creme)" />
+  <g style="fill: var(--tinta)">
+    <circle cx="15" cy="15" r="4" />
+    <circle cx="33" cy="15" r="4" />
+    <circle cx="24" cy="24" r="4" />
+    <circle cx="15" cy="33" r="4" />
+    <circle cx="33" cy="33" r="4" />
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 60">
+  <g stroke-width="2.500" stroke-linejoin="round" style="stroke: var(--tinta)">
+    <path d="M11 34L6 58L17 52L24 59V34Z" style="fill: var(--vermelho)" />
+    <path d="M37 34L42 58L31 52L24 59V34Z" style="fill: var(--vermelho-fita)" />
+    <circle cx="24" cy="23" r="21" style="fill: var(--ouro)" />
+  </g>
+  <circle cx="24" cy="23" r="15.500" style="fill: var(--amarelo)" />
+  <path d="M24 11.500L27.500 19L35.500 20L29.600 25.600L31.100 33.600L24 29.700L16.900 33.600L18.400 25.600L12.500 20L20.500 19Z" style="fill: var(--tinta)" />
+</svg>

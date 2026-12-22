@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <g stroke-linecap="round" stroke-linejoin="round" style="fill: none; stroke: var(--verde-cacto)">
+    <path d="M24 45V8" stroke-width="10" />
+    <path d="M24 33H12Q9 33 9 29V21M24 27H36Q39 27 39 23V15" stroke-width="7" />
+  </g>
+</svg>

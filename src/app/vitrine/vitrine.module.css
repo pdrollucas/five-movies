@@ -94,3 +94,15 @@
 .atalho {
   color: var(--creme);
 }
+
+.desenhos {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  max-width: none;
+}
+
+.icone {
+  width: 64px;
+  height: 64px;
+}

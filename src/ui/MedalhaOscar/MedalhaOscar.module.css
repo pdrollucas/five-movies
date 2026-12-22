@@ -1,0 +1,5 @@
+.svg {
+  flex: none;
+  display: block;
+  height: auto; /* a proporção vem do viewBox */
+}

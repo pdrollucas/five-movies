@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArcoLetreiro } from "../../ui/ArcoLetreiro/ArcoLetreiro";
 import { NomeDuplo } from "../../ui/NomeDuplo/NomeDuplo";
 import { SecaoBotoes } from "./SecaoBotoes";
+import { SecaoDesenhos } from "./SecaoDesenhos";
 import { SecaoIngresso } from "./SecaoIngresso";
 import { SecaoPaineis } from "./SecaoPaineis";
 import styles from "./vitrine.module.css";
@@ -48,6 +49,7 @@ export default function Vitrine() {
       <SecaoIngresso />
       <SecaoBotoes />
       <SecaoPaineis />
+      <SecaoDesenhos />
       <p className={styles.secao}>
         <Link href="/vitrine/cabine" className={styles.atalho}>Cabine (tela cheia)</Link>
       </p>

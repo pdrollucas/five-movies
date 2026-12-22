@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <circle cx="24" cy="24" r="21" stroke-width="3" style="fill: var(--creme); stroke: var(--tinta)" />
+  <path d="M33 13L28 28L20 20Z" style="fill: var(--vermelho)" />
+  <path d="M15 35L20 20L28 28Z" style="fill: var(--tinta)" />
+</svg>

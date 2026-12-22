@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <path d="M5 8Q24 14 43 8V24Q43 42 24 45Q5 42 5 24Z" style="fill: var(--azul)" />
+  <path style="fill: var(--tinta)" d="M12 22Q16 17 20 19Q17 24 12 22ZM28 19Q32 17 36 22Q31 24 28 19ZM14 38Q16 29 24 29T34 38Q24 32 14 38Z" />
+</svg>

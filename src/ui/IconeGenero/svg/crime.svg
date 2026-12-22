@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <path d="M11 29L14 10Q19 6 24 11Q29 6 34 10L37 29Z" style="fill: var(--tinta)" />
+  <path d="M1 32Q24 24 47 32Q42 39 24 36Q6 39 1 32Z" style="fill: var(--tinta)" />
+  <path d="M11.500 27Q24 23 36.500 27L35.500 20Q24 16 12.500 20Z" style="fill: var(--coral)" />
+</svg>
