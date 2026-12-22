@@ -1,8 +1,9 @@
 // Medidas do arco tiradas de design/html/5-escolha-rapida.html (celular) e computador/ (computador).
 // O SVG não muda de forma por CSS, então cada arranjo tem a sua e a Cabine mostra uma por vez.
-export type Forma = "largo" | "alto";
+// "aviso*": arcos das telas cheias de aviso (9, 10, 11), sem letreiro.
+export type Forma = "largo" | "alto" | "avisoCelular" | "avisoComputador";
 
-type Medidas = {
+type Base = {
   vista: [number, number];
   base: number;
   centroX: number;
@@ -14,13 +15,23 @@ type Medidas = {
   lateraisPorLado: number;
   passoLateral: number;
   raioLampada: number;
-  /** Triângulo de luz no vão (só no arco alto). */
-  holofote?: string;
   filete: number;
-  linhas: [{ y: number; tamanho: number }, { y: number; tamanho: number }];
 };
 
-export const MEDIDAS: Record<Forma, Medidas> = {
+/** Arco com letreiro de duas linhas; o alto tem um triângulo de luz no vão. */
+type MedidasLetreiro = Base & {
+  linhas: [{ y: number; tamanho: number }, { y: number; tamanho: number }];
+  holofote?: string;
+};
+
+/** Arco das telas de aviso: brilho suave (círculo translúcido) e, na 404, uma placa escura com texto. */
+type MedidasAviso = Base & {
+  brilho: string;
+  /** Retângulo [x, y, largura, altura] e texto [x, y, tamanho]. */
+  placa: { rect: [number, number, number, number]; texto: [number, number, number] };
+};
+
+export const MEDIDAS: { largo: MedidasLetreiro; alto: MedidasLetreiro; avisoCelular: MedidasAviso; avisoComputador: MedidasAviso } = {
   largo: {
     vista: [390, 138], base: 150, centroX: 195, mola: 122,
     interno: [108, 80], externo: [132, 104], lampada: [120, 92],
@@ -34,17 +45,31 @@ export const MEDIDAS: Record<Forma, Medidas> = {
     holofote: "M280 480L60 40H500Z",
     linhas: [{ y: 122, tamanho: 46 }, { y: 216, tamanho: 96 }],
   },
+  avisoCelular: {
+    vista: [390, 330], base: 330, centroX: 195, mola: 202,
+    interno: [165, 117], externo: [190, 142], lampada: [177.5, 128.9],
+    lampadas: 19, lateraisPorLado: 0, passoLateral: 0, raioLampada: 5, filete: 3,
+    placa: { rect: [112, 112, 166, 48], texto: [195, 151, 40] },
+    brilho: "M30 424A165 165 0 1 1 360 424A165 165 0 1 1 30 424Z",
+  },
+  avisoComputador: {
+    vista: [900, 400], base: 400, centroX: 450, mola: 384,
+    interno: [336, 326], externo: [390, 380], lampada: [363, 353],
+    lampadas: 27, lateraisPorLado: 0, passoLateral: 0, raioLampada: 9, filete: 4,
+    placa: { rect: [325, 92, 250, 78], texto: [450, 153, 62] },
+    brilho: "M120 620A330 330 0 1 1 780 620A330 330 0 1 1 120 620Z",
+  },
 };
 
 const arredonda = (n: number) => Math.round(n * 10) / 10;
 
-function caminhoArco(m: Medidas, [rx, ry]: [number, number]) {
+function caminhoArco(m: Base, [rx, ry]: [number, number]) {
   const e = m.centroX - rx;
   const d = m.centroX + rx;
   return `M${e} ${m.base}V${m.mola}A${rx} ${ry} 0 0 1 ${d} ${m.mola}V${m.base}`;
 }
 
-function lampadas(m: Medidas): [number, number][] {
+function lampadas(m: Base): [number, number][] {
   const [rx, ry] = m.lampada;
   const intervalos = m.lampadas - 1;
   const arco = Array.from({ length: m.lampadas }, (_, i): [number, number] => {
@@ -66,11 +91,18 @@ function monta(forma: Forma) {
     fundoExterno: `${caminhoArco(m, m.externo)}Z`,
     fundoInterno: `${caminhoArco(m, m.interno)}Z`,
     filete: caminhoArco(m, m.interno),
-    holofote: m.holofote,
+    holofote: "linhas" in m ? m.holofote : undefined,
+    brilho: "brilho" in m ? m.brilho : undefined,
+    placa: "placa" in m ? m.placa : undefined,
     lampadas: lampadas(m),
     aroLampada: m.raioLampada * ARO_LAMPADA,
   };
 }
 
-const GEOMETRIAS = { largo: monta("largo"), alto: monta("alto") };
+const GEOMETRIAS = {
+  largo: monta("largo"),
+  alto: monta("alto"),
+  avisoCelular: monta("avisoCelular"),
+  avisoComputador: monta("avisoComputador"),
+};
 export const geometria = (forma: Forma) => GEOMETRIAS[forma];

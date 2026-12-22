@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" overflow="visible">
+  <defs>
+    <!-- Perfurações (a cada 22) e quadros (a cada 42) repetidos ao longo da tira. -->
+    <pattern id="filme-furos" patternUnits="userSpaceOnUse" width="22" height="52">
+      <rect x="0" y="5" width="11" height="8" style="fill: var(--creme)" />
+      <rect x="0" y="39" width="11" height="8" style="fill: var(--creme)" />
+    </pattern>
+    <pattern id="filme-quadros" patternUnits="userSpaceOnUse" width="42" height="52">
+      <rect x="0" y="17" width="34" height="18" style="fill: var(--laranja)" />
+    </pattern>
+  </defs>
+  <g transform="translate(196 296) scale(1.3)">
+    <g transform="rotate(7 100 40) translate(-30 -6)">
+      <path d="M-1100 0H150L138 12L153 25L139 38L152 52H-1100Z" stroke-width="2.500" style="fill: var(--tinta); stroke: var(--creme)" />
+      <rect x="-1090" y="0" width="1221" height="52" fill="url(#filme-furos)" />
+      <rect x="-1092" y="0" width="1210" height="52" fill="url(#filme-quadros)" />
+    </g>
+    <g transform="rotate(-7 300 40) translate(30 -2)">
+      <path d="M246 0H1500V52H249L236 39L251 26L238 13Z" stroke-width="2.500" style="fill: var(--tinta); stroke: var(--creme)" />
+      <rect x="256" y="0" width="1221" height="52" fill="url(#filme-furos)" />
+      <rect x="254" y="0" width="1210" height="52" fill="url(#filme-quadros)" />
+    </g>
+  </g>
+</svg>

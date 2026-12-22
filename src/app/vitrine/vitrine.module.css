@@ -106,3 +106,26 @@
   width: 64px;
   height: 64px;
 }
+
+.resultado {
+  padding: 0;
+  gap: 0;
+}
+
+.cartoes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px 11px;
+  padding: 18px;
+}
+
+.tituloBotao {
+  font-family: var(--titulo);
+  font-weight: 800;
+  font-size: 31px;
+  line-height: 1;
+}
+
+.rodapeDemo {
+  padding: 18px;
+}

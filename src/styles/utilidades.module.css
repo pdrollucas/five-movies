@@ -1,0 +1,6 @@
+/* Mostra o elemento só a partir de 1024 px (arranjo do computador). */
+@media (max-width: 1023px) {
+  .soComputador {
+    display: none !important; /* vence o display do elemento, que vive em outro módulo */
+  }
+}

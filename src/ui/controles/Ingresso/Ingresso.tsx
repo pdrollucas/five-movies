@@ -1,5 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import utilidades from "../../../styles/utilidades.module.css";
+import { Seta } from "../../desenhos/Seta/Seta";
 import styles from "./Ingresso.module.css";
 
 export const CORES = ["amarelo", "rosa", "menta", "petroleo"] as const;
@@ -8,19 +10,16 @@ type Visual = {
   cor: (typeof CORES)[number];
   /** "quatro": os quatro cantos recortados. "baixo": só os de baixo. "laterais": meio dos lados. */
   entalhes: "quatro" | "baixo" | "laterais";
-  /** Canhoto picotado com a seta, à direita. */
-  canhoto?: boolean;
+  /** Canhoto picotado com a seta, à direita. "computador" só o mostra a partir de 1024 px. */
+  canhoto?: boolean | "computador";
   children: ReactNode;
 };
 type Props = Visual & ({ href: string; onClick?: never; pressionado?: never } | { href?: never; onClick: () => void; pressionado?: boolean });
 
-function Seta() {
+function Canhoto({ soComputador }: { soComputador: boolean }) {
   return (
-    <span className={styles.canhoto}>
-      <svg aria-hidden="true" width="28" height="28" viewBox="0 0 26 26">
-        <circle cx="13" cy="13" r="13" style={{ fill: "var(--vermelho)" }} />
-        <path d="M10.5 7.5L16 13l-5.5 5.5" style={{ fill: "none", stroke: "var(--branco)", strokeWidth: 2.6 }} />
-      </svg>
+    <span className={`${styles.canhoto} ${soComputador ? utilidades.soComputador : ""}`}>
+      <Seta tamanho={28} />
     </span>
   );
 }
@@ -30,7 +29,7 @@ export function Ingresso({ cor, entalhes, canhoto, children, href, onClick, pres
   const conteudo = (
     <>
       <span className={styles.corpo}>{children}</span>
-      {canhoto && <Seta />}
+      {canhoto && <Canhoto soComputador={canhoto === "computador"} />}
     </>
   );
   if (href !== undefined) {

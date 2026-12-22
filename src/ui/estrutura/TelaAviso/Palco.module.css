@@ -1,0 +1,127 @@
+/* A tira de filme sangra além do arco; o cenário recorta. */
+.cenario {
+  position: relative;
+  flex: none;
+  overflow: hidden;
+}
+
+.fundo {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.voltar {
+  position: absolute;
+  z-index: 3;
+  left: 12px;
+  top: 12px;
+}
+
+/* Medidas em cqw: o desenho todo escala com a largura do palco (390 px no celular). */
+.palco {
+  position: relative;
+  container-type: inline-size;
+  width: min(100%, 560px);
+  aspect-ratio: 390 / 330;
+  margin-inline: auto;
+}
+
+.arcoCelular {
+  display: block;
+}
+
+.arcoComputador {
+  display: none;
+}
+
+.grupo {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100cqw;
+}
+
+/* % do grupo (100cqw no celular, 62cqw no computador): o rosto escala com ele. */
+.rosto {
+  width: 44.9%;
+  margin-inline: auto;
+}
+
+.menor {
+  width: 37.5%;
+}
+
+/* O aspect-ratio vale mais que o width/height do svg: a caixa segue o viewBox (116x130). */
+.rosto svg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 116 / 130;
+}
+
+.adereco {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: auto;
+}
+
+.aderecoComputador {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .voltar {
+    left: 24px;
+    top: 24px;
+  }
+
+  .palco {
+    width: min(100%, 96.75vh); /* 43vh de altura na proporção 900:400 */
+    aspect-ratio: 900 / 400;
+    margin-top: 3vh;
+  }
+
+  .arcoCelular {
+    display: none;
+  }
+
+  .arcoComputador {
+    display: block;
+  }
+
+  .soCelular {
+    display: none;
+  }
+
+  .aderecoComputador {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .grupo {
+    left: 50%;
+    bottom: -1.2cqw; /* no design o rosto passa ~4 px da base do arco, sob o balcão */
+    width: 56cqw;
+    transform: translateX(-50%);
+  }
+
+  .rosto {
+    width: 50%;
+  }
+
+  .menor {
+    width: 37.5%;
+  }
+}
+
+/* Telas baixas: o arco encolhe (design: 82% do palco). */
+@media (min-width: 1024px) and (max-height: 800px) {
+  .palco {
+    width: min(100%, calc(96.75vh * 0.82));
+  }
+}

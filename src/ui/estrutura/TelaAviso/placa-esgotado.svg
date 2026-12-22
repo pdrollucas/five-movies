@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 78">
+  <g transform="rotate(-4 195 40)">
+    <rect x="92" y="10" width="206" height="54" stroke-width="4" style="fill: var(--amarelo); stroke: var(--tinta)" />
+    <text x="195" y="51" text-anchor="middle" font-size="41" letter-spacing="0.02em" style="font-family: var(--titulo); font-weight: 800; fill: var(--tinta)">ESGOTADO</text>
+  </g>
+  <circle cx="94" cy="46" r="13" stroke-width="3" style="fill: var(--menta); stroke: var(--tinta)" />
+  <circle cx="297" cy="32" r="13" stroke-width="3" style="fill: var(--menta); stroke: var(--tinta)" />
+</svg>

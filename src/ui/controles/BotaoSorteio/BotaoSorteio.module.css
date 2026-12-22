@@ -53,14 +53,6 @@
   justify-content: center;
 }
 
-.dado {
-  fill: var(--tinta);
-}
-
-.pontos {
-  fill: var(--amarelo);
-}
-
 @media (prefers-reduced-motion: reduce) {
   .botao {
     transition: none;

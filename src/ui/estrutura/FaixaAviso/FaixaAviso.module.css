@@ -1,0 +1,11 @@
+.faixa {
+  margin: 0;
+  padding: 10px 18px 11px;
+  background: var(--creme);
+  color: var(--tinta);
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.28;
+  font-weight: 600;
+  text-wrap: balance;
+}

@@ -14,9 +14,22 @@
   align-items: flex-end;
 }
 
+.avisoCelular,
+.avisoComputador {
+  width: 100%;
+}
+
 .moldura { fill: var(--vermelho); }
 .interior { fill: var(--vermelho-escuro); }
 .holofote { fill: var(--vermelho-raio); }
+.brilho { fill: var(--vermelho); opacity: 0.55; }
+.placa { fill: var(--tinta); }
+.placaTexto {
+  font-family: var(--titulo);
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  fill: var(--amarelo);
+}
 .filete { fill: none; stroke: var(--amarelo); }
 .lampada { fill: var(--creme); stroke: var(--ouro); }
 

@@ -1,22 +1,20 @@
+import utilidades from "../../../styles/utilidades.module.css";
+import { Dado } from "../../desenhos/Dado/Dado";
 import styles from "./BotaoSorteio.module.css";
 
-type Props = { children: string; onClick: () => void };
+type Props = {
+  children: string;
+  onClick: () => void;
+  /** Canhoto com o dado: "computador" só o mostra a partir de 1024 px. */
+  dado?: "sempre" | "computador";
+};
 
-export function BotaoSorteio({ children, onClick }: Props) {
+export function BotaoSorteio({ children, onClick, dado = "sempre" }: Props) {
   return (
     <button type="button" onClick={onClick} className={styles.botao}>
       <span className={styles.texto}>{children}</span>
-      <span className={styles.canhoto}>
-        <svg aria-hidden="true" width="32" height="32" viewBox="0 0 30 30">
-          <rect width="30" height="30" rx="7" className={styles.dado} />
-          <g className={styles.pontos}>
-            <circle cx="8.5" cy="8.5" r="3" />
-            <circle cx="21.5" cy="8.5" r="3" />
-            <circle cx="15" cy="15" r="3" />
-            <circle cx="8.5" cy="21.5" r="3" />
-            <circle cx="21.5" cy="21.5" r="3" />
-          </g>
-        </svg>
+      <span className={`${styles.canhoto} ${dado === "computador" ? utilidades.soComputador : ""}`}>
+        <Dado pontos={5} fundo="tinta" ponto="amarelo" />
       </span>
     </button>
   );

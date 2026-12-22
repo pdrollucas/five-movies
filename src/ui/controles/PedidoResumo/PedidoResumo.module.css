@@ -1,0 +1,73 @@
+.pedido {
+  composes: rosa quatro from "../Ingresso/Ingresso.module.css";
+  --entalhe: 10px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  color: var(--tinta);
+  font-size: 15px;
+  line-height: 1.2;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.vertical {
+  min-height: 140px;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 8px 0 12px;
+}
+
+/* Com o atalho MUDAR, as linhas ficam mais juntas (6e). */
+.vertical.link {
+  gap: 4px;
+}
+
+.horizontal {
+  align-self: center;
+  padding: 13px 26px 14px;
+  font-size: 16px;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.vertical span {
+  white-space: nowrap;
+}
+
+.titulo {
+  font-size: 14px;
+  color: var(--vermelho-pedido);
+}
+
+.ampliada {
+  color: var(--vermelho-pedido);
+}
+
+.link {
+  composes: ingresso from "../Ingresso/Ingresso.module.css";
+  flex-direction: column;
+  text-align: left;
+}
+
+.mudar {
+  margin-top: 5px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--titulo);
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 1;
+}
+
+@media (min-width: 1024px) {
+  .horizontal {
+    padding: 15px 34px 17px;
+    font-size: 21px;
+  }
+
+  .horizontal .titulo {
+    font-size: 16px;
+  }
+}

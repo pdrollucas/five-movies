@@ -15,7 +15,7 @@ Um passo por entrega verificável, em 1 a 3 commits. Marque `[x]` ao concluir. R
 - [x] 6. `BotaoSorteio`, `BotaoVoltar`, `CampoFiltro`
 - [x] 7. `Painel`, `PainelEpoca`, `PainelDuracao`, `PainelGenero`
 - [x] 8. `Lanterninha`, `IconeGenero`, `MedalhaOscar`
-- [ ] 9. `CartaoPoster`, `PedidoResumo`, `FaixaAviso`, `TelaAviso`, `DadosSorteando`
+- [x] 9. `CartaoPoster`, `PedidoResumo`, `FaixaAviso`, `TelaAviso`, `DadosSorteando`
 
 ## Domínio (independe das telas)
 

@@ -1,0 +1,82 @@
+.grade {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px 11px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.celula {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.moldura {
+  composes: moldura from "../CartaoPoster/CartaoPoster.module.css";
+}
+
+.vao {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 2 / 3;
+  background: var(--petroleo-escuro);
+}
+
+.dado {
+  display: flex;
+  animation: dado 1.6s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.barra {
+  height: 15px;
+  width: 92%;
+  background: var(--petroleo-ingresso);
+}
+
+.barra + .barra {
+  height: 11px;
+  width: 58%;
+}
+
+/* Sobe e gira; ver 8-sorteando.html. */
+@keyframes dado {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0) rotate(0);
+  }
+  20% {
+    transform: translateY(-20px) rotate(90deg);
+  }
+  40% {
+    transform: translateY(0) rotate(180deg);
+  }
+}
+
+.extra {
+  align-self: start;
+}
+
+.extra > * {
+  min-height: 168px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dado {
+    animation: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grade {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .extra {
+    grid-column: 1 / -1;
+  }
+}

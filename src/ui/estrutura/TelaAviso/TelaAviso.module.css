@@ -1,0 +1,118 @@
+.tela {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: var(--petroleo);
+  color: var(--branco);
+}
+
+.balcao {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 10px 10px 12px;
+  background: var(--vermelho);
+  border-bottom: 9px solid var(--vermelho-balcao);
+  text-align: center;
+  font-family: var(--titulo);
+  font-weight: 800;
+  font-size: clamp(30px, 11.3vw, 44px);
+  line-height: 1.06;
+  letter-spacing: 0.01em;
+  color: var(--creme);
+}
+
+.corpo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+.texto {
+  max-width: 34ch;
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.38;
+  font-weight: 500;
+  text-wrap: balance;
+}
+
+.principal {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.acoes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px 20px;
+  background: var(--petroleo-escuro);
+}
+
+/* Entre 391 e 1023 px os botões ficam centralizados em ~560 px. */
+.acoes > * {
+  width: min(100%, 560px);
+}
+
+@media (max-width: 1023px) {
+  .acoes > :first-child {
+    height: 70px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .tela {
+    height: 100vh;
+    min-height: 600px;
+  }
+
+  .balcao {
+    font-size: clamp(58px, 5.6vw, 92px);
+  }
+
+  .texto {
+    max-width: 720px;
+    font-size: clamp(22px, 1.9vw, 30px);
+  }
+
+  .acoes {
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: stretch;
+    gap: 28px;
+    padding: 16px 5vw 20px;
+  }
+
+  .acoes > * {
+    width: auto;
+    height: 84px;
+  }
+
+  .acoes > :first-child {
+    width: 560px;
+  }
+
+  .acoes > :only-child {
+    width: 600px;
+  }
+
+  .acoes > :last-child:not(:first-child) {
+    padding-inline: 44px;
+    font-size: 22px;
+  }
+}
+
+/* Telas baixas: arco e botões encolhem (design: 82% do palco, botões de 74 px). */
+@media (min-width: 1024px) and (max-height: 800px) {
+  .acoes > * {
+    height: 74px;
+  }
+}

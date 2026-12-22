@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArcoLetreiro } from "../../ui/estrutura/ArcoLetreiro/ArcoLetreiro";
 import { NomeDuplo } from "../../ui/estrutura/NomeDuplo/NomeDuplo";
+import { SecaoAviso } from "./SecaoAviso";
 import { SecaoBotoes } from "./SecaoBotoes";
 import { SecaoDesenhos } from "./SecaoDesenhos";
 import { SecaoIngresso } from "./SecaoIngresso";
 import { SecaoPaineis } from "./SecaoPaineis";
+import { SecaoResultado } from "./SecaoResultado";
 import styles from "./vitrine.module.css";
 
 // Página interna para ver cada componente isolado; cresce a cada passo da fase de componentes.
@@ -50,6 +52,8 @@ export default function Vitrine() {
       <SecaoBotoes />
       <SecaoPaineis />
       <SecaoDesenhos />
+      <SecaoResultado />
+      <SecaoAviso />
       <p className={styles.secao}>
         <Link href="/vitrine/cabine" className={styles.atalho}>Cabine (tela cheia)</Link>
       </p>

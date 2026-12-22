@@ -1,0 +1,84 @@
+.cartao {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--branco);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cartao:focus-visible {
+  outline: 3px solid var(--amarelo);
+  outline-offset: 4px;
+}
+
+/* Moldura do pôster; DadosSorteando a reaproveita. */
+.moldura {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 5px;
+  background: var(--creme);
+  outline: 3px solid var(--ouro);
+}
+
+.poster {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  color: var(--tinta);
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 600;
+}
+
+.poster img {
+  object-fit: cover;
+}
+
+.vazio {
+  background: var(--petroleo-suave);
+}
+
+.semPoster {
+  width: 50px;
+  height: 50px;
+}
+
+.medalha {
+  position: absolute;
+  right: -5px;
+  top: -9px;
+}
+
+.texto {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.titulo {
+  font-family: var(--titulo);
+  font-weight: 800;
+  font-size: 19px;
+  line-height: 1.06;
+  text-wrap: balance;
+}
+
+.detalhe {
+  font-size: 14px;
+  line-height: 1.2;
+  font-weight: 500;
+  color: var(--petroleo-suave);
+}
