@@ -60,6 +60,13 @@
     radial-gradient(circle var(--entalhe) at 100% 100%, transparent 97%, #000) right bottom / 51% 51% no-repeat;
 }
 
+.laterais {
+  --entalhe: 11px;
+  mask:
+    radial-gradient(circle var(--entalhe) at 0 50%, transparent 97%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--entalhe) at 100% 50%, transparent 97%, #000) right / 51% 100% no-repeat;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .ingresso {
     transition: none;

@@ -6,13 +6,13 @@ export const CORES = ["amarelo", "rosa", "menta", "petroleo"] as const;
 
 type Visual = {
   cor: (typeof CORES)[number];
-  /** "quatro": os quatro cantos recortados. "baixo": só os de baixo. */
-  entalhes: "quatro" | "baixo";
+  /** "quatro": os quatro cantos recortados. "baixo": só os de baixo. "laterais": meio dos lados. */
+  entalhes: "quatro" | "baixo" | "laterais";
   /** Canhoto picotado com a seta, à direita. */
   canhoto?: boolean;
   children: ReactNode;
 };
-type Props = Visual & ({ href: string; onClick?: never; pressionado?: never } | { href?: never; onClick: () => void; pressionado: boolean });
+type Props = Visual & ({ href: string; onClick?: never; pressionado?: never } | { href?: never; onClick: () => void; pressionado?: boolean });
 
 function Seta() {
   return (

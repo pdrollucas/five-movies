@@ -1,0 +1,33 @@
+.grade {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.grade > * {
+  height: 56px;
+}
+
+.rotulo {
+  padding: 0 4px;
+  text-align: center;
+  font-family: var(--titulo);
+  font-weight: 800;
+  font-size: 19px;
+  line-height: 1;
+}
+
+@media (min-width: 1024px) {
+  .grade {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .grade > * {
+    height: 70px;
+  }
+
+  .rotulo {
+    font-size: 23px;
+  }
+}

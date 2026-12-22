@@ -1,0 +1,93 @@
+.painel {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  max-height: 100dvh;
+  margin: auto 0 0;
+  padding: 14px 16px 20px;
+  overflow-y: auto;
+  border: 0;
+  border-top: 12px solid var(--vermelho);
+  background: var(--petroleo);
+  color: var(--branco);
+  animation: subir 0.22s ease-out;
+}
+
+.painel::backdrop {
+  background: rgb(6 22 26 / 0.72);
+}
+
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.titulo {
+  margin: 0;
+  font-family: var(--titulo);
+  font-weight: 800;
+  font-size: 38px;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: var(--creme);
+}
+
+.fechar {
+  flex: none;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--creme);
+  color: var(--tinta);
+  cursor: pointer;
+}
+
+.fechar path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+}
+
+.fechar:focus-visible {
+  outline: 3px solid var(--amarelo);
+  outline-offset: 3px;
+}
+
+@keyframes subir {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .painel {
+    width: 700px;
+    max-width: 92vw;
+    max-height: 92dvh;
+    margin: auto;
+    padding: 24px 32px 32px;
+    animation: none;
+  }
+
+  .larga {
+    width: 900px;
+  }
+
+  .titulo {
+    font-size: 46px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .painel {
+    animation: none;
+  }
+}

@@ -1,0 +1,130 @@
+.modos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.modos > * {
+  min-height: 78px;
+}
+
+.modos > *:last-child {
+  grid-column: 1 / -1;
+  min-height: 58px;
+}
+
+.modo {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+/* O último modo ("Em cartaz") ocupa a linha inteira, com título e legenda lado a lado. */
+.modos > *:last-child .modo {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 16px;
+}
+
+.titulo {
+  font-family: var(--titulo);
+  font-weight: 800;
+  font-size: 29px;
+  line-height: 1;
+}
+
+.legenda {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.chamada {
+  margin: 18px 0 3px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.dica {
+  margin: 0 0 11px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--petroleo-suave);
+}
+
+.decadas {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.decadas > * {
+  height: 62px;
+}
+
+.ano {
+  font-family: var(--titulo);
+  font-weight: 800;
+  font-size: 27px;
+  line-height: 1;
+}
+
+.usar {
+  margin-top: 18px;
+}
+
+.usar > * {
+  width: 100%;
+  height: 64px;
+}
+
+.usarTexto {
+  padding: 0 14px;
+  text-align: center;
+  font-family: var(--titulo);
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 1;
+}
+
+@media (max-width: 359px) {
+  .titulo {
+    font-size: 24px;
+  }
+
+  .usarTexto {
+    font-size: 26px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .modos > * {
+    min-height: 92px;
+  }
+
+  .modos > *:last-child {
+    min-height: 68px;
+  }
+
+  .titulo {
+    font-size: 35px;
+  }
+
+  .legenda {
+    font-size: 18px;
+  }
+
+  .chamada {
+    font-size: 21px;
+  }
+
+  .dica {
+    font-size: 18px;
+  }
+}

@@ -4,6 +4,7 @@ import { ArcoLetreiro } from "../../ui/ArcoLetreiro/ArcoLetreiro";
 import { NomeDuplo } from "../../ui/NomeDuplo/NomeDuplo";
 import { SecaoBotoes } from "./SecaoBotoes";
 import { SecaoIngresso } from "./SecaoIngresso";
+import { SecaoPaineis } from "./SecaoPaineis";
 import styles from "./vitrine.module.css";
 
 // Página interna para ver cada componente isolado; cresce a cada passo da fase de componentes.
@@ -46,6 +47,7 @@ export default function Vitrine() {
       </section>
       <SecaoIngresso />
       <SecaoBotoes />
+      <SecaoPaineis />
       <p className={styles.secao}>
         <Link href="/vitrine/cabine" className={styles.atalho}>Cabine (tela cheia)</Link>
       </p>
