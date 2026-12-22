@@ -1,0 +1,76 @@
+.pagina {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}
+
+.pagina h1,
+.pagina h2 {
+  font-family: var(--titulo);
+  font-weight: 800;
+  color: var(--creme);
+}
+
+.secao {
+  margin-top: 32px;
+}
+
+.amostra {
+  margin-top: 12px;
+  padding: 16px 20px;
+}
+
+.fundoIngresso {
+  background: var(--amarelo);
+}
+
+.nomeGrande {
+  font-size: 63px;
+}
+
+.arcoLargo {
+  width: 390px;
+  max-width: 100%;
+  margin-top: 12px;
+  background: var(--petroleo);
+}
+
+.arcoAlto {
+  height: 480px;
+  margin-top: 12px;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  height: 110px;
+  margin-top: 12px;
+}
+
+.rotulo {
+  font-family: var(--titulo);
+  font-weight: 800;
+  font-size: 19px;
+}
+
+.ingressoLongo {
+  display: flex;
+  height: 130px;
+  margin-top: 12px;
+}
+
+.ingressoLongo > * {
+  flex: 1;
+}
+
+.generos {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.atalho {
+  color: var(--creme);
+}

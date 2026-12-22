@@ -12,6 +12,13 @@
   --tinta: #10262b;
   --azul: #8ccbe0;
   --laranja: #f2a154;
+  --petroleo-ingresso: #1b6471;
+  --vermelho-balcao: #5e0b12;
+  --vermelho-raio: #9a1620;
+  --vermelho-base: #8f1721;
+  --vermelho-nome: #a3141f;
+  --ouro: #f2a900;
+  --branco: #ffffff;
 
   --titulo: var(--fonte-titulo), Impact, sans-serif;
   --texto: var(--fonte-texto), Arial, sans-serif;

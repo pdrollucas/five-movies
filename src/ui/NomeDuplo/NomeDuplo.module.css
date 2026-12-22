@@ -1,0 +1,27 @@
+.nome {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15em;
+  font-family: var(--titulo);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1;
+}
+
+.secundario {
+  width: min-content; /* "DO CINEMA" quebra em duas linhas; palavra sozinha fica em uma */
+  font-size: 0.38em;
+  line-height: 0.98;
+}
+
+.claro {
+  color: var(--creme);
+}
+
+.escuro .principal {
+  color: var(--tinta);
+}
+
+.escuro .secundario {
+  color: var(--vermelho-nome);
+}
