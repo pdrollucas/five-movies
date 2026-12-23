@@ -24,10 +24,12 @@
   padding: 10px 0 10px 20px;
 }
 
-/* 63 px a partir de 390 px; abaixo disso encolhe para "HISTÓRIA DO CINEMA" caber em 320 px. */
+/* 63 px a partir de 390 px; abaixo disso encolhe para "HISTÓRIA DO CINEMA" caber em 320 px.
+   Em telas baixas, as três portas dividem 0,5 px por px de --folga da página (1/6 cada).
+   O piso de 37 px mantém o nome secundário (0,38 em) em 14 px; abaixo disso a página rola. */
 .nome {
   margin: 0;
-  font-size: min(63px, 22vw - 22px);
+  font-size: clamp(37px, min(22vw - 22px, 63px - var(--folga, 0px) / 6), 63px);
 }
 
 .descricao {

@@ -3,15 +3,17 @@
   color: var(--branco);
 }
 
-/* Celular: o arco (390 x 200) escala com a largura, até a do celular, e entra 22 px sob o balcão. */
+/* Celular: o arco (390 x 200) escala com a largura, até a do celular, e entra 22 px sob o balcão.
+   Em telas baixas perde 0,5 px de altura visível (178/390 da largura) por px de --folga da página. */
 .palco {
   position: relative;
 }
 
 .arcoCelular {
+  --largura-arco: max(220px, min(100%, var(--largura-celular)) - 1.1 * var(--folga, 0px));
   position: relative;
-  width: min(100%, var(--largura-celular));
-  margin: 0 auto calc(min(100%, var(--largura-celular)) * -22 / 390);
+  width: var(--largura-arco);
+  margin: 0 auto calc(var(--largura-arco) * -22 / 390);
 }
 
 .arcoComputador {

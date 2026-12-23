@@ -1,5 +1,5 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
+import { BotaoVoltar } from "../../controles/BotaoVoltar/BotaoVoltar";
 import { ArcoLetreiro } from "../ArcoLetreiro/ArcoLetreiro";
 import utilidades from "../../../styles/utilidades.module.css";
 import styles from "./Cabine.module.css";
@@ -25,11 +25,7 @@ export function Cabine({ titulo, voltarHref, balcao, icone, children, rodape }: 
     <div className={styles.tela}>
       <aside className={styles.cabine}>
         <div className={styles.fundo}><Raios /></div>
-        <Link href={voltarHref} aria-label="Voltar para o início" className={styles.voltar}>
-          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22">
-            <path d="M13.5 4L6.5 11l7 7" style={{ fill: "none", stroke: "currentColor", strokeWidth: 3 }} />
-          </svg>
-        </Link>
+        <div className={styles.voltar}><BotaoVoltar href={voltarHref} rotulo="Voltar para o início" /></div>
         {/* O texto do arco é desenho; este título é o que leitores de tela leem. */}
         <h1 className={utilidades.soLeitor}>{titulo.join(" ")}</h1>
         <div className={styles.vao}>

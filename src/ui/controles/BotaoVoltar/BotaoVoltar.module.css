@@ -1,6 +1,7 @@
+/* Quem posiciona o botão pode trocar o tamanho por --tamanho-voltar. */
 .voltar {
-  width: 46px;
-  height: 46px;
+  width: var(--tamanho-voltar, 46px);
+  height: var(--tamanho-voltar, 46px);
   display: flex;
   align-items: center;
   justify-content: center;

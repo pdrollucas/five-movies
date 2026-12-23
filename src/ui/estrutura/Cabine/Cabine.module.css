@@ -1,10 +1,12 @@
-/* Celular: arco no topo e escolhas abaixo. Computador (1024 px): bilheteria à esquerda. */
+/* Celular: arco e escolhas na altura visível; abaixo de 671 px (natural em 390 px) o arco perde 0,5 px de
+   altura por px e a grade cede o resto, até o piso de 560 px. Computador (1024 px): bilheteria à esquerda. */
 .tela {
-  --largura-arco: min(100vw, var(--largura-celular));
+  --largura-arco: clamp(240px, 141dvh - 558px, min(100vw, var(--largura-celular)));
   position: relative;
   display: flex;
   flex-direction: column;
-  min-height: 100dvh;
+  height: 100dvh;
+  min-height: 560px;
   background: var(--petroleo);
   color: var(--branco);
 }
@@ -28,19 +30,6 @@
   z-index: 3;
   left: 12px;
   top: 12px;
-  width: 46px;
-  height: 46px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  background: var(--creme);
-  color: var(--tinta);
-}
-
-.voltar:focus-visible {
-  outline: 3px solid var(--creme);
-  outline-offset: 4px;
 }
 
 .vao {
@@ -113,10 +102,9 @@
   }
 
   .voltar {
+    --tamanho-voltar: 56px;
     left: 24px;
     top: 24px;
-    width: 56px;
-    height: 56px;
   }
 
   .vao {

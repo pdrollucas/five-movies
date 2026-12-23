@@ -2,6 +2,9 @@
 .tela {
   --coluna-max: calc(var(--largura-celular) - 32px); /* menos as margens de 16 px */
   --coluna: min(100% - 32px, var(--coluna-max));
+  /* Quanto falta para a altura natural do Início em 390 px: o arco da Fachada e o nome das Portas
+     descontam frações dela para a tela caber sem rolar. */
+  --folga: max(0px, 746px - 100dvh);
   display: flex;
   flex-direction: column;
   min-height: 100dvh;

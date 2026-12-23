@@ -1,28 +1,37 @@
+/* Medidas em variáveis porque o ícone as desconta para caber na linha. */
 .grade {
+  --vao: 6px;
+  --respiro: 8px; /* padding vertical da opção */
+  --entre: 8px; /* entre ícone e rótulo */
+  --rotulo: clamp(15px, 4.9vw, 19px); /* 19 px em 390 px */
   flex: 1;
   min-height: 0;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   grid-template-rows: repeat(3, minmax(0, 1fr));
-  gap: 6px;
+  gap: var(--vao);
+  container-type: size; /* o ícone mede a altura que a grade recebeu */
 }
 
 .opcao {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 8px;
-  padding: 8px 2px;
+  gap: var(--entre);
+  padding: var(--respiro) 2px;
 }
 
+/* Um terço da grade, menos os vãos e o que a opção põe em volta do ícone. */
 .icone {
-  width: clamp(36px, 12.3vw, 48px);
-  height: clamp(36px, 12.3vw, 48px);
+  --linha: (100cqh - 2 * var(--vao)) / 3;
+  --icone: clamp(24px, min(12.3vw, var(--linha) - 2 * var(--respiro) - var(--entre) - var(--rotulo)), 48px);
+  width: var(--icone);
+  height: var(--icone);
 }
 
 .rotulo {
   composes: fonteTitulo from "../../../styles/utilidades.module.css";
-  font-size: clamp(15px, 4.9vw, 19px); /* 19 px em 390 px */
+  font-size: var(--rotulo);
   line-height: 1;
   text-align: center;
   text-transform: uppercase;
@@ -30,20 +39,13 @@
 
 @media (min-width: 1024px) {
   .grade {
+    --vao: 9px;
+    --entre: 12px;
+    --rotulo: 27px;
     max-height: 620px;
-    gap: 9px;
-  }
-
-  .opcao {
-    gap: 12px;
   }
 
   .icone {
-    width: 66px;
-    height: 66px;
-  }
-
-  .rotulo {
-    font-size: 27px;
+    --icone: 66px;
   }
 }
