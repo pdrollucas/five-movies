@@ -33,8 +33,7 @@
 }
 
 .titulo {
-  font-family: var(--titulo);
-  font-weight: 800;
+  composes: fonteTitulo from "../../../styles/utilidades.module.css";
   font-size: 29px;
   line-height: 1;
 }
@@ -69,8 +68,7 @@
 }
 
 .ano {
-  font-family: var(--titulo);
-  font-weight: 800;
+  composes: fonteTitulo from "../../../styles/utilidades.module.css";
   font-size: 27px;
   line-height: 1;
 }
@@ -85,10 +83,9 @@
 }
 
 .usarTexto {
+  composes: fonteTitulo from "../../../styles/utilidades.module.css";
   padding: 0 14px;
   text-align: center;
-  font-family: var(--titulo);
-  font-weight: 800;
   font-size: 32px;
   line-height: 1;
 }

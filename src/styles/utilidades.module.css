@@ -15,6 +15,12 @@
   white-space: nowrap;
 }
 
+/* Fonte dos títulos e rótulos de ingresso (Big Shoulders 800). Use com composes; tamanho e entrelinha ficam em cada componente. */
+.fonteTitulo {
+  font-family: var(--titulo);
+  font-weight: 800;
+}
+
 /* Ingresso tocável: sobe no hover (--erguer) e mostra o foco por dentro. Use com composes. */
 .tocavel {
   transition: transform 0.16s ease;

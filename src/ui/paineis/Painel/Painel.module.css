@@ -25,9 +25,8 @@
 }
 
 .titulo {
+  composes: fonteTitulo from "../../../styles/utilidades.module.css";
   margin: 0;
-  font-family: var(--titulo);
-  font-weight: 800;
   font-size: 38px;
   line-height: 1;
   letter-spacing: 0.01em;

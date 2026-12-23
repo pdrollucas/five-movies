@@ -1,8 +1,7 @@
 /* Nome do gênero escolhido no balcão; só o computador o mostra. */
 .escolhido {
+  composes: fonteTitulo from "../../styles/utilidades.module.css";
   margin: 2px 0 0;
-  font-family: var(--titulo);
-  font-weight: 800;
   font-size: clamp(48px, 4.8vw, 80px);
   line-height: 1;
   letter-spacing: 0.02em;

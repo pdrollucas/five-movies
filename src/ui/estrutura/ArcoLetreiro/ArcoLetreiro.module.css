@@ -30,8 +30,7 @@
 .brilho { fill: var(--vermelho); opacity: 0.55; }
 .placa { fill: var(--tinta); }
 .placaTexto {
-  font-family: var(--titulo);
-  font-weight: 800;
+  composes: fonteTitulo from "../../../styles/utilidades.module.css";
   letter-spacing: 0.03em;
   fill: var(--amarelo);
 }
@@ -45,8 +44,7 @@
 }
 
 .texto {
-  font-family: var(--titulo);
-  font-weight: 800;
+  composes: fonteTitulo from "../../../styles/utilidades.module.css";
   letter-spacing: 0.02em;
   fill: var(--creme);
 }

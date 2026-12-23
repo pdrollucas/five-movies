@@ -7,6 +7,7 @@
 }
 
 .balcao {
+  composes: fonteTitulo from "../../../styles/utilidades.module.css";
   position: relative;
   z-index: 1;
   margin: 0;
@@ -14,8 +15,6 @@
   background: var(--vermelho);
   border-bottom: 9px solid var(--vermelho-balcao);
   text-align: center;
-  font-family: var(--titulo);
-  font-weight: 800;
   font-size: clamp(30px, 11.3vw, 44px);
   line-height: 1.06;
   letter-spacing: 0.01em;

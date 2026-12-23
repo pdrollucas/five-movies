@@ -49,8 +49,7 @@
 }
 
 .rotulo {
-  font-family: var(--titulo);
-  font-weight: 800;
+  composes: fonteTitulo from "../../styles/utilidades.module.css";
   font-size: 19px;
 }
 
@@ -113,8 +112,7 @@
 }
 
 .tituloBotao {
-  font-family: var(--titulo);
-  font-weight: 800;
+  composes: fonteTitulo from "../../styles/utilidades.module.css";
   font-size: 31px;
   line-height: 1;
 }

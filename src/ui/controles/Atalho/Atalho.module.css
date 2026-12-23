@@ -17,8 +17,7 @@
 }
 
 .titulo {
-  font-family: var(--titulo);
-  font-weight: 800;
+  composes: fonteTitulo from "../../../styles/utilidades.module.css";
   font-size: 25px;
   line-height: 0.98;
 }

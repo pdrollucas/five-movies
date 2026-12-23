@@ -51,12 +51,11 @@
 }
 
 .mudar {
+  composes: fonteTitulo from "../../../styles/utilidades.module.css";
   margin-top: 5px;
   display: flex;
   align-items: center;
   gap: 7px;
-  font-family: var(--titulo);
-  font-weight: 800;
   font-size: 22px;
   line-height: 1;
 }

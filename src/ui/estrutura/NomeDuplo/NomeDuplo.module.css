@@ -1,9 +1,8 @@
 .nome {
+  composes: fonteTitulo from "../../../styles/utilidades.module.css";
   display: flex; /* flex de bloco: não assenta na linha de base do pai, então nomes lado a lado alinham */
   align-items: center;
   gap: 0.15em;
-  font-family: var(--titulo);
-  font-weight: 800;
   letter-spacing: 0.01em;
   line-height: 1;
 }
