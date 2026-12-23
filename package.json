@@ -11,6 +11,8 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
+    "knip": "knip",
+    "duplicacao": "jscpd src",
     "tmdb:validar": "node --env-file=.env.local scripts/validar-tmdb.ts"
   },
   "dependencies": {
@@ -25,6 +27,8 @@
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.3",
+    "jscpd": "^5.4.4",
+    "knip": "^6.57.0",
     "typescript": "~5.9"
   }
 }
