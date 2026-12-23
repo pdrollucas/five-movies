@@ -23,9 +23,9 @@ export function PainelDuracao({ aberto, valor, onEscolher, onFechar }: Props) {
         {DURACOES.map(({ id, rotulo }) => (
           <Ingresso
             key={id}
-            cor={id === valor ? "rosa" : "petroleo"}
+            cor="rosa"
             entalhes="quatro"
-            pressionado={id === valor}
+            escolhido={id === valor}
             onClick={() => onEscolher(id)}
           >
             <span className={styles.rotulo}>{rotulo.toUpperCase()}</span>

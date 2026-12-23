@@ -14,17 +14,14 @@ type Props = {
 export function GradeGeneros({ opcoes, escolhido, onEscolher }: Props) {
   return (
     <div role="group" aria-label="Gênero" className={styles.grade}>
-      {opcoes.map(({ icone, rotulo }) => {
-        const ativo = icone === escolhido;
-        return (
-          <Ingresso key={icone} cor={ativo ? "rosa" : "petroleo"} entalhes="quatro" pressionado={ativo} onClick={() => onEscolher(icone)}>
-            <span className={styles.opcao}>
-              <span className={styles.icone}><IconeGenero genero={icone} /></span>
-              <span className={styles.rotulo}>{rotulo}</span>
-            </span>
-          </Ingresso>
-        );
-      })}
+      {opcoes.map(({ icone, rotulo }) => (
+        <Ingresso key={icone} cor="rosa" entalhes="quatro" escolhido={icone === escolhido} onClick={() => onEscolher(icone)}>
+          <span className={styles.opcao}>
+            <span className={styles.icone}><IconeGenero genero={icone} /></span>
+            <span className={styles.rotulo}>{rotulo}</span>
+          </span>
+        </Ingresso>
+      ))}
     </div>
   );
 }

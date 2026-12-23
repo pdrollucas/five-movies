@@ -7,6 +7,7 @@ import styles from "./Ingresso.module.css";
 export const CORES = ["amarelo", "rosa", "menta", "petroleo"] as const;
 
 type Visual = {
+  /** Com escolhido, é a cor de quando está escolhido. */
   cor: (typeof CORES)[number];
   /** "quatro": os quatro cantos recortados. "baixo": só os de baixo. "laterais": meio dos lados. */
   entalhes: "quatro" | "baixo" | "laterais";
@@ -14,7 +15,13 @@ type Visual = {
   canhoto?: boolean | "computador";
   children: ReactNode;
 };
-type Props = Visual & ({ href: string; onClick?: never; pressionado?: never } | { href?: never; onClick: () => void; pressionado?: boolean });
+type Escolha = {
+  href?: never;
+  onClick: () => void;
+  /** Ingresso de escolha: petróleo até ser escolhido; aí toma a cor e fica marcado (aria-pressed). */
+  escolhido?: boolean;
+};
+type Props = Visual & ({ href: string; onClick?: never; escolhido?: never } | Escolha);
 
 function Canhoto({ soComputador }: { soComputador: boolean }) {
   return (
@@ -24,8 +31,8 @@ function Canhoto({ soComputador }: { soComputador: boolean }) {
   );
 }
 
-export function Ingresso({ cor, entalhes, canhoto, children, href, onClick, pressionado }: Props) {
-  const classe = `${styles.ingresso} ${styles[cor]} ${styles[entalhes]}`;
+export function Ingresso({ cor, entalhes, canhoto, children, href, onClick, escolhido }: Props) {
+  const classe = `${styles.ingresso} ${styles[escolhido === false ? "petroleo" : cor]} ${styles[entalhes]}`;
   const conteudo = (
     <>
       <span className={styles.corpo}>{children}</span>
@@ -36,7 +43,7 @@ export function Ingresso({ cor, entalhes, canhoto, children, href, onClick, pres
     return <Link href={href} className={classe}>{conteudo}</Link>;
   }
   return (
-    <button type="button" onClick={onClick} aria-pressed={pressionado} className={classe}>
+    <button type="button" onClick={onClick} aria-pressed={escolhido} className={classe}>
       {conteudo}
     </button>
   );

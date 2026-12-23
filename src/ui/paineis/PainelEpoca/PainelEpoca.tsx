@@ -29,9 +29,9 @@ function Conteudo({ valor, onUsar }: Pick<Props, "valor" | "onUsar">) {
         {MODOS.map(({ modo, legenda }) => (
           <Ingresso
             key={modo}
-            cor={epoca.modo === modo ? "amarelo" : "petroleo"}
+            cor="amarelo"
             entalhes="quatro"
-            pressionado={epoca.modo === modo}
+            escolhido={epoca.modo === modo}
             onClick={() => escolherModo(modo)}
           >
             <span className={styles.modo}>
@@ -47,7 +47,7 @@ function Conteudo({ valor, onUsar }: Pick<Props, "valor" | "onUsar">) {
         {DECADAS.map((ano) => {
           const ativo = epoca.modo === "decadas" && ano >= epoca.de && ano <= epoca.ate;
           return (
-            <Ingresso key={ano} cor={ativo ? "rosa" : "petroleo"} entalhes="quatro" pressionado={ativo} onClick={() => tocarDecada(ano)}>
+            <Ingresso key={ano} cor="rosa" entalhes="quatro" escolhido={ativo} onClick={() => tocarDecada(ano)}>
               <span className={styles.ano}>{ano}</span>
             </Ingresso>
           );

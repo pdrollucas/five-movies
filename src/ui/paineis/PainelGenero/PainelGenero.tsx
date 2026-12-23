@@ -20,15 +20,11 @@ export function PainelGenero({ aberto, generos, valor, onEscolher, onFechar }: P
   return (
     <Painel aberto={aberto} titulo="QUE GÊNERO?" larga onFechar={onFechar}>
       <div className={styles.grade}>
-        {opcoes.map(({ id, rotulo }) => {
-          const ativo = id === valor;
-          const cor = !ativo ? "petroleo" : id === "qualquer" ? "amarelo" : "rosa";
-          return (
-            <Ingresso key={id} cor={cor} entalhes="quatro" pressionado={ativo} onClick={() => onEscolher(id)}>
-              <span className={styles.rotulo}>{rotulo.toUpperCase()}</span>
-            </Ingresso>
-          );
-        })}
+        {opcoes.map(({ id, rotulo }) => (
+          <Ingresso key={id} cor={id === "qualquer" ? "amarelo" : "rosa"} entalhes="quatro" escolhido={id === valor} onClick={() => onEscolher(id)}>
+            <span className={styles.rotulo}>{rotulo.toUpperCase()}</span>
+          </Ingresso>
+        ))}
       </div>
     </Painel>
   );

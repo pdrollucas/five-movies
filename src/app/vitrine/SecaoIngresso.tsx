@@ -8,10 +8,10 @@ export function SecaoIngresso() {
   return (
     <section className={styles.secao}>
       <h2>Ingresso</h2>
-      <p>Quatro cantos (botão com aria-pressed):</p>
+      <p>Quatro cantos (botão):</p>
       <div className={styles.grade}>
-        {CORES.map((cor, i) => (
-          <Ingresso key={cor} cor={cor} entalhes="quatro" onClick={() => {}} pressionado={i === 1}>
+        {CORES.map((cor) => (
+          <Ingresso key={cor} cor={cor} entalhes="quatro" onClick={() => {}}>
             <span className={styles.rotulo}>{cor.toUpperCase()}</span>
           </Ingresso>
         ))}
