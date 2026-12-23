@@ -24,6 +24,7 @@ export type Pedido = {
   anoAte?: number | null;
   duracaoMax?: number | null;
   emCartaz?: boolean;
+  recentes?: boolean; // RN24, RN25: época do humor; vale mais que anoDe e anoAte
   humor?: Humor | null;
   direcao?: DirecaoHumor | null;
   excluir?: number[];
@@ -41,10 +42,20 @@ export type Candidato = Filme & {
   colecoes: string[]; // slugs
   lancamento: string; // ISO; data do Brasil, ou a original se faltar (RN21)
   emCartaz: boolean;
+  notaMedia: number;
+  palavrasChave: number[];
+};
+
+// Linhas de humor_peso e humor_limite de um par humor + direção. Peso negativo = gênero que destoa.
+export type RegraHumor = {
+  generos: Record<number, number>;
+  palavrasChave: Record<number, number>;
+  duracaoMax: number | null;
 };
 
 export type Contexto = {
   hoje: Date;
   colecaoTipo?: "movimento" | "premio"; // tipo de pedido.colecao; só vale quando ela existe
+  regraHumor?: RegraHumor; // a de pedido.humor + pedido.direcao; só vale quando eles existem
   aleatorio: () => number; // [0, 1), injetado para testar
 };

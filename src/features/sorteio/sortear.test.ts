@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { sortear } from "./sortear.ts";
-import { candidato } from "./fabrica.ts";
+import { candidato, regra } from "./fabrica.ts";
 import type { Contexto } from "./tipos.ts";
 
 const ctx = (extra: Partial<Contexto> = {}): Contexto => ({
@@ -50,6 +50,30 @@ test("RN11: com filtro de época a década se repete à vontade", () => {
   const c = Array.from({ length: 8 }, (_, i) => candidato(i + 1, { ano: 2000 + i }));
   const { filmes } = sortear(c, { anoDe: 2000, anoAte: 2009 }, ctx());
   assert.equal(filmes.length, 5);
+});
+
+test("o peso decide a ordem: o filme indicado pelo humor sai primeiro", () => {
+  const c = [...grande.slice(0, 5), candidato(99, { ano: 2030, generos: [18] })];
+  assert.equal(ids(sortear(c, {}, ctx({ regraHumor: regra({ generos: { 18: 10 } }) })))[0], 99);
+  assert.notEqual(ids(sortear(c, {}, ctx()))[0], 99);
+});
+
+test("RN17: o humor sem duração máxima nunca elimina filmes", () => {
+  const r = sortear(grande.slice(0, 5), {}, ctx({ regraHumor: regra({ generos: { 35: -3 } }) }));
+  assert.equal(r.filmes.length, 5);
+});
+
+test("RN17: a duração máxima do humor elimina e pode ser afrouxada", () => {
+  const c = grande.map((f, i) => ({ ...f, duracaoMin: i < 3 ? 90 : 115 }));
+  const r = sortear(c, {}, ctx({ regraHumor: regra({ duracaoMax: 100 }) }));
+  assert.equal(r.filmes.length, 5);
+  assert.deepEqual(r.ajustes, ["Não achei 5 filmes com até 100 min, então ampliei para 120 min."]);
+});
+
+test("RN25: recentes filtra os últimos 5 anos e libera a mesma década", () => {
+  const c = [...grande, ...Array.from({ length: 5 }, (_, i) => candidato(50 + i, { ano: 2022 + i }))];
+  const r = sortear(c, { recentes: true }, ctx());
+  assert.deepEqual(ids(r).sort(), [50, 51, 52, 53, 54]);
 });
 
 test("menos de 5 possíveis devolve o que houver", () => {

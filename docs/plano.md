@@ -21,7 +21,7 @@ Um passo por entrega verificável, em 1 a 3 commits. Marque `[x]` ao concluir. R
 
 - [x] 10. Sorteio básico: filtros, RN01 a RN05 e RN11, com testes
 - [x] 11. Afrouxamento e lista esgotada: RN07 a RN10 e RN12
-- [ ] 12. Humor e pontuação: RN17, RN24 a RN26 e pesos
+- [x] 12. Humor e pontuação: RN17, RN24 a RN26 e pesos
 
 ## Telas
 

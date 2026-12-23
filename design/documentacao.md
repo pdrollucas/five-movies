@@ -299,6 +299,7 @@ Corpo do sorteio, com todos os campos opcionais:
   "anoAte": null,
   "duracaoMax": 120,
   "emCartaz": false,
+  "recentes": false,
   "humor": "triste",
   "direcao": "mudar",
   "excluir": [603, 550]
