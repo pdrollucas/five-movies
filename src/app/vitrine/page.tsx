@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { ArcoLetreiro } from "../../ui/estrutura/ArcoLetreiro/ArcoLetreiro";
 import { NomeDuplo } from "../../ui/estrutura/NomeDuplo/NomeDuplo";
 import { SecaoAviso } from "./SecaoAviso";
@@ -54,9 +53,6 @@ export default function Vitrine() {
       <SecaoDesenhos />
       <SecaoResultado />
       <SecaoAviso />
-      <p className={styles.secao}>
-        <Link href="/vitrine/cabine" className={styles.atalho}>Cabine (tela cheia)</Link>
-      </p>
     </main>
   );
 }

@@ -53,3 +53,27 @@
   stroke: var(--creme);
   stroke-width: 2.8;
 }
+
+@media (min-width: 1024px) {
+  .campo {
+    height: 72px;
+    padding: 0 20px;
+  }
+
+  .textos {
+    gap: 2px;
+  }
+
+  .rotulo {
+    font-size: 16px;
+  }
+
+  .valor {
+    font-size: 22px;
+  }
+
+  .seta {
+    width: 18px;
+    height: 18px;
+  }
+}

@@ -1,4 +1,5 @@
 import type { ComponentProps } from "react";
+import { enderecoDoResultado } from "./enderecos";
 import { Atalho } from "../ui/controles/Atalho/Atalho";
 import { Porta } from "../ui/controles/Porta/Porta";
 import { Fachada } from "../ui/estrutura/Fachada/Fachada";
@@ -19,10 +20,10 @@ const PORTAS: ComponentProps<typeof Porta>[] = [
   },
 ];
 
-// Os atalhos sorteiam na hora (RN23); a URL usa os campos do corpo de POST /api/sorteio.
+// Os atalhos sorteiam na hora (RN23).
 const ATALHOS: ComponentProps<typeof Atalho>[] = [
-  { href: "/resultado?novidades=1", titulo: "Novidades", descricao: "Últimos 12 meses" },
-  { href: "/resultado?colecao=oscar", titulo: "Vencedores do Oscar", descricao: "Melhor Filme" },
+  { href: enderecoDoResultado({ novidades: true }), titulo: "Novidades", descricao: "Últimos 12 meses" },
+  { href: enderecoDoResultado({ colecao: "oscar" }), titulo: "Vencedores do Oscar", descricao: "Melhor Filme" },
 ];
 
 export default function Inicio() {

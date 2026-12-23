@@ -4,15 +4,10 @@ import { Ingresso } from "../../controles/Ingresso/Ingresso";
 import { Painel } from "../Painel/Painel";
 import styles from "./PainelDuracao.module.css";
 
-export const DURACOES = [
-  { id: "qualquer", rotulo: "Qualquer" },
-  { id: "ate90", rotulo: "Até 90 min" },
-  { id: "ate120", rotulo: "Até 2 horas" },
-  { id: "ate150", rotulo: "Até 2h30" },
-] as const;
-export type Duracao = (typeof DURACOES)[number]["id"];
+import { DURACOES, textoDuracao, type Duracao } from "./duracoes";
 
-export const textoDuracao = (id: Duracao) => DURACOES.find((d) => d.id === id)?.rotulo ?? "";
+export { textoDuracao };
+export type { Duracao };
 
 type Props = {
   aberto: boolean;

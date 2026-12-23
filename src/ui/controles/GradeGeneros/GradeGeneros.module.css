@@ -1,0 +1,50 @@
+.grade {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.opcao {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 2px;
+}
+
+.icone {
+  width: clamp(36px, 12.3vw, 48px);
+  height: clamp(36px, 12.3vw, 48px);
+}
+
+.rotulo {
+  font-family: var(--titulo);
+  font-weight: 800;
+  font-size: clamp(15px, 4.9vw, 19px); /* 19 px em 390 px */
+  line-height: 1;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+@media (min-width: 1024px) {
+  .grade {
+    max-height: 620px;
+    gap: 9px;
+  }
+
+  .opcao {
+    gap: 12px;
+  }
+
+  .icone {
+    width: 66px;
+    height: 66px;
+  }
+
+  .rotulo {
+    font-size: 27px;
+  }
+}

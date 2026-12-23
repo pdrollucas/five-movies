@@ -62,3 +62,32 @@
     transform: none;
   }
 }
+
+/* Computador: medidas iguais em todas as telas do design. */
+@media (min-width: 1024px) {
+  .botao {
+    height: 84px;
+  }
+
+  .texto {
+    padding: 0 12px 0 26px;
+    font-size: 44px;
+  }
+
+  .canhoto {
+    width: 92px;
+    margin: 11px 0;
+  }
+
+  .canhoto svg {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* Telas baixas: o botão encolhe com o arco. */
+@media (min-width: 1024px) and (max-height: 800px) {
+  .botao {
+    height: 74px;
+  }
+}

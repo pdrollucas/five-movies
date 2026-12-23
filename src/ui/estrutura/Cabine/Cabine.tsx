@@ -15,10 +15,12 @@ type Props = {
   icone?: ReactNode;
   /** As escolhas: abaixo da cabine no celular, à direita no computador. */
   children: ReactNode;
+  /** Ação final (o sorteio): faixa escura no rodapé do celular, abaixo das escolhas no computador. */
+  rodape?: ReactNode;
 };
 
 // Celular e computador são o mesmo componente; o CSS troca o arranjo em 1024 px.
-export function Cabine({ titulo, voltarHref, balcao, icone, children }: Props) {
+export function Cabine({ titulo, voltarHref, balcao, icone, children, rodape }: Props) {
   return (
     <div className={styles.tela}>
       <aside className={styles.cabine}>
@@ -40,7 +42,10 @@ export function Cabine({ titulo, voltarHref, balcao, icone, children }: Props) {
         <Base />
       </aside>
       <Coluna />
-      <main className={styles.lado}>{children}</main>
+      <main className={styles.lado}>
+        <div className={styles.escolhas}>{children}</div>
+        {rodape && <div className={styles.rodape}>{rodape}</div>}
+      </main>
     </div>
   );
 }

@@ -6,8 +6,11 @@ export type Epoca =
 
 export const DECADAS = Array.from({ length: 12 }, (_, i) => 1910 + i * 10);
 
+/** Uma década vai do ano 0 ao 9: 1960 termina em 1969. */
+export const ultimoAno = (decada: number) => decada + 9;
+
 export function textoEpoca(e: Epoca) {
-  if (e.modo === "decadas") return `${e.de} a ${e.ate + 9}`;
+  if (e.modo === "decadas") return `${e.de} a ${ultimoAno(e.ate)}`;
   return { qualquer: "Qualquer", recentes: "Recentes", cartaz: "Em cartaz" }[e.modo];
 }
 

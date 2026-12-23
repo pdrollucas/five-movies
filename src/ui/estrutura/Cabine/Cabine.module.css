@@ -71,12 +71,26 @@
 .lado {
   flex: 1;
   min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Celular: as escolhas ficam na coluna do celular; a faixa do rodapé vai de borda a borda. */
+.escolhas {
+  flex: 1;
   width: 100%;
   max-width: var(--largura-celular);
   margin-inline: auto;
   display: flex;
   flex-direction: column;
   padding: 14px 16px;
+}
+
+@media (max-width: 1023px) {
+  .rodape {
+    padding: 12px max(16px, (100% - var(--largura-celular)) / 2 + 16px) 20px;
+    background: var(--petroleo-escuro);
+  }
 }
 
 @media (min-width: 1024px) {
@@ -126,11 +140,15 @@
   }
 
   .lado {
-    max-width: none;
-    margin-inline: 0;
     padding: clamp(24px, 5vh, 56px) clamp(32px, 4.4vw, 88px);
     justify-content: center;
     gap: 18px;
+  }
+
+  /* Computador: escolhas e sorteio são irmãos na coluna da direita, com o mesmo vão. */
+  .escolhas,
+  .rodape {
+    display: contents;
   }
 }
 

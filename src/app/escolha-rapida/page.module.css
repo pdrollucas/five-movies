@@ -1,0 +1,26 @@
+/* Nome do gênero escolhido no balcão; só o computador o mostra. */
+.escolhido {
+  margin: 2px 0 0;
+  font-family: var(--titulo);
+  font-weight: 800;
+  font-size: clamp(48px, 4.8vw, 80px);
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: var(--creme);
+  white-space: nowrap;
+  text-transform: uppercase;
+}
+
+.campos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+
+@media (min-width: 1024px) {
+  .campos {
+    gap: 14px;
+    margin-top: 0;
+  }
+}
