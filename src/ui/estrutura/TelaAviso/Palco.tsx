@@ -3,9 +3,9 @@ import { BotaoVoltar } from "../../controles/BotaoVoltar/BotaoVoltar";
 import { Lanterninha } from "../../desenhos/Lanterninha/Lanterninha";
 import { ArcoLetreiro } from "../ArcoLetreiro/ArcoLetreiro";
 import { Raios } from "../../desenhos/Raios/Raios";
-import FilmeRasgado from "./filme-rasgado.svg";
-import FilmeRasgadoComputador from "./filme-rasgado-computador.svg";
-import PlacaEsgotado from "./placa-esgotado.svg";
+import FilmeRasgado from "./svg/filme-rasgado.svg";
+import FilmeRasgadoComputador from "./svg/filme-rasgado-computador.svg";
+import PlacaEsgotado from "./svg/placa-esgotado.svg";
 import styles from "./Palco.module.css";
 
 // A tira de filme atravessa o arco largo do computador, por isso tem um desenho próprio.
@@ -15,7 +15,7 @@ const ADERECOS: Record<"esgotado" | "filme", { celular: Svg; computador?: Svg }>
   filme: { celular: FilmeRasgado, computador: FilmeRasgadoComputador },
 };
 
-export type Adereco = keyof typeof ADERECOS;
+type Adereco = keyof typeof ADERECOS;
 
 type Props = {
   rosto: "esgotada" | "erro" | "naoEncontrado";

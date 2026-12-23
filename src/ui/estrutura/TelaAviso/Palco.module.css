@@ -42,13 +42,14 @@
   width: 100cqw;
 }
 
-/* % do grupo (100cqw no celular, 62cqw no computador): o rosto escala com ele. */
+/* % do grupo (100cqw no celular, 56cqw no computador): o rosto escala com ele. */
 .rosto {
   width: 44.9%;
   margin-inline: auto;
 }
 
-.menor {
+/* Classe dupla para vencer o .rosto do computador. */
+.rosto.menor {
   width: 37.5%;
 }
 
@@ -112,10 +113,6 @@
 
   .rosto {
     width: 50%;
-  }
-
-  .menor {
-    width: 37.5%;
   }
 }
 

@@ -12,10 +12,10 @@ type Props = ComponentProps<typeof Palco> & {
 };
 
 // Telas cheias de aviso (9, 10 e 11). Celular e computador são o mesmo componente; o CSS troca o arco.
-export function TelaAviso({ rosto, adereco, titulo, placa, texto, voltarHref, children, acoes }: Props) {
+export function TelaAviso({ titulo, texto, children, acoes, ...palco }: Props) {
   return (
     <div className={styles.tela}>
-      <Palco rosto={rosto} adereco={adereco} placa={placa} voltarHref={voltarHref} />
+      <Palco {...palco} />
       <main className={styles.principal}>
         <h1 className={styles.balcao}>{titulo}</h1>
         <div className={styles.corpo}>
