@@ -6,14 +6,19 @@
   width: 100%;
 }
 
-.alto {
+/* Arcos que seguem a altura do palco: se a largura limitar, o desenho assenta na base. */
+.alto,
+.inicioComputador {
   height: 100%;
-  aspect-ratio: 560 / 480;
   max-width: 92%;
   display: flex;
   align-items: flex-end;
 }
 
+.alto { aspect-ratio: 560 / 480; }
+.inicioComputador { aspect-ratio: 900 / 400; }
+
+.inicioCelular,
 .avisoCelular,
 .avisoComputador {
   width: 100%;

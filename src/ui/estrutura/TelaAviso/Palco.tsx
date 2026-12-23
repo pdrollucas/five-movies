@@ -2,7 +2,7 @@ import type { FC, SVGProps } from "react";
 import { BotaoVoltar } from "../../controles/BotaoVoltar/BotaoVoltar";
 import { Lanterninha } from "../../desenhos/Lanterninha/Lanterninha";
 import { ArcoLetreiro } from "../ArcoLetreiro/ArcoLetreiro";
-import { Raios } from "../Cabine/Raios";
+import { Raios } from "../../desenhos/Raios/Raios";
 import FilmeRasgado from "./filme-rasgado.svg";
 import FilmeRasgadoComputador from "./filme-rasgado-computador.svg";
 import PlacaEsgotado from "./placa-esgotado.svg";

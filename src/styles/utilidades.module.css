@@ -4,3 +4,13 @@
     display: none !important; /* vence o display do elemento, que vive em outro módulo */
   }
 }
+
+/* Texto só para leitores de tela (ex.: o título que o arco mostra como desenho). */
+.soLeitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

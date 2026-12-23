@@ -1,5 +1,5 @@
 .nome {
-  display: inline-flex;
+  display: flex; /* flex de bloco: não assenta na linha de base do pai, então nomes lado a lado alinham */
   align-items: center;
   gap: 0.15em;
   font-family: var(--titulo);
@@ -10,7 +10,7 @@
 
 .secundario {
   width: min-content; /* "DO CINEMA" quebra em duas linhas; palavra sozinha fica em uma */
-  font-size: 0.38em;
+  font-size: calc(var(--nome-duplo-secundario, 0.38) * 1em); /* proporção em relação à palavra principal */
   line-height: 0.98;
 }
 

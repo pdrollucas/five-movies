@@ -1,7 +1,7 @@
 // Medidas do arco tiradas de design/html/5-escolha-rapida.html (celular) e computador/ (computador).
 // O SVG não muda de forma por CSS, então cada arranjo tem a sua e a Cabine mostra uma por vez.
-// "aviso*": arcos das telas cheias de aviso (9, 10, 11), sem letreiro.
-export type Forma = "largo" | "alto" | "avisoCelular" | "avisoComputador";
+// "aviso*": arcos das telas cheias de aviso (9, 10, 11), sem letreiro. "inicio*": a fachada do Início (1-inicio.html).
+// Para criar uma forma, basta somá-la a Letreiros ou a Avisos e a MEDIDAS: os tipos e GEOMETRIAS saem daqui.
 
 type Base = {
   vista: [number, number];
@@ -31,7 +31,13 @@ type MedidasAviso = Base & {
   placa: { rect: [number, number, number, number]; texto: [number, number, number] };
 };
 
-export const MEDIDAS: { largo: MedidasLetreiro; alto: MedidasLetreiro; avisoCelular: MedidasAviso; avisoComputador: MedidasAviso } = {
+type Letreiros = Record<"largo" | "alto" | "inicioCelular" | "inicioComputador", MedidasLetreiro>;
+type Avisos = Record<"avisoCelular" | "avisoComputador", MedidasAviso>;
+export type FormaLetreiro = keyof Letreiros;
+export type FormaAviso = keyof Avisos;
+export type Forma = FormaLetreiro | FormaAviso;
+
+export const MEDIDAS: Letreiros & Avisos = {
   largo: {
     vista: [390, 138], base: 150, centroX: 195, mola: 122,
     interno: [108, 80], externo: [132, 104], lampada: [120, 92],
@@ -44,6 +50,18 @@ export const MEDIDAS: { largo: MedidasLetreiro; alto: MedidasLetreiro; avisoCelu
     lampadas: 21, lateraisPorLado: 5, passoLateral: 37.7, raioLampada: 7, filete: 4,
     holofote: "M280 480L60 40H500Z",
     linhas: [{ y: 122, tamanho: 46 }, { y: 216, tamanho: 96 }],
+  },
+  inicioCelular: {
+    vista: [390, 200], base: 200, centroX: 195, mola: 160,
+    interno: [146, 120], externo: [174, 148], lampada: [160, 134],
+    lampadas: 18, lateraisPorLado: 0, passoLateral: 0, raioLampada: 5, filete: 3,
+    linhas: [{ y: 112, tamanho: 61 }, { y: 167, tamanho: 61 }],
+  },
+  inicioComputador: {
+    vista: [900, 400], base: 400, centroX: 450, mola: 376,
+    interno: [346, 318], externo: [400, 372], lampada: [373, 345],
+    lampadas: 27, lateraisPorLado: 0, passoLateral: 0, raioLampada: 9, filete: 4,
+    linhas: [{ y: 222, tamanho: 138 }, { y: 358, tamanho: 138 }],
   },
   avisoCelular: {
     vista: [390, 330], base: 330, centroX: 195, mola: 202,
@@ -99,10 +117,7 @@ function monta(forma: Forma) {
   };
 }
 
-const GEOMETRIAS = {
-  largo: monta("largo"),
-  alto: monta("alto"),
-  avisoCelular: monta("avisoCelular"),
-  avisoComputador: monta("avisoComputador"),
-};
+const GEOMETRIAS = Object.fromEntries(
+  (Object.keys(MEDIDAS) as Forma[]).map((forma) => [forma, monta(forma)]),
+) as Record<Forma, ReturnType<typeof monta>>;
 export const geometria = (forma: Forma) => GEOMETRIAS[forma];

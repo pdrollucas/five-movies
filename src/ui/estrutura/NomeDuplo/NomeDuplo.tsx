@@ -9,7 +9,8 @@ type Props = {
   secundarioAntes?: boolean;
 };
 
-// O tamanho vem do font-size do pai: a palavra principal é 1em e a secundária é proporcional.
+// O tamanho vem do font-size do pai: a palavra principal é 1em e a secundária é proporcional
+// (0,38 por padrão; o pai pode trocar com a variável CSS --nome-duplo-secundario).
 // A ordem no DOM é a ordem de leitura, por isso não uso row-reverse.
 export function NomeDuplo({ principal, secundario, tom, secundarioAntes }: Props) {
   const grande = <span className={styles.principal}>{principal}</span>;

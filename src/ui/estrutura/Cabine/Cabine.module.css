@@ -43,16 +43,6 @@
   outline-offset: 4px;
 }
 
-/* O texto do arco é desenho; este título é o que leitores de tela leem. */
-.titulo {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
 .vao {
   position: relative;
   display: flex;

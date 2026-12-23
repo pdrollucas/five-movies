@@ -1,9 +1,10 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ArcoLetreiro } from "../ArcoLetreiro/ArcoLetreiro";
+import utilidades from "../../../styles/utilidades.module.css";
 import styles from "./Cabine.module.css";
 import { Base, Coluna } from "./CabineBase";
-import { Raios } from "./Raios";
+import { Raios } from "../../desenhos/Raios/Raios";
 
 type Props = {
   titulo: [string, string];
@@ -27,7 +28,8 @@ export function Cabine({ titulo, voltarHref, balcao, icone, children }: Props) {
             <path d="M13.5 4L6.5 11l7 7" style={{ fill: "none", stroke: "currentColor", strokeWidth: 3 }} />
           </svg>
         </Link>
-        <h1 className={styles.titulo}>{titulo.join(" ")}</h1>
+        {/* O texto do arco é desenho; este título é o que leitores de tela leem. */}
+        <h1 className={utilidades.soLeitor}>{titulo.join(" ")}</h1>
         <div className={styles.vao}>
           <div className={styles.arcoLargo}><ArcoLetreiro forma="largo" linhas={titulo} /></div>
           <div className={styles.arcoAlto}>

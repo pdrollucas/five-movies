@@ -1,23 +1,23 @@
 import { useId, type ReactNode } from "react";
-import { MEDIDAS, geometria } from "./geometria";
+import { MEDIDAS, geometria, type FormaAviso, type FormaLetreiro } from "./geometria";
 import styles from "./ArcoLetreiro.module.css";
 
 type Letreiro = {
-  forma: "largo" | "alto";
+  forma: FormaLetreiro;
   linhas: [string, string];
   /** Ícone no vão do arco (a Cabine só o passa ao arco alto). */
   children?: ReactNode;
 };
 
 type Aviso = {
-  forma: "avisoCelular" | "avisoComputador";
+  forma: FormaAviso;
   /** Texto da placa escura no vão do arco (tela 404). */
   placa?: string;
 };
 
 type Props = Letreiro | Aviso;
 
-// Desenho decorativo: o título de verdade fica no h1 da Cabine.
+// Desenho decorativo: o título de verdade é o h1 só para leitores de tela de quem usa o arco.
 export function ArcoLetreiro(props: Props) {
   const { forma } = props;
   const m = MEDIDAS[forma];

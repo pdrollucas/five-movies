@@ -25,7 +25,7 @@ Um passo por entrega verificável, em 1 a 3 commits. Marque `[x]` ao concluir. R
 
 ## Telas
 
-- [ ] 13. `1` Início
+- [x] 13. `1` Início
 - [ ] 14. `5` Escolha rápida: página, grade de gêneros, campos de filtro e botão (sem painéis abertos)
 - [ ] 15. `5b`, `5c`, `5d` Painéis ligados à Escolha rápida
 - [ ] 16. `4`, `4b` Pelo humor

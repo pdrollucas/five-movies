@@ -1,0 +1,94 @@
+.fachada {
+  flex: none;
+  color: var(--branco);
+}
+
+/* Celular: o arco (390 x 200) escala com a largura, até 560 px, e entra 22 px sob o balcão. */
+.palco {
+  position: relative;
+}
+
+.arcoCelular {
+  position: relative;
+  width: min(100%, 560px);
+  margin: 0 auto calc(min(100%, 560px) * -22 / 390);
+}
+
+.arcoComputador {
+  display: none;
+}
+
+.sobre {
+  position: absolute;
+  z-index: 2;
+  right: 14px;
+  top: 4px;
+  padding: 12px 0;
+  color: var(--branco);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.sobre:hover {
+  color: var(--amarelo);
+}
+
+.sobre:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+.balcao {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 12px 12px 13px;
+  background: var(--vermelho);
+  border-bottom: 10px solid var(--vermelho-balcao);
+  text-align: center;
+  font-size: 23px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+@media (min-width: 1024px) {
+  .palco {
+    --altura-palco: 41vh;
+    height: var(--altura-palco);
+    padding-top: 2.6vh;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .arcoCelular {
+    display: none;
+  }
+
+  .arcoComputador {
+    display: contents;
+  }
+
+  .sobre {
+    right: 36px;
+    top: 20px;
+    font-size: 20px;
+  }
+
+  .sobre:focus-visible {
+    outline-width: 4px;
+  }
+
+  .balcao {
+    padding: 13px 20px 15px;
+    border-bottom-width: 12px;
+    font-size: clamp(26px, 2.3vw, 36px);
+  }
+}
+
+/* Telas baixas: o arco encolhe (design: 82% do palco). */
+@media (min-width: 1024px) and (max-height: 800px) {
+  .palco {
+    height: calc(var(--altura-palco) * 0.82);
+  }
+}
