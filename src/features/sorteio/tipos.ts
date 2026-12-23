@@ -34,3 +34,17 @@ export type RespostaSorteio = {
   ajustes: string[];
   esgotado: boolean;
 };
+
+// Filme como o sorteio o enxerga: o catálogo traz também o que os filtros precisam.
+export type Candidato = Filme & {
+  generos: number[];
+  colecoes: string[]; // slugs
+  lancamento: string; // ISO; data do Brasil, ou a original se faltar (RN21)
+  emCartaz: boolean;
+};
+
+export type Contexto = {
+  hoje: Date;
+  colecaoTipo?: "movimento" | "premio"; // tipo de pedido.colecao; só vale quando ela existe
+  aleatorio: () => number; // [0, 1), injetado para testar
+};

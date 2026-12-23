@@ -11,6 +11,7 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\"",
     "knip": "knip",
     "duplicacao": "jscpd src",
     "tmdb:validar": "node --env-file=.env.local scripts/validar-tmdb.ts"
