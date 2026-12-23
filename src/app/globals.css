@@ -6,10 +6,15 @@
   box-sizing: border-box;
 }
 
+/* No html, não no body: o Safari 26 ignora o theme-color e pinta as barras com esta cor
+   quando nenhum elemento fixo ou preso encosta na borda. */
+html {
+  background: var(--petroleo);
+}
+
 body {
   margin: 0;
   min-height: 100dvh;
-  background: var(--petroleo);
   color: var(--creme);
   font-family: var(--texto);
   font-weight: 500;

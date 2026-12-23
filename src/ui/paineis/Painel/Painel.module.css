@@ -14,8 +14,11 @@
   animation: subir 0.22s ease-out;
 }
 
+/* Véu como imagem, não como cor: o Safari 26 tinge as barras com o background-color de quem encosta
+   na borda. Assim quem tinge a barra de baixo é o painel, e não o véu misturado à página. */
 .painel::backdrop {
-  background: color-mix(in srgb, var(--veu) 72%, transparent);
+  --opacidade-veu: 72%;
+  background: linear-gradient(color-mix(in srgb, var(--veu) var(--opacidade-veu), transparent) 0 0);
 }
 
 .cabecalho {
@@ -78,7 +81,7 @@
   }
 
   .painel::backdrop {
-    background: color-mix(in srgb, var(--veu) 78%, transparent);
+    --opacidade-veu: 78%;
   }
 
   .larga {

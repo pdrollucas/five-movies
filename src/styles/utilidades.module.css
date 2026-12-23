@@ -5,6 +5,20 @@
   }
 }
 
+/* Faixa escura do pé da tela. No celular fica presa à borda de baixo: o Safari 26 pinta a barra
+   dele com a cor de um elemento preso à borda, e assim a barra continua a faixa. */
+.faixaRodape {
+  background: var(--petroleo-escuro);
+}
+
+@media (max-width: 1023px) {
+  .faixaRodape {
+    position: sticky;
+    bottom: 0;
+    z-index: 2;
+  }
+}
+
 /* Texto só para leitores de tela (ex.: o título que o arco mostra como desenho). */
 .soLeitor {
   position: absolute;

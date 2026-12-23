@@ -4,3 +4,11 @@
   width: 100%;
   height: 100%;
 }
+
+/* Celular: os raios sempre ficam no topo da tela e somem no petróleo liso ao chegar à barra de
+   status, que o navegador pinta de uma cor só. */
+@media (max-width: 1023px) {
+  .raios {
+    mask-image: linear-gradient(transparent, #000 32px);
+  }
+}
