@@ -11,6 +11,7 @@ export type { Epoca };
 type Props = {
   aberto: boolean;
   valor: Epoca;
+  /** Usar também fecha o painel. */
   onUsar: (epoca: Epoca) => void;
   onFechar: () => void;
 };
@@ -21,7 +22,7 @@ const MODOS = [
   { modo: "cartaz", legenda: "Nos cinemas do Brasil" }, // RN16: substitui a escolha de décadas
 ] as const;
 
-function Conteudo({ valor, onUsar }: Pick<Props, "valor" | "onUsar">) {
+function Conteudo({ valor, onUsar, onFechar }: Omit<Props, "aberto">) {
   const { epoca, tocarDecada, escolherModo } = useDecadas(valor);
   return (
     <>
@@ -54,7 +55,7 @@ function Conteudo({ valor, onUsar }: Pick<Props, "valor" | "onUsar">) {
         })}
       </div>
       <div className={styles.usar}>
-        <Ingresso cor="amarelo" entalhes="laterais" onClick={() => onUsar(epoca)}>
+        <Ingresso cor="amarelo" entalhes="laterais" onClick={() => { onUsar(epoca); onFechar(); }}>
           <span className={styles.usarTexto}>{rotuloUsar(epoca)}</span>
         </Ingresso>
       </div>
@@ -66,7 +67,7 @@ function Conteudo({ valor, onUsar }: Pick<Props, "valor" | "onUsar">) {
 export function PainelEpoca({ aberto, valor, onUsar, onFechar }: Props) {
   return (
     <Painel aberto={aberto} titulo="DE QUE ÉPOCA?" rotuloAcessivel="Escolher a época" onFechar={onFechar}>
-      {aberto && <Conteudo valor={valor} onUsar={onUsar} />}
+      {aberto && <Conteudo valor={valor} onUsar={onUsar} onFechar={onFechar} />}
     </Painel>
   );
 }

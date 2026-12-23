@@ -12,7 +12,8 @@
   composes: fonteTitulo from "../../../styles/utilidades.module.css";
   padding: 0 4px;
   text-align: center;
-  font-size: 19px;
+  /* 19 px em 390 px; encolhe para "DOCUMENTÁRIO" caber em 320 px, como na GradeGeneros. */
+  font-size: clamp(15px, 4.9vw, 19px);
   line-height: 1;
 }
 

@@ -42,6 +42,7 @@ Medido em 20/12/2026 com `npm run tmdb:validar` (`scripts/validar-tmdb.ts`). Pre
 - **Elenco em outros alfabetos** (ex.: *Viver*: 志村喬): o TMDB só tem o nome original. Mostrar como vem.
 - **Sem sinopse em português**: não apareceu nos 6 filmes da amostra. O script já consulta `en-US` quando `overview` vem vazio. Decisão atual: seguir a RN29 ("Ainda não temos a sinopse deste filme."), sem usar inglês. Reavaliar no passo 28 com um lote maior.
 - **Sem pôster**: `poster_path` pode ser `null`. Cobrir com a RN29 (quepe do lanterninha).
+- **Nomes dos gêneros** (passo 15): a interface usa a lista fixa de `src/app/generos.ts`, com os nomes do design ("Musical" e "Ficção" no lugar de "Música" e "Ficção científica") e sem "Cinema TV" (10770), que fica de fora dos 18. Do TMDB e do banco valem só os `id`. No passo 30, manter esses nomes em vez de trocá-los pelos do `genre/movie/list`.
 
 ## Ritmo e custo
 

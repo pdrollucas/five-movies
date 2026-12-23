@@ -9,27 +9,31 @@ import { CampoFiltro } from "../../ui/controles/CampoFiltro/CampoFiltro";
 import { GradeGeneros } from "../../ui/controles/GradeGeneros/GradeGeneros";
 import { IconeGenero, type Genero } from "../../ui/desenhos/IconeGenero/IconeGenero";
 import { Cabine } from "../../ui/estrutura/Cabine/Cabine";
-import { textoDuracao, type Duracao } from "../../ui/paineis/PainelDuracao/PainelDuracao";
-import { textoEpoca, type Epoca } from "../../ui/paineis/PainelEpoca/PainelEpoca";
+import { PainelDuracao, textoDuracao, type Duracao } from "../../ui/paineis/PainelDuracao/PainelDuracao";
+import { PainelEpoca, textoEpoca, type Epoca } from "../../ui/paineis/PainelEpoca/PainelEpoca";
+import { PainelGenero } from "../../ui/paineis/PainelGenero/PainelGenero";
+import { rotuloDoGenero, TODOS } from "../generos";
 import { OPCOES, PRINCIPAIS } from "./generos";
 import { pedidoDaEscolha } from "./pedido";
 import styles from "./page.module.css";
+
+type Aberto = "genero" | "epoca" | "duracao" | null;
 
 export function EscolhaRapida() {
   const router = useRouter();
   // Tudo começa em "Qualquer" (RN03). O gênero é o id do TMDB; null = qualquer.
   const [genero, setGenero] = useState<number | null>(null);
-  const [epoca] = useState<Epoca>({ modo: "qualquer" });
-  const [duracao] = useState<Duracao>("qualquer");
+  const [epoca, setEpoca] = useState<Epoca>({ modo: "qualquer" });
+  const [duracao, setDuracao] = useState<Duracao>("qualquer");
+  const [aberto, setAberto] = useState<Aberto>(null);
+  const fechar = () => setAberto(null);
 
   const principal = PRINCIPAIS.find((g) => g.id === genero);
   // Gênero sem ingresso próprio (vindo de "Mais") marca o "Mais" e mostra o dado no arco.
   const marcado: Genero = genero === null ? "qualquer" : (principal?.icone ?? "mais");
 
-  // "Mais", Época e Duração abrem os painéis no passo 15.
-  const abrirPainel = () => {};
   function escolher(icone: Genero) {
-    if (icone === "mais") return abrirPainel();
+    if (icone === "mais") return setAberto("genero");
     setGenero(PRINCIPAIS.find((g) => g.icone === icone)?.id ?? null);
   }
 
@@ -39,7 +43,7 @@ export function EscolhaRapida() {
     <>
       <h2>O que você quer ver?</h2>
       <p aria-live="polite" className={`${styles.escolhido} ${utilidades.soComputador}`}>
-        {principal?.rotulo ?? "Qualquer"}
+        {rotuloDoGenero(genero)}
       </p>
     </>
   );
@@ -54,9 +58,12 @@ export function EscolhaRapida() {
     >
       <GradeGeneros opcoes={OPCOES} escolhido={marcado} onEscolher={escolher} />
       <div className={styles.campos}>
-        <CampoFiltro rotulo="Época" valor={textoEpoca(epoca)} onClick={abrirPainel} />
-        <CampoFiltro rotulo="Duração" valor={textoDuracao(duracao)} onClick={abrirPainel} />
+        <CampoFiltro rotulo="Época" valor={textoEpoca(epoca)} onClick={() => setAberto("epoca")} />
+        <CampoFiltro rotulo="Duração" valor={textoDuracao(duracao)} onClick={() => setAberto("duracao")} />
       </div>
+      <PainelGenero aberto={aberto === "genero"} generos={TODOS} valor={genero} onEscolher={setGenero} onFechar={fechar} />
+      <PainelEpoca aberto={aberto === "epoca"} valor={epoca} onUsar={setEpoca} onFechar={fechar} />
+      <PainelDuracao aberto={aberto === "duracao"} valor={duracao} onEscolher={setDuracao} onFechar={fechar} />
     </Cabine>
   );
 }

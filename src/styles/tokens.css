@@ -35,6 +35,7 @@
   --azul-lente: #d6eef5;
   --vermelho-fita: #d8394a;
   --tinta: #10262b;
+  --veu: #06161a; /* fundo escurecido atrás dos painéis */
 
   /* Fontes */
   --texto: var(--fonte-texto), Arial, sans-serif;

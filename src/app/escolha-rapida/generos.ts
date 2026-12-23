@@ -1,18 +1,22 @@
 import type { OpcaoGrade } from "../../ui/controles/GradeGeneros/GradeGeneros";
+import type { Genero } from "../../ui/desenhos/IconeGenero/IconeGenero";
+import { rotuloDoGenero } from "../generos.ts";
 
-// Os gêneros com ingresso próprio na grade; id é o do TMDB (docs/tmdb.md). Os demais ficam em "Mais".
-export const PRINCIPAIS: (OpcaoGrade & { id: number })[] = [
-  { icone: "comedia", rotulo: "Comédia", id: 35 },
-  { icone: "drama", rotulo: "Drama", id: 18 },
-  { icone: "romance", rotulo: "Romance", id: 10749 },
-  { icone: "acao", rotulo: "Ação", id: 28 },
-  { icone: "aventura", rotulo: "Aventura", id: 12 },
-  { icone: "ficcao", rotulo: "Ficção", id: 878 },
-  { icone: "terror", rotulo: "Terror", id: 27 },
-  { icone: "suspense", rotulo: "Suspense", id: 53 },
-  { icone: "crime", rotulo: "Crime", id: 80 },
-  { icone: "faroeste", rotulo: "Faroeste", id: 37 },
-];
+// Os gêneros com ingresso próprio na grade, na ordem do design; id é o do TMDB. Os demais ficam em "Mais".
+export const PRINCIPAIS: (OpcaoGrade & { id: number })[] = (
+  [
+    ["comedia", 35],
+    ["drama", 18],
+    ["romance", 10749],
+    ["acao", 28],
+    ["aventura", 12],
+    ["ficcao", 878],
+    ["terror", 27],
+    ["suspense", 53],
+    ["crime", 80],
+    ["faroeste", 37],
+  ] satisfies [Genero, number][]
+).map(([icone, id]) => ({ icone, id, rotulo: rotuloDoGenero(id) }));
 
 export const OPCOES: OpcaoGrade[] = [
   { icone: "qualquer", rotulo: "Qualquer" },
