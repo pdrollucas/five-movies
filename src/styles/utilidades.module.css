@@ -14,3 +14,27 @@
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+/* Ingresso tocável: sobe no hover (--erguer) e mostra o foco por dentro. Use com composes. */
+.tocavel {
+  transition: transform 0.16s ease;
+}
+
+.tocavel:hover {
+  transform: translateY(var(--erguer, -5px));
+}
+
+.tocavel:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: -10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tocavel {
+    transition: none;
+  }
+
+  .tocavel:hover {
+    transform: none;
+  }
+}

@@ -1,6 +1,6 @@
-/* Celular: portas empilhadas. Entre 391 e 1023 px, a coluna fica centralizada em até 560 px. */
+/* Celular: portas empilhadas. Entre 391 e 1023 px, a coluna fica centralizada na largura do celular. */
 .tela {
-  --coluna-max: 528px; /* 560 px menos as margens de 16 px */
+  --coluna-max: calc(var(--largura-celular) - 32px); /* menos as margens de 16 px */
   --coluna: min(100% - 32px, var(--coluna-max));
   display: flex;
   flex-direction: column;

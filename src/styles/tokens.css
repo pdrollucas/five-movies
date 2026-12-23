@@ -1,5 +1,8 @@
-/* Cores e fontes do design (documentacao.md, "Cores" e "Tipografia"). Definidas só aqui. */
+/* Cores, fontes e medidas do design (documentacao.md, "Cores" e "Tipografia"). Definidas só aqui. */
 :root {
+  /* Entre 391 e 1023 px, o arranjo do celular fica centralizado até esta largura (design/README.md). */
+  --largura-celular: 560px;
+
   /* Petróleo */
   --petroleo: #0f4650;
   --petroleo-borda: #7fb0b5;

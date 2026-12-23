@@ -1,6 +1,6 @@
 /* Celular: arco no topo e escolhas abaixo. Computador (1024 px): bilheteria à esquerda. */
 .tela {
-  --largura-arco: min(100vw, 560px);
+  --largura-arco: min(100vw, var(--largura-celular));
   position: relative;
   display: flex;
   flex-direction: column;
@@ -72,7 +72,7 @@
   flex: 1;
   min-width: 0;
   width: 100%;
-  max-width: 560px; /* entre 391 e 1023 px o arranjo do celular fica centralizado */
+  max-width: var(--largura-celular);
   margin-inline: auto;
   display: flex;
   flex-direction: column;

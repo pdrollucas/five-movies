@@ -1,4 +1,5 @@
 .ingresso {
+  composes: tocavel from "../../../styles/utilidades.module.css";
   --entalhe: 10px;
   color: var(--tinta);
   display: flex;
@@ -9,16 +10,6 @@
   text-align: left;
   text-decoration: none;
   cursor: pointer;
-  transition: transform 0.16s ease;
-}
-
-.ingresso:hover {
-  transform: translateY(-5px);
-}
-
-.ingresso:focus-visible {
-  outline: 3px solid currentColor;
-  outline-offset: -10px;
 }
 
 .corpo {
@@ -65,14 +56,4 @@
   mask:
     radial-gradient(circle var(--entalhe) at 0 50%, transparent 97%, #000) left / 51% 100% no-repeat,
     radial-gradient(circle var(--entalhe) at 100% 50%, transparent 97%, #000) right / 51% 100% no-repeat;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .ingresso {
-    transition: none;
-  }
-
-  .ingresso:hover {
-    transform: none;
-  }
 }

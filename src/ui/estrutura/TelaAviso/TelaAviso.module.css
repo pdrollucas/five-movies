@@ -57,9 +57,9 @@
   background: var(--petroleo-escuro);
 }
 
-/* Entre 391 e 1023 px os botões ficam centralizados em ~560 px. */
+/* Entre 391 e 1023 px os botões ficam centralizados na largura do celular. */
 .acoes > * {
-  width: min(100%, 560px);
+  width: min(100%, var(--largura-celular));
 }
 
 @media (max-width: 1023px) {

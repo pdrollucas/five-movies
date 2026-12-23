@@ -22,7 +22,7 @@
 .palco {
   position: relative;
   container-type: inline-size;
-  width: min(100%, 560px);
+  width: min(100%, var(--largura-celular));
   aspect-ratio: 390 / 330;
   margin-inline: auto;
 }
