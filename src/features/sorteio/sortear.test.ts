@@ -36,12 +36,14 @@ test("resultado vem do aleatório injetado", () => {
 });
 
 test("RN11: nunca 2 filmes do mesmo diretor nem 3 da mesma década", () => {
-  const c = Array.from({ length: 20 }, (_, i) =>
-    candidato(i + 1, { ano: 2000 + (i % 3), direcao: [`D${i % 8}`] }),
+  // 3 décadas x 4 filmes, 2 por diretor: dá para fechar 5 respeitando a regra.
+  const c = Array.from({ length: 12 }, (_, i) =>
+    candidato(i + 1, { ano: 1980 + Math.floor(i / 4) * 10, direcao: [`D${i % 6}`] }),
   );
   const { filmes } = sortear(c, {}, ctx());
-  assert.ok(filmes.length <= 2);
-  assert.equal(new Set(filmes.flatMap((f) => f.direcao)).size, filmes.length);
+  assert.equal(filmes.length, 5);
+  assert.equal(new Set(filmes.flatMap((f) => f.direcao)).size, 5);
+  for (const d of [1980, 1990, 2000]) assert.ok(filmes.filter((f) => f.ano >= d && f.ano < d + 10).length <= 2);
 });
 
 test("RN11: com filtro de época a década se repete à vontade", () => {
@@ -50,7 +52,7 @@ test("RN11: com filtro de época a década se repete à vontade", () => {
   assert.equal(filmes.length, 5);
 });
 
-test("menos de 5 possíveis devolve o que houver, sem ajustes", () => {
+test("menos de 5 possíveis devolve o que houver", () => {
   const r = sortear(grande, { genero: 99 }, ctx());
   assert.deepEqual(r, { filmes: [], ajustes: [], esgotado: false });
   assert.equal(sortear(grande.slice(0, 3), {}, ctx()).filmes.length, 3);
