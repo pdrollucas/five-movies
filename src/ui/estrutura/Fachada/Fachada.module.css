@@ -41,13 +41,10 @@
 }
 
 .balcao {
-  position: relative;
-  z-index: 1;
+  composes: balcao from "../../../styles/utilidades.module.css";
   margin: 0;
   padding: 12px 12px 13px;
-  background: var(--vermelho);
-  border-bottom: 10px solid var(--vermelho-balcao);
-  text-align: center;
+  border-bottom-width: 10px;
   font-size: 23px;
   line-height: 1.2;
   font-weight: 600;

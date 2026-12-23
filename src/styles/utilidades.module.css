@@ -35,6 +35,17 @@
   font-weight: 800;
 }
 
+/* Balcão vermelho sob o arco (Início, Cabine e avisos), à frente dos raios. Use com composes;
+   espessura da borda, espaçamento e texto ficam em cada tela. */
+.balcao {
+  position: relative;
+  z-index: 1;
+  background: var(--vermelho);
+  border-bottom-style: solid;
+  border-bottom-color: var(--vermelho-balcao);
+  text-align: center;
+}
+
 /* Ingresso tocável: sobe no hover (--erguer) e mostra o foco por dentro. Use com composes. */
 .tocavel {
   transition: transform 0.16s ease;
